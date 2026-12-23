@@ -1,0 +1,410 @@
+{
+  "version": "1.0",
+  "vitamins": [
+    {
+      "id": "V001",
+      "name": "Vitamin A",
+      "category": "Vitamin",
+      "subcategory": "Fat-Soluble",
+      "plainEnglish": "Best known for supporting healthy vision, especially in low light, and for keeping skin and the body's linings in good condition.",
+      "primaryAction": "Contributes to the maintenance of normal vision, normal skin, and normal function of the immune system.",
+      "description": "Vitamin A is a fat-soluble vitamin found pre-formed in animal foods (retinol) and as provitamin carotenoids (like beta-carotene) in colourful plant foods, which the body converts as needed. It supports the visual pigments in the retina, the normal turnover of skin and mucous membrane cells, and normal immune function.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Liver, oily fish, eggs, dairy, and orange/dark-green vegetables such as carrots, sweet potato and spinach (as beta-carotene).",
+      "deficiencySignal": "Low intake is uncommon in the UK outside very restrictive diets or conditions that affect how fat is absorbed.",
+      "testedBy": "A GP can arrange a blood test (serum retinol) if there is a clinical reason. It is not a routine check.",
+      "whenToSeeGP": "If you notice a change in your night vision, or have a condition that affects how you absorb fat.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "vision",
+        "skin",
+        "immune",
+        "retinol",
+        "beta-carotene"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V002",
+      "name": "Vitamin B1 (Thiamine)",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "One of the B vitamins that helps turn the food you eat into usable energy.",
+      "primaryAction": "Contributes to normal energy-yielding metabolism and normal functioning of the nervous system.",
+      "description": "Thiamine is a water-soluble B vitamin acting as a cofactor in carbohydrate metabolism, helping release energy from food, and supporting normal nerve and heart function. The body stores very little, so a regular supply from food matters.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Wholegrains, pork, legumes, nuts and seeds, and fortified breakfast cereals.",
+      "deficiencySignal": "Deficiency is rare in the UK and is mostly seen with heavy long-term alcohol use or conditions that limit absorption.",
+      "testedBy": "A specialist can measure thiamine status. It is not a routine test.",
+      "whenToSeeGP": "If you drink heavily and notice numbness, confusion or unsteadiness, seek medical advice promptly.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "energy",
+        "metabolism",
+        "nervous system",
+        "thiamine"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V003",
+      "name": "Vitamin B2 (Riboflavin)",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "A B vitamin that helps the body process energy and also protects cells from everyday wear and tear.",
+      "primaryAction": "Contributes to normal energy-yielding metabolism, the maintenance of normal skin and vision, and protection of cells from oxidative stress.",
+      "description": "Riboflavin is a water-soluble B vitamin involved in energy metabolism as a component of the coenzymes FAD and FMN, and also contributes to normal red blood cell formation, vision and iron metabolism.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Milk and dairy, eggs, fortified cereals, and mushrooms.",
+      "deficiencySignal": "Low intake is uncommon in the UK, where milk, eggs and fortified cereals are common sources.",
+      "testedBy": "Rarely tested. A GP would look at diet and other possible causes first.",
+      "whenToSeeGP": "If you have persistently sore or cracked lips or mouth corners, as there are many possible causes.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "energy",
+        "skin",
+        "vision",
+        "riboflavin",
+        "antioxidant"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V004",
+      "name": "Vitamin B3 (Niacin)",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "A B vitamin central to energy production, and one the body can also make a little of itself from protein.",
+      "primaryAction": "Contributes to normal energy-yielding metabolism and normal functioning of the nervous system and psychological function.",
+      "description": "Niacin (vitamin B3) is needed for over 400 enzyme reactions, more than any other vitamin, most centrally in energy metabolism. The body can synthesise a small amount from the amino acid tryptophan, but dietary intake still matters.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Meat, fish, poultry, wholegrains and fortified cereals.",
+      "deficiencySignal": "Severe deficiency (pellagra) is very rare in the UK and is linked to extremely limited diets, heavy alcohol use or some medical conditions.",
+      "testedBy": "A doctor diagnoses it from the overall picture. Urine tests exist but are not routine.",
+      "whenToSeeGP": "If you have a persistent skin rash on sun-exposed areas together with digestive upset, or you eat a very restricted diet.",
+      "signalReliability": "specific",
+      "keywords": [
+        "energy",
+        "metabolism",
+        "niacin",
+        "nervous system"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V005",
+      "name": "Vitamin B5 (Pantothenic Acid)",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "A B vitamin involved in energy release and in making some of the body's own hormones.",
+      "primaryAction": "Contributes to normal energy-yielding metabolism and to normal synthesis and metabolism of steroid hormones, vitamin D and some neurotransmitters.",
+      "description": "Pantothenic acid is a component of coenzyme A, central to energy metabolism, and also supports the body's own synthesis of steroid hormones (including those made by the adrenal glands) and certain neurotransmitters. It's found widely across food groups, so deficiency is rare.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Found widely — chicken, beef, potatoes, oats, tomatoes, liver and egg yolks are particularly good sources.",
+      "deficiencySignal": "Deficiency is very rare because this vitamin is found in almost all foods.",
+      "testedBy": "There is no routine test.",
+      "whenToSeeGP": "Not usually a concern. If you have persistent symptoms that worry you, ask your GP rather than changing your diet.",
+      "signalReliability": "none recognised",
+      "keywords": [
+        "energy",
+        "hormones",
+        "pantothenic acid"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V006",
+      "name": "Vitamin B6",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "A B vitamin involved in protein metabolism, red blood cells, and normal mood and brain function.",
+      "primaryAction": "Contributes to normal protein and glycogen metabolism, normal psychological function, and normal red blood cell formation.",
+      "description": "Vitamin B6 (pyridoxine and related forms) is a cofactor in amino acid and glycogen metabolism, and plays a role in the synthesis of neurotransmitters including serotonin and dopamine, linking it to normal psychological function and homocysteine metabolism alongside B12 and folate.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Poultry, fish, potatoes, chickpeas, bananas and fortified cereals.",
+      "deficiencySignal": "Low intake is uncommon in the UK. Low mood and tiredness have many causes, so they are not a reliable sign of low vitamin B6.",
+      "testedBy": "A blood test exists but is rarely needed.",
+      "whenToSeeGP": "If low mood, tiredness or numbness or tingling last more than a few weeks.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "mood",
+        "protein metabolism",
+        "red blood cells",
+        "B6"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V007",
+      "name": "Vitamin B7 (Biotin)",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "Often associated with hair, skin and nails, though its core job is energy and macronutrient metabolism.",
+      "primaryAction": "Contributes to normal macronutrient metabolism and to the maintenance of normal hair and skin.",
+      "description": "Biotin is a cofactor for carboxylase enzymes involved in the metabolism of fats, carbohydrates and protein. Gut bacteria also produce some biotin. Its popular association with hair and nail health reflects its role in keratin-producing tissue.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Eggs (cooked — raw egg white can block absorption), nuts, seeds, salmon and avocado.",
+      "deficiencySignal": "True deficiency is rare, and hair or skin changes are far more often caused by other things. High-dose biotin supplements can interfere with some blood tests, so tell anyone testing your blood if you take them.",
+      "testedBy": "There is no routine test.",
+      "whenToSeeGP": "If you have persistent hair loss or a skin rash, ask your GP rather than adjusting your diet.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "hair",
+        "skin",
+        "nails",
+        "biotin",
+        "metabolism"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V008",
+      "name": "Vitamin B9 (Folate)",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "Especially well known for its role before and during pregnancy, and more broadly for cell division and blood formation.",
+      "primaryAction": "Contributes to normal blood formation, normal psychological function, and normal cell division.",
+      "description": "Folate is required for DNA synthesis and cell division, making adequate intake especially important during pregnancy (hence routine folic acid — the synthetic form — supplementation advice). It also works alongside vitamin B12 and B6 in homocysteine metabolism.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Leafy greens, legumes, asparagus, broccoli and fortified cereals.",
+      "deficiencySignal": "Low intake can lead to a type of anaemia, and folate matters before and during early pregnancy.",
+      "testedBy": "A GP can check folate and a full blood count.",
+      "whenToSeeGP": "If you are pregnant or planning a pregnancy, speak to your GP, midwife or pharmacist. Also if you have persistent tiredness or breathlessness.",
+      "signalReliability": "specific",
+      "keywords": [
+        "pregnancy",
+        "cell division",
+        "folate",
+        "blood"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V009",
+      "name": "Vitamin B12",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "Essential for healthy nerves and blood, and one vegans in particular need to actively plan for.",
+      "primaryAction": "Contributes to normal red blood cell formation, normal functioning of the nervous system, and the reduction of tiredness and fatigue.",
+      "description": "Vitamin B12 is required for red blood cell formation, nerve function and DNA synthesis. Unlike most vitamins it's found almost exclusively in animal foods, so people following vegan diets are specifically advised to supplement or use fortified foods.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Meat, fish, dairy, eggs, and fortified plant milks/cereals for those on a vegan diet.",
+      "deficiencySignal": "Low levels are more likely with a vegan diet, some stomach or gut conditions, older age or some medicines, because vitamin B12 comes mainly from animal foods.",
+      "testedBy": "A GP can check with a blood test.",
+      "whenToSeeGP": "If you eat a vegan diet or have a condition that affects absorption and you notice persistent tiredness, tingling or numbness. Do not wait if tingling or numbness persists.",
+      "signalReliability": "specific",
+      "keywords": [
+        "energy",
+        "nerve function",
+        "blood",
+        "vegan",
+        "B12"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V010",
+      "name": "Vitamin C",
+      "category": "Vitamin",
+      "subcategory": "Water-Soluble",
+      "plainEnglish": "The classic immune-support vitamin — also essential for skin, wound healing and iron absorption.",
+      "primaryAction": "An antioxidant that supports immune function, collagen formation and the absorption of iron from plant foods.",
+      "description": "Vitamin C is a water-soluble antioxidant and a required cofactor for collagen synthesis, the structural protein behind skin, blood vessels, cartilage and bone. It also enhances the absorption of non-haem (plant-based) iron and supports normal immune function.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Citrus fruit, peppers, broccoli, strawberries and blackcurrants.",
+      "deficiencySignal": "Low intake is uncommon in the UK. Scurvy, which affects the gums and wound healing, is now rare and linked to very restricted diets.",
+      "testedBy": "Rarely needed. A GP would look at diet and other causes first.",
+      "whenToSeeGP": "If you have bleeding gums or wounds that are slow to heal, especially on a very restricted diet.",
+      "signalReliability": "specific",
+      "keywords": [
+        "immune",
+        "collagen",
+        "antioxidant",
+        "iron absorption",
+        "vitamin C"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        },
+        {
+          "title": "Vitamin C and Immune Function",
+          "publication": "Nutrients",
+          "year": 2017,
+          "url": "https://www.mdpi.com/2072-6643/9/11/1211"
+        }
+      ]
+    },
+    {
+      "id": "V011",
+      "name": "Vitamin D",
+      "category": "Vitamin",
+      "subcategory": "Fat-Soluble",
+      "plainEnglish": "The 'sunshine vitamin' — made in skin from sunlight, and hard to get enough of from food alone, especially in the UK.",
+      "primaryAction": "Supports bone and muscle health by regulating calcium and phosphorus absorption, and contributes to normal function of the immune system.",
+      "description": "Vitamin D is unusual among vitamins in that the body can make it in skin exposed to summer sunlight; UK guidance recommends everyone consider a supplement in autumn and winter, since food alone rarely supplies enough. It regulates calcium and phosphorus absorption for bone health, supports normal muscle function, and plays a role in immune function.",
+      "evidence": "High",
+      "evidenceSource": "EFSA / NHS",
+      "foodSources": "Oily fish, egg yolks, red meat, and fortified spreads and cereals.",
+      "deficiencySignal": "Levels are often lower in the UK between October and March, when there is little sunlight, and food provides only a small part of what most people need. Public health advice on vitamin D is on the NHS website.",
+      "testedBy": "A GP can arrange a blood test (25-hydroxyvitamin D) if there is a clinical reason.",
+      "whenToSeeGP": "If you have persistent bone or muscle pain or weakness, or you are in a group with higher needs, such as older age, little time outdoors, darker skin or pregnancy.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "bone health",
+        "immune",
+        "sunshine vitamin",
+        "calcium",
+        "vitamin D"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        },
+        {
+          "title": "Vitamin D deficiency 2.0: an update on the current status worldwide",
+          "publication": "European Journal of Clinical Nutrition",
+          "year": 2020,
+          "url": "https://www.nature.com/articles/s41430-020-0558-y"
+        }
+      ]
+    },
+    {
+      "id": "V012",
+      "name": "Vitamin E",
+      "category": "Vitamin",
+      "subcategory": "Fat-Soluble",
+      "plainEnglish": "The main fat-soluble antioxidant protecting the body's cell membranes.",
+      "primaryAction": "Contributes to the protection of cells from oxidative stress.",
+      "description": "Vitamin E is a family of fat-soluble antioxidant compounds (tocopherols and tocotrienols) that protect cell membranes from oxidative damage, working alongside vitamin C in the body's antioxidant network.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Vegetable oils, nuts, seeds, and wheat germ.",
+      "deficiencySignal": "True deficiency is rare and is mostly seen with conditions that affect fat absorption rather than diet alone.",
+      "testedBy": "A specialist blood test exists. It is not routine.",
+      "whenToSeeGP": "If you have a condition that affects fat absorption and you notice numbness or balance problems.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "antioxidant",
+        "cell protection",
+        "vitamin E"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "V013",
+      "name": "Vitamin K",
+      "category": "Vitamin",
+      "subcategory": "Fat-Soluble",
+      "plainEnglish": "Best known for its role in normal blood clotting, and also important for bone health.",
+      "primaryAction": "Contributes to normal blood clotting and to the maintenance of normal bones.",
+      "description": "Vitamin K is required to activate several proteins involved in blood clotting, and also activates proteins involved in bone mineralisation. Gut bacteria also produce some vitamin K.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Leafy green vegetables, broccoli, and vegetable oils.",
+      "deficiencySignal": "Low levels can affect blood clotting, but this is uncommon in healthy adults. If you take warfarin you are usually advised to keep your vitamin K intake consistent rather than avoid these foods. Other blood thinners, such as apixaban or rivaroxaban, work differently, so check with your pharmacist or anticoagulation clinic.",
+      "testedBy": "People on warfarin have regular clotting (INR) tests arranged by their clinic.",
+      "whenToSeeGP": "Before you change your diet significantly if you take any blood-thinning medicine.",
+      "signalReliability": "specific",
+      "keywords": [
+        "blood clotting",
+        "bone health",
+        "vitamin K"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    }
+  ]
+}

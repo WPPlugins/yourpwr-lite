@@ -1,0 +1,317 @@
+{
+    "score": 801,
+    "start": 801,
+    "foods": [
+        {
+            "n": "Kale",
+            "g": "Vegetables",
+            "serve": "2 handfuls (80 g)",
+            "freq": "5 times a week",
+            "adds": 40,
+            "star": true,
+            "lifts": [
+                "Brain & Nervous",
+                "Glandular"
+            ]
+        },
+        {
+            "n": "Kidney Beans",
+            "g": "Beans & Legumes",
+            "serve": "3 heaped tablespoons, cooked (80 g)",
+            "freq": "4 times a week",
+            "adds": 16,
+            "star": true,
+            "lifts": [
+                "Intestinal",
+                "Digestive"
+            ]
+        },
+        {
+            "n": "Salmon",
+            "g": "Fish & Seafood",
+            "serve": "1 fillet (140 g)",
+            "freq": "twice a week",
+            "adds": 33,
+            "star": true,
+            "lifts": [
+                "Brain & Nervous",
+                "Circulatory"
+            ]
+        },
+        {
+            "n": "Cranberries",
+            "g": "Fruit",
+            "serve": "a small handful (50 g)",
+            "freq": "5 times a week",
+            "adds": 18,
+            "star": false,
+            "lifts": [
+                "Urinary"
+            ]
+        },
+        {
+            "n": "Lean Beef",
+            "g": "Meat & Poultry",
+            "serve": "1 portion, cooked (100 g)",
+            "freq": "twice a week",
+            "adds": 21,
+            "star": false,
+            "lifts": [
+                "Glandular",
+                "Structural"
+            ]
+        },
+        {
+            "n": "Wheat Bran",
+            "g": "Wholegrains",
+            "serve": "1 tablespoon (10 g)",
+            "freq": "5 times a week",
+            "adds": 24,
+            "star": true,
+            "lifts": [
+                "Skin, Hair & Nails",
+                "Intestinal"
+            ]
+        },
+        {
+            "n": "Guava",
+            "g": "Fruit",
+            "serve": "1 guava (90 g)",
+            "freq": "3 times a week",
+            "adds": 16,
+            "star": false,
+            "lifts": [
+                "Skin, Hair & Nails",
+                "Structural"
+            ]
+        },
+        {
+            "n": "Beetroot",
+            "g": "Vegetables",
+            "serve": "1 medium beetroot (80 g)",
+            "freq": "4 times a week",
+            "adds": 13,
+            "star": false,
+            "lifts": [
+                "Urinary",
+                "Circulatory"
+            ]
+        },
+        {
+            "n": "Liver (Beef)",
+            "g": "Meat & Poultry",
+            "serve": "1 small portion (60 g)",
+            "freq": "once a week",
+            "adds": 9,
+            "star": true,
+            "lifts": [
+                "Skin, Hair & Nails",
+                "Digestive"
+            ]
+        },
+        {
+            "n": "Bone Broth",
+            "g": "Beverages",
+            "serve": "1 cup (250 ml)",
+            "freq": "every day",
+            "adds": 6,
+            "star": false,
+            "lifts": [
+                "Structural",
+                "Glandular"
+            ]
+        }
+    ],
+    "climb": [
+        424,
+        564,
+        658,
+        697,
+        730,
+        756,
+        772,
+        785,
+        795,
+        801
+    ],
+    "shop": [
+        {
+            "n": "Kale",
+            "amt": "about 400 g a week",
+            "have": false
+        },
+        {
+            "n": "Kidney Beans",
+            "amt": "about 320 g a week",
+            "have": false
+        },
+        {
+            "n": "Salmon",
+            "amt": "about 280 g a week",
+            "have": false
+        },
+        {
+            "n": "Cranberries",
+            "amt": "about 250 g a week",
+            "have": false
+        },
+        {
+            "n": "Lean Beef",
+            "amt": "about 200 g a week",
+            "have": false
+        },
+        {
+            "n": "Wheat Bran",
+            "amt": "about 50 g a week",
+            "have": false
+        },
+        {
+            "n": "Guava",
+            "amt": "about 270 g a week",
+            "have": false
+        },
+        {
+            "n": "Beetroot",
+            "amt": "about 320 g a week",
+            "have": false
+        },
+        {
+            "n": "Liver (Beef)",
+            "amt": "about 60 g a week",
+            "have": false
+        },
+        {
+            "n": "Bone Broth",
+            "amt": "about 1.8 litres a week",
+            "have": false
+        }
+    ],
+    "plate": {
+        "foods": 9,
+        "own": false,
+        "perDay": 3.1,
+        "days": [
+            2,
+            3.1,
+            4,
+            2.1,
+            3,
+            3,
+            4.1
+        ],
+        "dayNames": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+        ],
+        "servings": {
+            "veg": 9,
+            "fruit": 8,
+            "starch": 5,
+            "protein": 9,
+            "dairy": 0
+        },
+        "by": {
+            "protein": [
+                "Kidney Beans",
+                "Lean Beef",
+                "Salmon",
+                "Liver (Beef)"
+            ],
+            "starch": [
+                "Wheat Bran"
+            ],
+            "veg": [
+                "Beetroot",
+                "Kale"
+            ],
+            "fruit": [
+                "Cranberries",
+                "Guava"
+            ]
+        },
+        "counts": [
+            [
+                "Kidney Beans",
+                1,
+                "p"
+            ],
+            [
+                "Beetroot",
+                1,
+                "f"
+            ],
+            [
+                "Kale",
+                1,
+                "f"
+            ],
+            [
+                "Cranberries",
+                1,
+                "f"
+            ],
+            [
+                "Guava",
+                1.12,
+                "f"
+            ]
+        ],
+        "week": [
+            [
+                "Wheat Bran",
+                "Beetroot",
+                "Salmon",
+                "Cranberries"
+            ],
+            [
+                "Kidney Beans",
+                "Wheat Bran",
+                "Kale",
+                "Guava"
+            ],
+            [
+                "Kidney Beans",
+                "Wheat Bran",
+                "Beetroot",
+                "Lean Beef",
+                "Kale",
+                "Cranberries",
+                "Liver (Beef)"
+            ],
+            [
+                "Salmon",
+                "Cranberries",
+                "Guava"
+            ],
+            [
+                "Kidney Beans",
+                "Wheat Bran",
+                "Beetroot",
+                "Kale"
+            ],
+            [
+                "Wheat Bran",
+                "Beetroot",
+                "Lean Beef",
+                "Kale",
+                "Cranberries"
+            ],
+            [
+                "Kidney Beans",
+                "Kale",
+                "Cranberries",
+                "Guava"
+            ]
+        ],
+        "ideas": [
+            "Carrots",
+            "Apples",
+            "Asparagus"
+        ]
+    }
+}

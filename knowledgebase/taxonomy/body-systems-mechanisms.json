@@ -1,0 +1,1307 @@
+{
+  "version": "12.0",
+  "bodySystems": [
+    {
+      "id": "BS001",
+      "name": "Digestive",
+      "mechanisms": [
+        {
+          "id": "MEC030",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "High",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Feeds Beneficial Gut Bacteria"
+        },
+        {
+          "id": "MEC031",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Increases Short-Chain Fatty Acid Production"
+        },
+        {
+          "id": "MEC032",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Gut Barrier Integrity"
+        },
+        {
+          "id": "MEC033",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "High",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Improves Bowel Regularity"
+        },
+        {
+          "id": "MEC034",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Digestive Enzyme Activity"
+        },
+        {
+          "id": "MEC035",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Microbiome Diversity"
+        },
+        {
+          "id": "MEC036",
+          "priority": 2,
+          "weight": 55,
+          "evidence": "High",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Healthy Gut pH"
+        },
+        {
+          "id": "MEC037",
+          "priority": 2,
+          "weight": 50,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Nutrient Absorption"
+        },
+        {
+          "id": "MEC038",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Mucosal Health"
+        },
+        {
+          "id": "MEC039",
+          "priority": 1,
+          "weight": 35,
+          "evidence": "High",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Reduces Digestive Discomfort"
+        },
+        {
+          "id": "MEC109",
+          "name": "Supports Phase I Liver Processing",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health"
+        },
+        {
+          "id": "MEC110",
+          "name": "Supports Phase II Conjugation",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health"
+        },
+        {
+          "id": "MEC111",
+          "name": "Supports Glutathione Synthesis",
+          "priority": 5,
+          "weight": 90,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health"
+        },
+        {
+          "id": "MEC112",
+          "name": "Supports Xenobiotic Elimination",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health"
+        },
+        {
+          "id": "MEC113",
+          "name": "Supports Hepatic Cellular Protection",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health"
+        },
+        {
+          "id": "MEC129",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Microbial Bile Acid Metabolism"
+        }
+      ],
+      "description": "Covers the stomach and upper digestive tract — breaking food down and absorbing the nutrients it contains. When this system isn't working smoothly, it can show up as bloating, heartburn or discomfort after eating, and can affect how well the rest of the body gets the nutrients it needs."
+    },
+    {
+      "id": "BS002",
+      "name": "Intestinal",
+      "mechanisms": [
+        {
+          "id": "MEC030",
+          "priority": 4,
+          "weight": 90,
+          "evidence": "High",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Feeds Beneficial Gut Bacteria"
+        },
+        {
+          "id": "MEC031",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Increases Short-Chain Fatty Acid Production"
+        },
+        {
+          "id": "MEC032",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Gut Barrier Integrity"
+        },
+        {
+          "id": "MEC033",
+          "priority": 2,
+          "weight": 55,
+          "evidence": "High",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Improves Bowel Regularity"
+        },
+        {
+          "id": "MEC034",
+          "priority": 1,
+          "weight": 40,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Digestive Enzyme Activity"
+        },
+        {
+          "id": "MEC035",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Microbiome Diversity"
+        },
+        {
+          "id": "MEC036",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "High",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Healthy Gut pH"
+        },
+        {
+          "id": "MEC037",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Nutrient Absorption"
+        },
+        {
+          "id": "MEC038",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "Moderate",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Supports Mucosal Health"
+        },
+        {
+          "id": "MEC039",
+          "priority": 2,
+          "weight": 50,
+          "evidence": "High",
+          "evidenceSource": "British Dietetic Association",
+          "name": "Reduces Digestive Discomfort"
+        },
+        {
+          "id": "MEC129",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Microbial Bile Acid Metabolism"
+        }
+      ],
+      "description": "Covers the gut microbiome and bowel function — the trillions of bacteria that help digest food, support immunity and influence mood, alongside regular, comfortable bowel movements. Diet has a bigger influence here than almost anywhere else in the body."
+    },
+    {
+      "id": "BS003",
+      "name": "Circulatory",
+      "mechanisms": [
+        {
+          "id": "MEC001",
+          "priority": 5,
+          "weight": 90,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Bile Acid Binding"
+        },
+        {
+          "id": "MEC002",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Supports Healthy Cholesterol Metabolism"
+        },
+        {
+          "id": "MEC003",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Healthy Triglyceride Metabolism"
+        },
+        {
+          "id": "MEC004",
+          "priority": 2,
+          "weight": 55,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Supports Lower Cholesterol Absorption"
+        },
+        {
+          "id": "MEC005",
+          "priority": 2,
+          "weight": 50,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Supports HDL Maintenance"
+        },
+        {
+          "id": "MEC006",
+          "priority": 3,
+          "weight": 30,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Healthy LDL Levels"
+        },
+        {
+          "id": "MEC007",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Supports Lipid Transport"
+        },
+        {
+          "id": "MEC008",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Supports Lipid Oxidation"
+        },
+        {
+          "id": "MEC009",
+          "priority": 1,
+          "weight": 40,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Healthy Lipoprotein Balance"
+        },
+        {
+          "id": "MEC010",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Endothelial Function"
+        },
+        {
+          "id": "MEC011",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Nitric Oxide Production"
+        },
+        {
+          "id": "MEC012",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "High",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Vascular Elasticity"
+        },
+        {
+          "id": "MEC013",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Healthy Blood Pressure Regulation"
+        },
+        {
+          "id": "MEC014",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Microcirculation"
+        },
+        {
+          "id": "MEC015",
+          "priority": 3,
+          "weight": 30,
+          "evidence": "High",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Vascular Repair"
+        },
+        {
+          "id": "MEC016",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Healthy Platelet Function"
+        },
+        {
+          "id": "MEC017",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Capillary Integrity"
+        },
+        {
+          "id": "MEC018",
+          "priority": 3,
+          "weight": 30,
+          "evidence": "High",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Healthy Blood Flow"
+        },
+        {
+          "id": "MEC019",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Vascular Resilience"
+        },
+        {
+          "id": "MEC120",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Renal Microvascular Blood Flow"
+        },
+        {
+          "id": "MEC127",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Iron-Dependent Oxygen Transport"
+        },
+        {
+          "id": "MEC132",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Fluid & Electrolyte Balance"
+        },
+        {
+          "id": "MEC133",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Homocysteine Methylation Metabolism"
+        },
+        {
+          "id": "MEC134",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Supports Healthy Fibrinolytic Balance"
+        }
+      ],
+      "description": "Covers the heart and blood vessels, which carry oxygen and nutrients to every cell in the body. Supporting this system is closely tied to everyday energy levels and long-term cardiovascular health."
+    },
+    {
+      "id": "BS004",
+      "name": "Brain & Nervous",
+      "mechanisms": [
+        {
+          "id": "MEC050",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Synaptic Plasticity"
+        },
+        {
+          "id": "MEC051",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Cerebral Blood Flow"
+        },
+        {
+          "id": "MEC052",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Neuronal Antioxidant Defence"
+        },
+        {
+          "id": "MEC053",
+          "priority": 2,
+          "weight": 40,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Neurotransmitter Synthesis"
+        },
+        {
+          "id": "MEC054",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Cognitive Resilience"
+        },
+        {
+          "id": "MEC055",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Memory Formation"
+        },
+        {
+          "id": "MEC056",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Mental Performance"
+        },
+        {
+          "id": "MEC057",
+          "priority": 3,
+          "weight": 60,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Nervous System Function"
+        },
+        {
+          "id": "MEC058",
+          "priority": 2,
+          "weight": 50,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Healthy Mood"
+        },
+        {
+          "id": "MEC059",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Neuroprotection"
+        },
+        {
+          "id": "MEC100",
+          "priority": 3,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Neurotrophic Signalling"
+        },
+        {
+          "id": "MEC101",
+          "priority": 3,
+          "weight": 75,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Blood-Brain Barrier Integrity"
+        },
+        {
+          "id": "MEC130",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Circadian Melatonin Precursor Pathway"
+        },
+        {
+          "id": "MEC133",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Homocysteine Methylation Metabolism"
+        }
+      ],
+      "description": "Covers the brain, nerves and stress-response system — how you think, focus, sleep and handle everyday pressure. Nutrition plays a genuine role in mood, mental clarity and resilience to stress, alongside sleep and other lifestyle factors."
+    },
+    {
+      "id": "BS005",
+      "name": "Immune",
+      "mechanisms": [
+        {
+          "id": "MEC020",
+          "priority": 2,
+          "weight": 55,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Reduces Oxidative Stress"
+        },
+        {
+          "id": "MEC021",
+          "priority": 2,
+          "weight": 50,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Neutralises Free Radicals"
+        },
+        {
+          "id": "MEC022",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Activates Endogenous Antioxidant Pathways"
+        },
+        {
+          "id": "MEC023",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Protects Cellular Membranes"
+        },
+        {
+          "id": "MEC024",
+          "priority": 3,
+          "weight": 30,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Mitochondrial Resilience"
+        },
+        {
+          "id": "MEC025",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Reduces DNA Oxidative Damage"
+        },
+        {
+          "id": "MEC026",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Redox Balance"
+        },
+        {
+          "id": "MEC027",
+          "priority": 3,
+          "weight": 30,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Cellular Repair"
+        },
+        {
+          "id": "MEC028",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Protects Proteins from Oxidation"
+        },
+        {
+          "id": "MEC029",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Healthy Ageing"
+        },
+        {
+          "id": "MEC060",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Healthy Inflammatory Balance"
+        },
+        {
+          "id": "MEC061",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Innate Immune Function"
+        },
+        {
+          "id": "MEC062",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Adaptive Immune Function"
+        },
+        {
+          "id": "MEC063",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Immune Cell Signalling"
+        },
+        {
+          "id": "MEC064",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Resolution of Inflammation"
+        },
+        {
+          "id": "MEC065",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Antimicrobial Defence"
+        },
+        {
+          "id": "MEC066",
+          "priority": 3,
+          "weight": 30,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Antiviral Defence"
+        },
+        {
+          "id": "MEC067",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Immune Surveillance"
+        },
+        {
+          "id": "MEC068",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Healthy Cytokine Balance"
+        },
+        {
+          "id": "MEC069",
+          "priority": 3,
+          "weight": 60,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Immune Resilience"
+        }
+      ],
+      "description": "Covers the body's defence against infection and illness — how often you get unwell and how quickly you recover. A well-supported immune system depends on a broad range of nutrients working together, not any single one."
+    },
+    {
+      "id": "BS006",
+      "name": "Respiratory",
+      "mechanisms": [
+        {
+          "id": "MEC020",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Reduces Oxidative Stress"
+        },
+        {
+          "id": "MEC021",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Neutralises Free Radicals"
+        },
+        {
+          "id": "MEC022",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Activates Endogenous Antioxidant Pathways"
+        },
+        {
+          "id": "MEC023",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Protects Cellular Membranes"
+        },
+        {
+          "id": "MEC024",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Mitochondrial Resilience"
+        },
+        {
+          "id": "MEC025",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Reduces DNA Oxidative Damage"
+        },
+        {
+          "id": "MEC026",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Redox Balance"
+        },
+        {
+          "id": "MEC027",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Cellular Repair"
+        },
+        {
+          "id": "MEC028",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Protects Proteins from Oxidation"
+        },
+        {
+          "id": "MEC029",
+          "priority": 2,
+          "weight": 50,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Healthy Ageing"
+        },
+        {
+          "id": "MEC011",
+          "priority": 3,
+          "weight": 45,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Nitric Oxide Production"
+        },
+        {
+          "id": "MEC103",
+          "priority": 3,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Healthy Airway Inflammatory Balance"
+        },
+        {
+          "id": "MEC104",
+          "priority": 3,
+          "weight": 55,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Healthy Airway Reactivity"
+        },
+        {
+          "id": "MEC105",
+          "priority": 3,
+          "weight": 60,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Airway Barrier Integrity"
+        }
+      ],
+      "description": "Covers the lungs and airways — breathing easily during everyday activity and exercise. This system is also sensitive to environmental factors like air quality and smoke exposure, not diet alone."
+    },
+    {
+      "id": "BS007",
+      "name": "Urinary",
+      "mechanisms": [
+        {
+          "id": "MEC106",
+          "priority": 3,
+          "weight": 90,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Renal Cellular Protection"
+        },
+        {
+          "id": "MEC114",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Urinary Tract Health"
+        },
+        {
+          "id": "MEC112",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Xenobiotic Elimination"
+        },
+        {
+          "id": "MEC115",
+          "priority": 3,
+          "weight": 75,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Healthy Urinary Citrate Levels"
+        },
+        {
+          "id": "MEC118",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Supports Urinary Tract Lining's Resistance to Bacterial Adhesion"
+        },
+        {
+          "id": "MEC119",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Low",
+          "evidenceSource": "EFSA",
+          "name": "Supports Bladder Urothelial Surface Layer Components"
+        },
+        {
+          "id": "MEC120",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Renal Microvascular Blood Flow"
+        },
+        {
+          "id": "MEC121",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Urinary Tract Epithelial Differentiation"
+        }
+      ],
+      "description": "Covers the kidneys and bladder, which filter waste from the blood and manage fluid balance. Hydration habits have a direct, everyday effect on how this system functions."
+    },
+    {
+      "id": "BS008",
+      "name": "Glandular",
+      "mechanisms": [
+        {
+          "id": "MEC040",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Slows Glucose Absorption"
+        },
+        {
+          "id": "MEC041",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Insulin Sensitivity"
+        },
+        {
+          "id": "MEC042",
+          "priority": 3,
+          "weight": 30,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Reduces Post-Meal Glucose Response"
+        },
+        {
+          "id": "MEC043",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Improves Satiety"
+        },
+        {
+          "id": "MEC044",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Healthy Energy Regulation"
+        },
+        {
+          "id": "MEC045",
+          "priority": 3,
+          "weight": 29,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Glycaemic Stability"
+        },
+        {
+          "id": "MEC046",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Pancreatic Function"
+        },
+        {
+          "id": "MEC047",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Glucose Uptake"
+        },
+        {
+          "id": "MEC048",
+          "priority": 3,
+          "weight": 26,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Glycogen Storage"
+        },
+        {
+          "id": "MEC049",
+          "priority": 2,
+          "weight": 20,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Reduces Glycaemic Variability"
+        },
+        {
+          "id": "MEC080",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Hormone Synthesis"
+        },
+        {
+          "id": "MEC081",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Thyroid Function"
+        },
+        {
+          "id": "MEC082",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Insulin Signalling"
+        },
+        {
+          "id": "MEC083",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Sex Hormone Balance"
+        },
+        {
+          "id": "MEC084",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Adrenal Function"
+        },
+        {
+          "id": "MEC085",
+          "priority": 2,
+          "weight": 55,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Oestrogen Metabolism"
+        },
+        {
+          "id": "MEC086",
+          "priority": 2,
+          "weight": 50,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Testosterone Production"
+        },
+        {
+          "id": "MEC087",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "High",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Hormonal Homeostasis"
+        },
+        {
+          "id": "MEC088",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Endocrine Resilience"
+        },
+        {
+          "id": "MEC107",
+          "name": "Supports Menopausal Transition Resilience",
+          "priority": 3,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "weight": 60
+        },
+        {
+          "id": "MEC108",
+          "name": "Supports Phytoestrogen Metabolism",
+          "priority": 3,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "weight": 60
+        },
+        {
+          "id": "MEC102",
+          "priority": 3,
+          "weight": 60,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Cellular Energy Metabolism"
+        },
+        {
+          "id": "MEC128",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Zinc-Dependent Enzyme Cofactor Activity"
+        }
+      ],
+      "description": "Covers the hormone-producing glands that regulate metabolism, energy and mood, including how the body responds to stress over time. Hormonal balance also shifts naturally across life stages, such as the menstrual cycle or menopause."
+    },
+    {
+      "id": "BS009",
+      "name": "Structural",
+      "mechanisms": [
+        {
+          "id": "MEC090",
+          "priority": 5,
+          "weight": 95,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Collagen Formation"
+        },
+        {
+          "id": "MEC091",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Bone Mineralisation"
+        },
+        {
+          "id": "MEC092",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Muscle Protein Synthesis"
+        },
+        {
+          "id": "MEC093",
+          "priority": 3,
+          "weight": 70,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Connective Tissue Integrity"
+        },
+        {
+          "id": "MEC094",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Joint Health"
+        },
+        {
+          "id": "MEC095",
+          "priority": 2,
+          "weight": 50,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Muscle Recovery"
+        },
+        {
+          "id": "MEC096",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Bone Remodelling"
+        },
+        {
+          "id": "MEC097",
+          "priority": 2,
+          "weight": 55,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Tendon Health"
+        },
+        {
+          "id": "MEC098",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Physical Performance"
+        },
+        {
+          "id": "MEC099",
+          "priority": 2,
+          "weight": 40,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Healthy Ageing of Musculoskeletal System"
+        },
+        {
+          "id": "MEC125",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Low",
+          "evidenceSource": "EFSA",
+          "name": "Supports Dermal Collagen Protection from Glycation"
+        },
+        {
+          "id": "MEC131",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Synovial Fluid Viscosity"
+        },
+        {
+          "id": "MEC132",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Fluid & Electrolyte Balance"
+        }
+      ],
+      "description": "Covers muscles, joints, bones and skin — the physical structures that support movement and everyday activity. Diet, movement and recovery all play a part in keeping this system resilient over time."
+    },
+    {
+      "id": "BS010",
+      "name": "Skin, Hair & Nails",
+      "mechanisms": [
+        {
+          "id": "MEC090",
+          "priority": 5,
+          "weight": 100,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Collagen Formation"
+        },
+        {
+          "id": "MEC093",
+          "priority": 3,
+          "weight": 60,
+          "evidence": "High",
+          "evidenceSource": "NHS",
+          "name": "Supports Connective Tissue Integrity"
+        },
+        {
+          "id": "MEC116",
+          "priority": 4,
+          "weight": 85,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Hair & Nail Keratin Production"
+        },
+        {
+          "id": "MEC117",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "Moderate",
+          "evidenceSource": "NHS",
+          "name": "Supports Skin Barrier & Photoprotection"
+        },
+        {
+          "id": "MEC122",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "EFSA",
+          "name": "Supports Dermal Hydration & Water-Retention"
+        },
+        {
+          "id": "MEC123",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Epidermal Lipid Barrier & Reduces Water Loss"
+        },
+        {
+          "id": "MEC124",
+          "priority": 3,
+          "weight": 65,
+          "evidence": "Moderate",
+          "evidenceSource": "Harvard T.H. Chan School of Public Health",
+          "name": "Supports Skin Carotenoid-Based Pigmentation"
+        },
+        {
+          "id": "MEC125",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Low",
+          "evidenceSource": "EFSA",
+          "name": "Supports Dermal Collagen Protection from Glycation"
+        },
+        {
+          "id": "MEC126",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Low",
+          "evidenceSource": "British Heart Foundation",
+          "name": "Supports Scalp Microcirculation"
+        },
+        {
+          "id": "MEC135",
+          "priority": 4,
+          "weight": 80,
+          "evidence": "High",
+          "evidenceSource": "EFSA",
+          "name": "Supports Skin Cell Renewal"
+        },
+        {
+          "id": "MEC136",
+          "priority": 2,
+          "weight": 45,
+          "evidence": "Moderate",
+          "evidenceSource": "International Journal of Dermatology",
+          "name": "Supports Hair Pigmentation"
+        }
+      ],
+      "description": "Covers the skin, hair and nails — all built substantially from the same collagen and connective-tissue proteins tracked elsewhere in this taxonomy. Reuses two already-established mechanisms (Collagen Formation, Connective Tissue Integrity) rather than introducing new, unevidenced pathways — both genuinely apply here as well as under Structural, just weighted differently for a skin/hair/nail context."
+    }
+  ]
+}

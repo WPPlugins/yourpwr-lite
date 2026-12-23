@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mechanisms-schema.json",
+  "title": "Mechanisms",
+  "description": "Biological mechanisms through which foods and bioactive compounds may influence body systems, used by the Personal Wellness Report recommendation engine.",
+  "type": "object",
+  "required": ["version", "description", "mechanisms", "count"],
+  "properties": {
+    "version": { "type": "string" },
+    "description": { "type": "string" },
+    "count": { "type": "integer", "minimum": 0 },
+    "mechanisms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "name", "category", "description", "plainEnglish",
+          "evidence", "evidenceSource", "primaryBodySystems", "maturity", "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^MEC[0-9]{3}$",
+            "description": "Unique mechanism identifier."
+          },
+          "name": { "type": "string" },
+          "category": {
+            "type": "string",
+            "description": "Editorial sub-domain grouping (e.g. 'Lipid Metabolism', 'Gut Health'). Not read by engine code; for authoring organisation only."
+          },
+          "description": {
+            "type": "string",
+            "description": "A genuine, mechanism-specific scientific explanation. Must not be a templated restatement of the name."
+          },
+          "plainEnglish": {
+            "type": "string",
+            "description": "User-facing explanatory text shown directly in generated reports. Must be a real, accessible sentence, not the mechanism name restated."
+          },
+          "evidence": {
+            "type": "string",
+            "enum": ["High", "Moderate", "Low"]
+          },
+          "evidenceSource": {
+            "type": "string",
+            "description": "The body whose general guidance best fits this mechanism's evidence rating (not a citation to a specific paper) — assigned by category (e.g. Vascular Function -> British Heart Foundation).",
+            "enum": [
+              "NHS", "British Dietetic Association", "EFSA",
+              "USDA FoodData Central", "Harvard T.H. Chan School of Public Health",
+              "British Heart Foundation"
+            ]
+          },
+          "primaryBodySystems": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^BS[0-9]{3}$"
+            },
+            "minItems": 1,
+            "description": "Body system IDs this mechanism primarily affects. Resolve display names from body-systems.json at read time; do not store a denormalised name copy here."
+          },
+          "maturity": {
+            "type": "string",
+            "enum": ["Established", "Growing", "Proposed"]
+          },
+          "status": {
+            "type": "string",
+            "enum": ["Active", "Deprecated"]
+          },
+          "guardrail": {
+            "type": "string",
+            "description": "Optional scope-limiting safety note. Populate only for mechanisms that could plausibly be over-read as a medical or hormone-therapy claim (e.g. hormonal/menopausal mechanisms) - not required on every entry."
+          },
+          "citations": {
+            "type": "array",
+            "description": "Specific, individually-verified sources backing THIS mechanism's exact claim (Simon's call, 26 Sep 2026, for the Evidence Library's 'real citations' upgrade) - a real peer-reviewed study, meta-analysis or named guideline document, never just a link to evidenceSource's home page. Populate only with a source personally checked to actually support the wording in description/plainEnglish; leave empty (or omit) rather than force a loosely-related citation in. Most real claims have more than one legitimate source, hence an array rather than a single url.",
+            "items": {
+              "type": "object",
+              "required": ["title", "url"],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "The study/review/report's own title, not a paraphrase."
+                },
+                "publication": {
+                  "type": "string",
+                  "description": "Journal name, or the issuing body for a guideline/report (e.g. 'EFSA Journal', 'NHS')."
+                },
+                "year": {
+                  "type": "integer",
+                  "description": "Publication year, when known."
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "description": "A direct, currently-working link to the source itself (the paper, its DOI landing page, or the specific guideline page) - never a search results page or a site's homepage."
+                },
+                "pmid": {
+                  "type": "string",
+                  "pattern": "^[0-9]{1,9}$",
+                  "description": "The PubMed ID, for a study found through PubMed."
+                },
+                "doi": {
+                  "type": "string",
+                  "pattern": "^10\\.[0-9]{4,9}/\\S+$",
+                  "description": "The DOI, without the https://doi.org/ prefix."
+                },
+                "studyType": {
+                  "type": "string",
+                  "enum": ["meta-analysis", "systematic-review", "randomised-trial", "narrative-review", "fact-sheet"],
+                  "description": "What kind of source this is. A fact-sheet is an authority page (for example the NIH Office of Dietary Supplements), not a study."
+                },
+                "evidenceBasis": {
+                  "type": "string",
+                  "enum": ["human", "background"],
+                  "description": "human: the source studied people and bears on the effect itself. background: it explains the mechanism or compound but is not human evidence for the effect."
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,1649 @@
+[
+ {
+  "production_id": "CTX001",
+  "legacy_id": "Q01",
+  "question": "Would you like to have more energy during the day?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Yes",
+   "No"
+  ],
+  "stored_values": [
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "IMM001",
+  "legacy_id": "Q02",
+  "question": "How often do you find yourself becoming unwell?",
+  "answer_type": "frequency_4",
+  "answer_options": [
+   "Rarely",
+   "Occasionally",
+   "Several times a year",
+   "Frequently"
+  ],
+  "stored_values": [
+   0,
+   0.33,
+   0.67,
+   1
+  ],
+  "body_system_scores": {
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "DIG001",
+  "legacy_id": "Q03",
+  "question": "Some people notice bad breath or body odour that doesn't seem to have an obvious cause. Have you experienced either of these recently? Select any that apply.",
+  "answer_type": "multi_select",
+  "answer_options": [
+   "Bad breath",
+   "Unusual body odour",
+   "Neither"
+  ],
+  "stored_values": [
+   "bad_breath",
+   "body_odour",
+   "none"
+  ],
+  "score_values": [
+   1,
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y"
+  }
+ },
+ {
+  "production_id": "DIG002",
+  "legacy_id": "Q04",
+  "question": "How often do you have difficulty digesting certain foods?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "NUT001",
+  "legacy_id": "Q05",
+  "question": "How often do you eat red meat, such as beef, lamb or pork?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Less than once a week",
+   "1\u20132 times a week",
+   "3\u20134 times a week",
+   "5 or more times a week"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SAF001",
+  "legacy_id": "Q06",
+  "question": "Which of the following applies to your health history? Select any that apply",
+  "answer_type": "multi_select",
+  "answer_options": [
+   "None of these",
+   "High blood pressure",
+   "High cholesterol",
+   "Type 2 diabetes",
+   "Heart disease",
+   "Stroke or TIA",
+   "Asthma or COPD"
+  ],
+  "stored_values": [
+   "none",
+   "hypertension",
+   "cholesterol",
+   "type2_diabetes",
+   "heart_disease",
+   "stroke_tia",
+   "asthma_copd"
+  ],
+  "score_values": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS008": "Y",
+   "BS007": "Y",
+   "BS004": "Y",
+   "BS006": "Y"
+  },
+  "option_body_system_scores": {
+   "hypertension": {
+    "BS003": "Y",
+    "BS008": "Y",
+    "BS007": "Y"
+   },
+   "cholesterol": {
+    "BS003": "Y",
+    "BS008": "Y"
+   },
+   "type2_diabetes": {
+    "BS008": "Y",
+    "BS003": "Y"
+   },
+   "heart_disease": {
+    "BS003": "Y"
+   },
+   "stroke_tia": {
+    "BS003": "Y",
+    "BS004": "Y"
+   },
+   "asthma_copd": {
+    "BS006": "Y"
+   }
+  }
+ },
+ {
+  "production_id": "NUT002",
+  "legacy_id": "Q07",
+  "question": "How often do you drink alcohol?",
+  "answer_type": "frequency_4",
+  "answer_options": [
+   "Never",
+   "Occasionally (1-3 times per week)",
+   "Most days (4-6 times per week)",
+   "Daily"
+  ],
+  "stored_values": [
+   0,
+   0.33,
+   0.67,
+   1
+  ],
+  "body_system_scores": {
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "MND001",
+  "legacy_id": "Q08",
+  "question": "How often do you experience noticeable changes in your mood or emotional state?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Rarely",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS004": "Y"
+  }
+ },
+ {
+  "production_id": "SAF002",
+  "legacy_id": "Q09",
+  "question": "Do you have any diagnosed food allergies?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No"
+  ],
+  "stored_values": [
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "SAF006",
+  "legacy_id": null,
+  "question": "Which food allergies apply to you?",
+  "answer_type": "multi_select",
+  "answer_options": [
+   "Celery",
+   "Cereals containing gluten",
+   "Crustaceans",
+   "Eggs",
+   "Fish",
+   "Lupin",
+   "Milk",
+   "Molluscs",
+   "Mustard",
+   "Peanuts",
+   "Sesame",
+   "Soybeans",
+   "Tree nuts"
+  ],
+  "stored_values": null,
+  "body_system_scores": {}
+ },
+ {
+  "production_id": "SAF007",
+  "legacy_id": null,
+  "question": "How would you rate the impact on you?",
+  "answer_type": "frequency_4",
+  "answer_options": [
+   "No impact",
+   "Mild",
+   "Moderate",
+   "Severe"
+  ],
+  "stored_values": [
+   0,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "EXP001",
+  "legacy_id": "Q11",
+  "question": "Which best describes your tobacco/vape usage?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "I do not smoke/vape",
+   "I used to smoke/vape",
+   "I occasionally smoke/vape",
+   "I smoke/vape regularly",
+   "I smoke/vape heavily"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS006": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "EXP006",
+  "legacy_id": null,
+  "question": "Which best describes your tobacco smoke exposure from others?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "None",
+   "Occasional",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS006": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "COG001",
+  "legacy_id": "Q12",
+  "question": "How often do you feel mentally sharp and able to focus?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Always",
+   "Often",
+   "Sometimes",
+   "Rarely",
+   "Never"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS004": "Y"
+  }
+ },
+ {
+  "production_id": "IMM002",
+  "legacy_id": "Q13",
+  "question": "How often do you seem to catch colds or infections more easily than most people?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Rarely catch things",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Usually when an illness is circulating"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "DIG003",
+  "legacy_id": "Q14",
+  "question": "How often do you experience discomfort, bloating, heartburn or other symptoms after eating?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "After most meals"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS005": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "MND002",
+  "legacy_id": "Q15",
+  "question": "How often do you feel stressed or under pressure?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS007": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "PHY001",
+  "legacy_id": "Q16",
+  "question": "Do you currently have, or have you previously been diagnosed with, any of the following skin conditions? Select any that apply.",
+  "answer_type": "multi_select",
+  "answer_options": [
+   "Eczema / atopic dermatitis",
+   "Psoriasis",
+   "Rosacea",
+   "Another diagnosed skin condition",
+   "None of these"
+  ],
+  "stored_values": [
+   "eczema",
+   "psoriasis",
+   "rosacea",
+   "other_skin",
+   "none"
+  ],
+  "score_values": [
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS008": "Y",
+   "BS010": "Y"
+  }
+ },
+ {
+  "production_id": "PHY002",
+  "legacy_id": "Q16b",
+  "question": "How much does this skin condition currently affect your day-to-day life?",
+  "answer_type": "quality_5",
+  "answer_options": [
+   "Not at all",
+   "A little",
+   "Moderately",
+   "A lot",
+   "Severely"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS008": "Y",
+   "BS010": "Y"
+  }
+ },
+ {
+  "production_id": "NUT003",
+  "legacy_id": "Q17",
+  "question": "How often do you find yourself craving sweet or highly processed foods?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS004": "Y"
+  }
+ },
+ {
+  "production_id": "NUT004",
+  "legacy_id": "Q18",
+  "question": "Which of the following best describes your relationship with dairy products?",
+  "answer_type": "frequency_4",
+  "answer_options": [
+   "I regularly consume",
+   "I occasionally consume",
+   "I avoid by choice",
+   "I avoid because it causes symptoms"
+  ],
+  "stored_values": [
+   0.75,
+   0.25,
+   0,
+   0.75
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "MND003",
+  "legacy_id": "Q19",
+  "question": "How often do you feel motivated to do the things you enjoy?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   1,
+   0.75,
+   0.5,
+   0.25,
+   0
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SLP001",
+  "legacy_id": "Q20",
+  "question": "How would you describe the quality of your sleep?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Very good",
+   "Generally good",
+   "Variable",
+   "Often poor",
+   "Consistently poor"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS004": "Y",
+   "BS008": "Y",
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "SLP002",
+  "legacy_id": "Q21",
+  "question": "How often do you wake during the night to urinate?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS007": "Y"
+  }
+ },
+ {
+  "production_id": "EXP002",
+  "legacy_id": "Q22",
+  "question": "On a typical day, how much recreational time do you spend on screens (phone, TV, gaming, social media combined)?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "I don't use social media",
+   "Less than 30 minutes",
+   "30 minutes to 1 hour",
+   "1 to 2 hours",
+   "2 to 3 hours",
+   "More than 3 hours"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS004": "Y"
+  }
+ },
+ {
+  "production_id": "PHY003",
+  "legacy_id": "Q23",
+  "question": "Have you noticed increased hair shedding or thinning compared with your usual pattern?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No"
+  ],
+  "stored_values": [
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS010": "Y"
+  }
+ },
+ {
+  "production_id": "NUT005",
+  "legacy_id": "Q24a",
+  "question": "How often do you eat foods that are high in saturated fat?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SAF003",
+  "legacy_id": "Q24b",
+  "question": "Has a healthcare professional ever told you that you have raised cholesterol or another lipid-related issue?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No"
+  ],
+  "stored_values": [
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS003": "Y",
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "NUT006",
+  "legacy_id": "Q25",
+  "question": "How stable has your body weight been over the past year?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Very stable",
+   "Fairly stable",
+   "Fluctuates somewhat",
+   "Fluctuates significantly",
+   "Not sure"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.6,
+   1,
+   0.5
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS004": "Y",
+   "BS005": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "PHY004",
+  "legacy_id": "Q26",
+  "question": "How would you describe your physical stamina in everyday activities?",
+  "answer_type": "frequency_3",
+  "answer_options": [
+   "Strong",
+   "Normal",
+   "Weak"
+  ],
+  "stored_values": [
+   0,
+   0.5,
+   1
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS006": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "PHY005",
+  "legacy_id": "Q26b",
+  "question": "How often do you feel breathless during everyday activities, such as climbing stairs or walking briskly?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS006": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "NUT007",
+  "legacy_id": "Q27",
+  "question": "Which best describes your usual eating pattern?",
+  "answer_type": "frequency_4",
+  "answer_options": [
+   "Mostly whole/minimally processed",
+   "Mixed",
+   "Mostly processed/convenience",
+   "Highly irregular"
+  ],
+  "stored_values": [
+   0,
+   0.33,
+   0.67,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "IMM003",
+  "legacy_id": "Q28",
+  "question": "When you do become unwell, how quickly do you usually recover?",
+  "answer_type": "frequency_4",
+  "answer_options": [
+   "Very quickly",
+   "Somewhat quickly",
+   "Slowly",
+   "Very slowly"
+  ],
+  "stored_values": [
+   0,
+   0.33,
+   0.67,
+   1
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS005": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "DIG004",
+  "legacy_id": "Q29",
+  "question": "How often do you experience constipation, diarrhoea or other noticeable changes in bowel regularity?",
+  "answer_type": "frequency_3",
+  "answer_options": [
+   "Rarely",
+   "Occasionally",
+   "Frequently"
+  ],
+  "stored_values": [
+   0,
+   0.5,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "MND004",
+  "legacy_id": "Q30",
+  "question": "How often do you find it difficult to switch off or relax, even when you have the opportunity to do so?",
+  "answer_type": "frequency_3",
+  "answer_options": [
+   "Rarely",
+   "Occasionally",
+   "Frequently"
+  ],
+  "stored_values": [
+   0,
+   0.5,
+   1
+  ],
+  "body_system_scores": {
+   "BS004": "Y"
+  }
+ },
+ {
+  "production_id": "NUT008",
+  "legacy_id": "Q31",
+  "question": "How often do you eat foods that are naturally high in fibre, such as vegetables, fruit, beans, lentils, wholegrains, nuts or seeds?",
+  "answer_type": "frequency_3",
+  "answer_options": [
+   "Rarely",
+   "Occasionally",
+   "Frequently"
+  ],
+  "stored_values": [
+   1,
+   0.5,
+   0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS003": "Y"
+  }
+ },
+ {
+  "production_id": "PHY006",
+  "legacy_id": "Q32",
+  "question": "How often do you experience muscle aches, stiffness, weakness or discomfort that affects your normal activities?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Less than once a week",
+   "1 day a week",
+   "2 days a week",
+   "3 or more days a week"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.5,
+   0.8,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "EXP003",
+  "legacy_id": "Q34",
+  "question": "How much time per day do you typically spend in areas with noticeable traffic, industrial or other air pollution?",
+  "answer_type": "frequency_4",
+  "answer_options": [
+   "None",
+   "Less than 2 hours",
+   "Between 2 and 4 hours",
+   "Over 4 hours"
+  ],
+  "stored_values": [
+   0,
+   0.33,
+   0.67,
+   1
+  ],
+  "body_system_scores": {
+   "BS005": "Y",
+   "BS006": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SLP003",
+  "legacy_id": "Q35",
+  "question": "How often do you feel excessively sleepy or tired during the day?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Less than once a week",
+   "1 day a week",
+   "2 days a week",
+   "3 or more days a week"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.5,
+   0.8,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "CTX002",
+  "legacy_id": "Q36",
+  "question": "How would you describe your appetite recently?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Normal",
+   "Increased",
+   "Variable",
+   "Reduced"
+  ],
+  "stored_values": [
+   0,
+   0.33,
+   0.67,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SLP004",
+  "legacy_id": "Q37",
+  "question": "How many caffeinated drinks do you typically have each day?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "None",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5 or more"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SLP005",
+  "legacy_id": "Q37b",
+  "question": "When do you usually have your last caffeinated drink of the day?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Before midday",
+   "12pm to 2pm",
+   "2pm to 4pm",
+   "4pm to 6pm",
+   "After 6pm",
+   "It varies considerably"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   1.0,
+   0.5
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "MND005",
+  "legacy_id": "Q38",
+  "question": "How often do you feel irritable, impatient or easily frustrated?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Less than once a week",
+   "1 day a week",
+   "2 days a week",
+   "3 or more days a week"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.5,
+   0.8,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS004": "Y",
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "SAF004",
+  "legacy_id": "Q39",
+  "question": "Do you have any food, chemical or environmental sensitivities or intolerances that we should take into account?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No"
+  ],
+  "stored_values": [
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS005": "Y"
+  }
+ },
+ {
+  "production_id": "PHY007",
+  "legacy_id": "Q41",
+  "question": "How often do you experience joint pain, stiffness, reduced mobility or weakness that affects your normal activities?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Less than once a week",
+   "1 day a week",
+   "2 days a week",
+   "3 or more days a week"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.5,
+   0.8,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS005": "Y",
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "MND006",
+  "legacy_id": "Q42",
+  "question": "How often do you find your mind racing or unable to settle?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Occasionally",
+   "Sometimes",
+   "Often",
+   "Very often"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "MND007",
+  "legacy_id": "Q43",
+  "question": "How easily do you bounce back after a stressful day?",
+  "answer_type": "quality_5",
+  "answer_options": [
+   "Very easily",
+   "Fairly easily",
+   "Moderately",
+   "With some difficulty",
+   "With great difficulty"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "PHY008",
+  "legacy_id": "Q44",
+  "question": "How much moderate or vigorous physical activity do you typically do each week?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Less than 30 minutes",
+   "30 to 59 minutes",
+   "60 to 149 minutes",
+   "150 to 299 minutes",
+   "300 minutes or more",
+   "I'm not sure"
+  ],
+  "stored_values": [
+   1,
+   0.8,
+   0.5,
+   0.2,
+   0,
+   0.5
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS005": "Y",
+   "BS006": "Y",
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "PHY009",
+  "legacy_id": null,
+  "question": "How often do you do activities that strengthen your muscles?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Never",
+   "Less than once a week",
+   "1 day a week",
+   "2 days a week",
+   "3 or more days a week"
+  ],
+  "stored_values": [
+   1,
+   0.8,
+   0.5,
+   0.2,
+   0
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS005": "Y",
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "PHY010",
+  "legacy_id": null,
+  "question": "How often do you do stretching, mobility work, or flexibility exercises (such as yoga, Pilates, or a dedicated stretching routine)?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Daily",
+   "A few times a week",
+   "Occasionally",
+   "Rarely",
+   "Never"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "EXP004",
+  "legacy_id": "Q45",
+  "question": "How often do you experience persistent or recurring congestion, excess mucus, wheezing or similar breathing symptoms?",
+  "answer_type": "frequency_4",
+  "answer_options": [
+   "Rarely",
+   "Occasionally",
+   "Several times a year",
+   "Frequently"
+  ],
+  "stored_values": [
+   0,
+   0.33,
+   0.67,
+   1
+  ],
+  "body_system_scores": {
+   "BS002": "Y"
+  }
+ },
+ {
+  "production_id": "LIF001",
+  "legacy_id": "Q46",
+  "question": "Do you currently experience menstrual or cycle-related changes or symptoms that you would like to take into account?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No / Not applicable"
+  ],
+  "stored_values": [
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS002": "Y"
+  }
+ },
+ {
+  "production_id": "LIF002",
+  "legacy_id": "Q47",
+  "question": "Are you experiencing perimenopause, menopause or related life-stage changes that you would like to take into account?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No / Not applicable"
+  ],
+  "stored_values": [
+   1,
+   0
+  ],
+  "body_system_scores": {
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SAF005",
+  "legacy_id": "Q48",
+  "question": "Are you currently receiving medical treatment or managing a diagnosed long-term health condition?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No / Not applicable",
+   "Prefer not to say"
+  ],
+  "stored_values": [
+   1,
+   0,
+   null
+  ],
+  "body_system_scores": {}
+ },
+ {
+  "production_id": "SAF008",
+  "legacy_id": "NEW-06",
+  "question": "Do you regularly take any prescribed medicines, including injections such as those used for weight loss or diabetes?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No",
+   "Prefer not to say"
+  ],
+  "stored_values": [
+   1,
+   0,
+   "prefer_not_to_say"
+  ],
+  "body_system_scores": {}
+ },
+ {
+  "production_id": "LIF003",
+  "legacy_id": "NEW-07",
+  "question": "Are you pregnant, trying to conceive or breastfeeding?",
+  "answer_type": "radio",
+  "answer_options": [
+   "Yes",
+   "No"
+  ],
+  "stored_values": [
+   1,
+   0
+  ],
+  "body_system_scores": {}
+ },
+ {
+  "production_id": "EXP005",
+  "legacy_id": "NEW-01",
+  "question": "On a typical day, how much time do you spend sitting or otherwise inactive while awake?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Less than 2 hours",
+   "2 to 4 hours",
+   "4 to 6 hours",
+   "6 to 8 hours",
+   "More than 8 hours"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS004": "Y",
+   "BS005": "Y",
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "NUT009",
+  "legacy_id": "NEW-02",
+  "question": "In a typical week, how often do you eat highly processed or ultra-processed foods such as packaged snacks, processed meats, ready meals, sweets, biscuits or similar convenience foods?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Rarely or never",
+   "1\u20132 times",
+   "3\u20134 times",
+   "5\u20137 times",
+   "8\u201310 times",
+   "More than 10 times",
+   "I'm not sure"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0,
+   0.5
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS005": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "NUT010",
+  "legacy_id": "NEW-03",
+  "question": "On a typical day, how many portions of fruit and vegetables do you eat?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Less than 1 portion",
+   "1\u20132 portions",
+   "3\u20134 portions",
+   "5 portions",
+   "More than 5 portions",
+   "I'm not sure"
+  ],
+  "stored_values": [
+   1,
+   0.8,
+   0.5,
+   0.2,
+   0,
+   0.5
+  ],
+  "body_system_scores": {
+   "BS001": "Y",
+   "BS002": "Y",
+   "BS003": "Y",
+   "BS005": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SLP006",
+  "legacy_id": "NEW-04",
+  "question": "How many hours of sleep do you usually get on a typical night?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Less than 5 hours",
+   "5\u20136 hours",
+   "6\u20137 hours",
+   "7\u20138 hours",
+   "More than 8 hours",
+   "It varies considerably",
+   "I'm not sure"
+  ],
+  "stored_values": [
+   0.8,
+   0.6,
+   0.4,
+   0.0,
+   0.2,
+   0.8,
+   0.4
+  ],
+  "body_system_scores": {
+   "BS003": "Y",
+   "BS008": "Y",
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "MND008",
+  "legacy_id": "NEW-05",
+  "question": "How often do you feel you have enough meaningful social connection and support in your life?",
+  "answer_type": "frequency_5",
+  "answer_options": [
+   "Always",
+   "Often",
+   "Sometimes",
+   "Rarely",
+   "Never"
+  ],
+  "stored_values": [
+   0,
+   0.2,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "body_system_scores": {
+   "BS002": "Y",
+   "BS004": "Y"
+  }
+ },
+ {
+  "production_id": "URI001",
+  "legacy_id": null,
+  "question": "Compared to what's normal for you, how would you describe your urinary frequency recently?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "About the same as usual",
+   "More frequent than usual",
+   "Less frequent than usual",
+   "Not sure"
+  ],
+  "stored_values": [
+   0,
+   1,
+   0.5,
+   0.25
+  ],
+  "body_system_scores": {
+   "BS007": "Y"
+  }
+ },
+ {
+  "production_id": "SLP007",
+  "legacy_id": null,
+  "question": "How consistent are your sleep and wake times from day to day?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Very consistent",
+   "Fairly consistent",
+   "Somewhat irregular",
+   "Highly irregular",
+   "Not sure"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.6,
+   1,
+   0.5
+  ],
+  "body_system_scores": {
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "SLP008",
+  "legacy_id": null,
+  "question": "In the hour before bed, how much time do you typically spend on a phone, tablet or other screen?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "None",
+   "Less than 15 minutes",
+   "15\u201330 minutes",
+   "30\u201360 minutes",
+   "More than 60 minutes"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "NUT011",
+  "legacy_id": null,
+  "question": "How often do you include a source of protein (such as meat, fish, eggs, dairy, beans, lentils or tofu) in your meals?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "With most meals",
+   "With about half my meals",
+   "Occasionally",
+   "Rarely",
+   "I'm not sure"
+  ],
+  "stored_values": [
+   0,
+   0.33,
+   0.67,
+   1,
+   0.5
+  ],
+  "body_system_scores": {
+   "BS008": "Y",
+   "BS009": "Y"
+  }
+ },
+ {
+  "production_id": "MND009",
+  "legacy_id": null,
+  "question": "How often do you practise deliberate relaxation, such as mindfulness, meditation, or slow breathing exercises?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Daily",
+   "A few times a week",
+   "Occasionally",
+   "Rarely",
+   "Never"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "EXP007",
+  "legacy_id": null,
+  "question": "On a typical day, how much time do you spend outdoors in daylight?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "More than 60 minutes",
+   "30\u201360 minutes",
+   "15\u201330 minutes",
+   "Less than 15 minutes",
+   "Rarely go outdoors"
+  ],
+  "stored_values": [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "body_system_scores": {
+   "BS004": "Y",
+   "BS008": "Y"
+  }
+ },
+ {
+  "production_id": "URI002",
+  "legacy_id": null,
+  "question": "On a typical day, how much water or other fluids do you drink?",
+  "answer_type": "single_select",
+  "answer_options": [
+   "Less than 1 litre",
+   "1\u20131.5 litres",
+   "1.5\u20132 litres",
+   "2\u20133 litres",
+   "More than 3 litres",
+   "I'm not sure"
+  ],
+  "stored_values": [
+   1,
+   0.75,
+   0.5,
+   0.1,
+   0,
+   0.5
+  ],
+  "body_system_scores": {
+   "BS007": "Y"
+  }
+ }
+]

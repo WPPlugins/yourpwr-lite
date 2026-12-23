@@ -1,0 +1,55 @@
+{
+  "version": "1.2",
+  "bodySystems": [
+    {
+      "id": "BS001",
+      "name": "Digestive System",
+      "reportSummary": "Your digestive system breaks down food and absorbs the nutrients your body needs to function - supporting it well underpins much of what else shows up in your results, from energy levels to nutrient status."
+    },
+    {
+      "id": "BS002",
+      "name": "Intestinal System",
+      "reportSummary": "Your intestinal system, including the gut microbiome, plays a central role in digestion, immune function and nutrient absorption - a varied, fibre-rich diet helps keep your gut bacteria well fed."
+    },
+    {
+      "id": "BS003",
+      "name": "Circulatory System",
+      "reportSummary": "Your circulatory system carries oxygen, nutrients and hormones around the body via the heart and blood vessels - supporting healthy circulation is closely tied to energy, cardiovascular health and everyday vitality."
+    },
+    {
+      "id": "BS004",
+      "name": "Brain & Nervous System",
+      "reportSummary": "Your brain and nervous system govern everything from mood and focus to sleep and stress response - nutritional support here is often linked to mental clarity, resilience to stress and quality of rest."
+    },
+    {
+      "id": "BS005",
+      "name": "Immune System",
+      "reportSummary": "Your immune system defends the body against everyday challenges and helps manage inflammation - a varied, nutrient-rich diet helps it do its everyday job."
+    },
+    {
+      "id": "BS006",
+      "name": "Respiratory System",
+      "reportSummary": "Your respiratory system brings oxygen into the body and removes carbon dioxide, work that underpins energy and physical performance - good nutrition supports normal lung function and stamina."
+    },
+    {
+      "id": "BS007",
+      "name": "Urinary System",
+      "reportSummary": "Your urinary system filters waste from the blood and helps regulate fluid balance - keeping it well supported, including drinking enough fluid, plays a quiet but important role in everyday wellbeing."
+    },
+    {
+      "id": "BS008",
+      "name": "Glandular System",
+      "reportSummary": "Your glandular (endocrine) system produces the hormones that regulate metabolism, energy, mood and more - good nutrition supports steady energy levels and the body's normal hormone production."
+    },
+    {
+      "id": "BS009",
+      "name": "Structural System",
+      "reportSummary": "Your structural system - bones, joints and connective tissue - supports movement and physical resilience. Supporting it is especially relevant for mobility, joint comfort and long-term physical function."
+    },
+    {
+      "id": "BS010",
+      "name": "Skin, Hair & Nails",
+      "reportSummary": "Your skin, hair and nails are all built from the same collagen and connective-tissue proteins, and reflect a lot of what's happening elsewhere in the body - supporting them well is closely linked to skin condition, hair strength and nail resilience."
+    }
+  ]
+}

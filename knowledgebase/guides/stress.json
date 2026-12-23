@@ -1,0 +1,628 @@
+{
+  "id": "stress",
+  "quiz": "stress",
+  "version": "1",
+  "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+  "title": "Top Tips for Calmer Days",
+  "subtitle": "A short, practical guide to handling stress and switching off, with ideas picked for you",
+  "file_name": "Top-Tips-for-Calmer-Days.pdf",
+  "offer": {
+    "heading": "Get your free stress guide",
+    "text": "We will email you a copy of our Top Tips for Calmer Days guide. It is a short, practical read, and the first pages are picked for you from the answers you just gave.",
+    "button": "Email me the guide",
+    "email_label": "Your email address",
+    "consent_guide": "Please email me the Top Tips for Calmer Days guide. I understand you will keep my email address to send it to me.",
+    "consent_marketing": "I would also like to hear from {contact} by email about stress and wellness. I can stop these at any time."
+  },
+  "email": {
+    "subject": "Your Top Tips for Calmer Days guide",
+    "intro": "Thank you for taking the Stress & Calm Check. Your guide is ready, with the pages picked for you at the front.",
+    "button": "Open my stress guide",
+    "quiz_text": "When you want a fuller, more personal answer, the full assessment takes about 15 minutes.",
+    "quiz_button": "Take the full assessment"
+  },
+  "intro": {
+    "heading": "How to use this guide",
+    "paragraphs": [
+      "Almost everyone feels under pressure at times, and a little stress can even be useful. The trouble starts when it builds up and you cannot switch off. This guide gathers the habits that the NHS most often suggests for coping with stress, in plain language, so you can pick a few to try rather than changing everything at once.",
+      "The numbered pages near the front are chosen from the answers you gave in the Stress & Calm Check. Start there. Give each change two to three weeks before you decide whether it is helping. If stress feels severe, or you are struggling to cope, please read the page on when to talk to your GP, and do not wait."
+    ],
+    "full_extra": "The stress and mood diary near the end helps you see for yourself what builds your stress up and what helps."
+  },
+  "how_it_works": {
+    "heading": "A quick look at stress",
+    "paragraphs": [
+      "Stress is the body's response to feeling threatened or under pressure. A small amount can be useful, helping you act quickly or focus. Too much, especially when it feels out of your control, can affect your mood, your health and your relationships. Long-term or severe stress can lead to physical, mental and emotional exhaustion, sometimes called burnout.",
+      "Stress shows up differently in different people, and you may notice it in your body, your thoughts or your habits first. Everyday habits can make a real difference, but they are not a substitute for help when you need it."
+    ],
+    "facts_heading": "Common signs of stress, and what causes it",
+    "facts": [
+      "Feelings and thoughts: irritability, anger, tearfulness, worry, racing thoughts, trouble making decisions, feeling overwhelmed.",
+      "In the body: headaches, stomach problems, muscle aches, dizziness, feeling faint or sick.",
+      "In habits: changes in eating or exercise, drinking or smoking more, and avoiding people or things you used to enjoy.",
+      "Common causes: pressure at work, school or home, money or housing worries, relationship difficulties, big life changes, illness, and feeling lonely or unsupported."
+    ]
+  },
+  "chapters": [
+    {
+      "id": "calm",
+      "title": "Calming your body and mind",
+      "intro": "Breathing, a little mindfulness, proper time off and good sleep are the quickest ways to take the heat out of a busy mind."
+    },
+    {
+      "id": "basics",
+      "title": "Looking after the basics",
+      "intro": "Movement, fresh air, regular meals and going easy on quick fixes all make stress easier to carry."
+    },
+    {
+      "id": "people",
+      "title": "People, pressure and perspective",
+      "intro": "Connection, small steps, taking control of what you can and being kind to yourself make a big difference over time."
+    }
+  ],
+  "tips": [
+    {
+      "id": "breathing",
+      "chapter": "calm",
+      "title": "Use your breath to calm down",
+      "weight": 1.2,
+      "default_rank": 1,
+      "triggers": [
+        {
+          "q": "MND006",
+          "min": 1,
+          "reason": "You told us your mind races or cannot settle very often."
+        },
+        {
+          "q": "MND006",
+          "min": 0.75,
+          "reason": "You told us your mind often races or cannot settle."
+        },
+        {
+          "q": "MND002",
+          "min": 1,
+          "reason": "You told us you feel stressed or under pressure very often."
+        },
+        {
+          "q": "MND002",
+          "min": 0.75,
+          "reason": "You told us you often feel stressed or under pressure."
+        }
+      ],
+      "paragraphs": [
+        "Short breathing exercises are one of the quickest ways to calm down during the day, and the NHS suggests them for stress. You can do them anywhere, and they get easier with practice."
+      ],
+      "do": [
+        "Sit in a supported chair, stand or lie down, and loosen anything tight. Breathe in gently through your nose and out through your mouth, letting the breath flow deep into your belly.",
+        "If it helps, count from 1 to 5 as you breathe in and again as you breathe out. You may not reach 5 at first, and you should not force it.",
+        "Aim for at least 5 minutes, and make it part of your daily routine rather than something kept for a crisis."
+      ],
+      "note": "If a breathing exercise makes you feel unwell, stop and try something else."
+    },
+    {
+      "id": "mindful",
+      "chapter": "calm",
+      "title": "Try a little mindfulness",
+      "weight": 1.0,
+      "default_rank": 5,
+      "triggers": [
+        {
+          "q": "MND009",
+          "min": 1,
+          "reason": "You told us you never practise deliberate relaxation, such as mindfulness or slow breathing."
+        },
+        {
+          "q": "MND009",
+          "min": 0.75,
+          "reason": "You told us you rarely practise deliberate relaxation, such as mindfulness or slow breathing."
+        },
+        {
+          "q": "MND009",
+          "min": 0.5,
+          "reason": "You told us you only occasionally practise deliberate relaxation."
+        }
+      ],
+      "paragraphs": [
+        "Mindfulness means paying attention, moment by moment, to your thoughts, feelings, body and surroundings, and noticing thoughts as passing events rather than letting them take over. Studies show it can help with stress, anxiety and low mood."
+      ],
+      "do": [
+        "Notice everyday sensations: the taste of your food, or the air moving as you walk.",
+        "Choose a regular moment each day, such as your commute or a lunchtime walk, to pay attention to what is around you.",
+        "When you notice you are stuck replaying the past or worrying about the future, gently bring your attention back to the present."
+      ],
+      "note": "Mindfulness is not right for everyone, and some people find it makes them feel worse. If that happens, stop and speak to your GP."
+    },
+    {
+      "id": "switch_off",
+      "chapter": "calm",
+      "title": "Make time to switch off",
+      "weight": 1.3,
+      "default_rank": 3,
+      "triggers": [
+        {
+          "q": "MND004",
+          "min": 1,
+          "reason": "You told us you frequently find it difficult to switch off or relax."
+        },
+        {
+          "q": "MND004",
+          "min": 0.5,
+          "reason": "You told us you occasionally find it difficult to switch off or relax."
+        },
+        {
+          "q": "MND007",
+          "min": 1,
+          "reason": "You told us you bounce back from a stressful day with great difficulty."
+        },
+        {
+          "q": "MND007",
+          "min": 0.75,
+          "reason": "You told us you bounce back from a stressful day with some difficulty."
+        }
+      ],
+      "paragraphs": [
+        "Switching off is hard when your mind is busy, and recovering from a stressful day is hard if it carries on all evening. The NHS suggests setting aside regular time for yourself, away from work, for socialising, relaxing or exercise."
+      ],
+      "do": [
+        "Mark the end of the day with something that tells your mind it is over: a walk, a shower, music or a hobby.",
+        "Protect a regular slot for yourself each week, and treat it like an appointment.",
+        "Write down your worries, or tomorrow's to-do list, before you wind down, so your mind does not have to hold on to them. Planning small things to look forward to also helps."
+      ]
+    },
+    {
+      "id": "sleep",
+      "chapter": "calm",
+      "title": "Protect your sleep",
+      "weight": 1.2,
+      "default_rank": 6,
+      "triggers": [
+        {
+          "q": "SLP001",
+          "min": 1,
+          "reason": "You told us your sleep is consistently poor."
+        },
+        {
+          "q": "SLP001",
+          "min": 0.75,
+          "reason": "You told us your sleep is often poor."
+        },
+        {
+          "q": "SLP001",
+          "min": 0.5,
+          "reason": "You told us your sleep quality is variable."
+        }
+      ],
+      "paragraphs": [
+        "Worry, stress and anxiety can make it harder to sleep, and poor sleep makes the next day feel harder to cope with. Looking after your sleep is one of the kindest things you can do for your mood."
+      ],
+      "do": [
+        "Wind down for an hour or so before bed with reading, calming music, a podcast or breathing exercises, and keep phones, tablets and computers out of that last hour.",
+        "If you worry in bed, make a list of what you need to do tomorrow before you go to sleep.",
+        "Go to bed and get up at similar times, and keep your bedroom quiet, dark and cool."
+      ],
+      "note": "If sleep is your biggest issue, our short Sleep Check looks at that one area in more detail."
+    },
+    {
+      "id": "move",
+      "chapter": "basics",
+      "title": "Be active to ease the tension",
+      "weight": 1.2,
+      "default_rank": 2,
+      "triggers": [
+        {
+          "q": "PHY008",
+          "min": 1,
+          "reason": "You told us you do less than 30 minutes of moderate or vigorous activity a week."
+        },
+        {
+          "q": "PHY008",
+          "min": 0.8,
+          "reason": "You told us you do 30 to 59 minutes of moderate or vigorous activity a week."
+        }
+      ],
+      "paragraphs": [
+        "Exercise will not make stress disappear, but it can release built-up tension, calm intense feelings and help you think more clearly. The NHS suggests adults build up to at least 150 minutes of moderate activity a week."
+      ],
+      "do": [
+        "Choose something you enjoy: walking, swimming, yoga, cycling, dancing or gardening all count.",
+        "Start with a 10-minute walk when you feel tense, and add a little more each week. Short bursts are fine."
+      ],
+      "note": "If you have not been active for a while or have a health condition, speak to your GP before starting something new."
+    },
+    {
+      "id": "outdoors",
+      "chapter": "basics",
+      "title": "Get outside",
+      "weight": 1.0,
+      "default_rank": 7,
+      "triggers": [
+        {
+          "q": "EXP007",
+          "min": 1,
+          "reason": "You told us you rarely go outdoors."
+        },
+        {
+          "q": "EXP007",
+          "min": 0.75,
+          "reason": "You told us you spend less than 15 minutes a day outdoors in daylight."
+        }
+      ],
+      "paragraphs": [
+        "The NHS includes spending time outdoors among its tips for looking after your mental wellbeing. A break outside can make a stressful day feel more manageable, and it is free."
+      ],
+      "do": [
+        "Step outside for a short walk at lunchtime or after work, even for 10 to 15 minutes.",
+        "Take a phone call outdoors, or eat your lunch somewhere green if you can.",
+        "Combine it with other habits: a walk with a friend does your activity, your connection and your fresh air in one go."
+      ]
+    },
+    {
+      "id": "alcohol",
+      "chapter": "basics",
+      "title": "Go easy on alcohol, caffeine and other quick fixes",
+      "weight": 1.1,
+      "default_rank": 8,
+      "triggers": [
+        {
+          "q": "NUT002",
+          "min": 1,
+          "reason": "You told us you drink alcohol every day."
+        },
+        {
+          "q": "NUT002",
+          "min": 0.67,
+          "reason": "You told us you drink alcohol on most days."
+        }
+      ],
+      "paragraphs": [
+        "Alcohol, cigarettes and caffeine can feel like relief in the short term but tend to cause longer-term problems, and the NHS advises against using alcohol or cigarettes to cope with anxiety or low mood, as they can make mental health worse. For alcohol, the NHS advises not regularly drinking more than 14 units a week, spread over three or more days."
+      ],
+      "do": [
+        "Notice when you reach for a drink, a cigarette or another coffee. Is it a habit, or a way of coping with a hard day?",
+        "Swap one for something else: a short walk, a call to a friend, or a herbal tea.",
+        "Cutting back on alcohol and caffeine can lift your mood and help you sleep."
+      ],
+      "note": "If drinking is your main way of coping, or you cannot cut down, please talk to your GP. Help is available."
+    },
+    {
+      "id": "eat",
+      "chapter": "basics",
+      "title": "Eat regularly to keep your energy steady",
+      "weight": 0.9,
+      "default_rank": 9,
+      "triggers": [
+        {
+          "q": "COG001",
+          "min": 1,
+          "reason": "You told us you are never mentally sharp and able to focus."
+        },
+        {
+          "q": "COG001",
+          "min": 0.75,
+          "reason": "You told us you are only rarely mentally sharp and able to focus."
+        }
+      ],
+      "paragraphs": [
+        "When you are stressed it is easy to skip meals or grab whatever is quick. The NHS suggests eating regular, healthy meals to keep your energy steady when you feel anxious or low."
+      ],
+      "do": [
+        "Aim for regular meals with a higher-fibre starchy food, some protein, and vegetables or fruit.",
+        "Keep easy options at home for busy days: eggs, tinned beans, frozen vegetables, wholemeal bread.",
+        "Drink enough through the day. The NHS suggests about 6 to 8 glasses of fluid."
+      ],
+      "note": "If worries about food or weight are taking over, please talk to your GP."
+    },
+    {
+      "id": "connect",
+      "chapter": "people",
+      "title": "Stay connected",
+      "weight": 1.2,
+      "default_rank": 4,
+      "triggers": [
+        {
+          "q": "MND008",
+          "min": 1,
+          "reason": "You told us you never feel you have enough meaningful social connection and support."
+        },
+        {
+          "q": "MND008",
+          "min": 0.75,
+          "reason": "You told us you rarely feel you have enough meaningful social connection and support."
+        },
+        {
+          "q": "MND008",
+          "min": 0.5,
+          "reason": "You told us you only sometimes feel you have enough meaningful social connection and support."
+        }
+      ],
+      "paragraphs": [
+        "Spending time with friends and family, and talking about how you feel, helps even when you do not feel like it. The NHS says contact can be online, by phone or in person, and that helping other people counts too."
+      ],
+      "do": [
+        "Reach out to one person this week: call, message or suggest a walk.",
+        "Talk to someone you trust about what is on your mind, such as a friend, family member or colleague.",
+        "Do something for someone else, however small."
+      ],
+      "note": "If you have no one to talk to, Samaritans are free to call on 116 123, at any time."
+    },
+    {
+      "id": "spark",
+      "chapter": "people",
+      "title": "Take small, achievable steps",
+      "weight": 1.2,
+      "default_rank": 10,
+      "triggers": [
+        {
+          "q": "MND003",
+          "min": 1,
+          "reason": "You told us you never feel motivated to do the things you enjoy."
+        },
+        {
+          "q": "MND003",
+          "min": 0.75,
+          "reason": "You told us you only occasionally feel motivated to do the things you enjoy."
+        }
+      ],
+      "paragraphs": [
+        "When motivation is low, trying to do everything at once feels overwhelming. The NHS suggests setting small, achievable goals and planning small things to look forward to."
+      ],
+      "do": [
+        "Pick one small thing and start it. Stopping is allowed; starting is the goal.",
+        "Break bigger jobs into smaller steps, and notice your progress as you go.",
+        "Plan something to look forward to each week, however small."
+      ],
+      "note": "Losing interest in things you used to enjoy, or feeling low most days, is worth talking to your GP about. Support is available."
+    },
+    {
+      "id": "control",
+      "chapter": "people",
+      "title": "Take control of what you can",
+      "weight": 1.1,
+      "default_rank": 11,
+      "triggers": [
+        {
+          "q": "MND002",
+          "min": 1,
+          "reason": "You told us you feel stressed or under pressure very often."
+        },
+        {
+          "q": "MND002",
+          "min": 0.75,
+          "reason": "You told us you often feel stressed or under pressure."
+        }
+      ],
+      "paragraphs": [
+        "Feeling powerless tends to make stress worse. The NHS suggests focusing on what you can influence and accepting what you cannot change."
+      ],
+      "do": [
+        "Write a list, put the most important task first, leave the least important until last, and accept that you cannot do everything.",
+        "Plan ahead for demanding days with lists and preparation, and break large tasks into smaller steps.",
+        "If the pressure comes from work, caring or money, ask someone for support rather than carrying it alone."
+      ]
+    },
+    {
+      "id": "thoughts",
+      "chapter": "people",
+      "title": "Notice your thoughts, and be kind to yourself",
+      "weight": 1.0,
+      "default_rank": 12,
+      "triggers": [
+        {
+          "q": "MND001",
+          "min": 1,
+          "reason": "You told us your mood or emotional state changes noticeably very often."
+        },
+        {
+          "q": "MND001",
+          "min": 0.75,
+          "reason": "You told us your mood or emotional state often changes noticeably."
+        },
+        {
+          "q": "MND005",
+          "min": 1,
+          "reason": "You told us you feel irritable, impatient or easily frustrated on three or more days a week."
+        },
+        {
+          "q": "MND005",
+          "min": 0.8,
+          "reason": "You told us you feel irritable, impatient or easily frustrated on two days a week."
+        }
+      ],
+      "paragraphs": [
+        "Stress and low mood can make thoughts run in unhelpful loops. The NHS suggests noticing unhelpful patterns of thinking, practising looking at things differently, and noting a few good things each day."
+      ],
+      "do": [
+        "At the end of the day, write down three things that went well or that you are grateful for.",
+        "When a worry loops, ask whether you can do anything about it. If you can, take a small step; if not, practise letting it go.",
+        "Notice whether irritability or mood swings come when you are tired, hungry or stretched, and plan around those times."
+      ],
+      "note": "If your thoughts feel too heavy to manage alone, talk to your GP, or in England refer yourself to NHS Talking Therapies."
+    }
+  ],
+  "foods": {
+    "heading": "Eating well when life is busy",
+    "list_heading": "Everyday foods to keep you steady",
+    "intro": "No food is a cure for stress or low mood, and no \"calming diet\" has been proven to work. Regular meals and a varied diet help keep your energy steady, which makes difficult days easier to handle. These are everyday foods that the NHS and dietitians often point to.",
+    "list": [
+      {
+        "name": "Porridge oats and other wholegrains",
+        "why": "Higher-fibre starchy foods that release their energy more slowly. A bowl of porridge is an easy start to a busy day."
+      },
+      {
+        "name": "Eggs",
+        "why": "A source of protein, quick to prepare, and the yolk contains vitamin D."
+      },
+      {
+        "name": "Oily fish",
+        "why": "Salmon, sardines, trout and mackerel. The NHS suggests at least one portion of oily fish a week as part of a balanced diet."
+      },
+      {
+        "name": "Beans, lentils and chickpeas",
+        "why": "Protein and fibre in one cheap food. Easy to add to soups, stews and salads."
+      },
+      {
+        "name": "Leafy greens and other vegetables",
+        "why": "Fibre, folate and plenty of variety. Frozen vegetables count towards your five a day."
+      },
+      {
+        "name": "Fruit, especially berries and bananas",
+        "why": "Fibre and natural sweetness. Fresh, frozen, tinned and dried all count."
+      },
+      {
+        "name": "Nuts and seeds",
+        "why": "A handful makes a good snack, with fibre, protein and healthy fats."
+      },
+      {
+        "name": "Wholemeal bread and brown rice",
+        "why": "Simple swaps that make a higher-fibre meal without much effort."
+      },
+      {
+        "name": "Yoghurt",
+        "why": "Protein and calcium, and easy to add to breakfast. Choose unsweetened."
+      },
+      {
+        "name": "Water, herbal tea and decaf",
+        "why": "Drinking enough matters, and these are easy swaps for caffeinated drinks later in the day."
+      }
+    ],
+    "personal_heading": "Foods picked for you",
+    "personal_intro": "These foods score well for the body system behind stress and focus in our food and nutrient data, and they respect any allergies and ways of eating you told us about.",
+    "note": "Food is one part of a wider picture. The full assessment asks about your wider health, diet and lifestyle, including the UK-recognised SCOFF questions about how you feel about eating, and gives a richer, more personal answer."
+  },
+  "extras": {
+    "heading": "Remedies, supplements and quick fixes: worth knowing",
+    "intro": "Many products promise instant calm. Here is a balanced view.",
+    "items": [
+      {
+        "title": "Herbal remedies such as St John's wort",
+        "text": "Herbal does not mean harmless. Cancer Research UK notes that St John's wort can change how well some medicines work, making them stronger or weaker, including warfarin, some contraceptive pills and some antidepressants. Please speak to your doctor or pharmacist before using it."
+      },
+      {
+        "title": "Supplements for stress, mood or \"calm\"",
+        "text": "Many are sold with big promises, but none replaces dealing with what is causing the stress, and a varied diet means most people do not need them. If you want to try one, ask a pharmacist first, particularly if you take regular medicines or are pregnant or breastfeeding."
+      },
+      {
+        "title": "Alcohol as a way to cope",
+        "text": "A drink can feel like it takes the edge off, but the NHS advises against using alcohol to cope with anxiety or low mood, as it can make mental health worse. Try one of the other ideas in this guide, and talk to your GP if drinking is becoming your main way of coping."
+      },
+      {
+        "title": "Burnout and \"adrenal fatigue\"",
+        "text": "The NHS describes burnout as the physical, mental and emotional exhaustion that long-term or severe stress can lead to. If you think you are heading that way, speak to your GP. \"Adrenal fatigue\" is different: it is not a recognised medical diagnosis, according to the Endocrine Society, and doctors warn the label can lead to the real cause of symptoms being missed."
+      },
+      {
+        "title": "Apps, courses and relaxation tools",
+        "text": "There are many apps and courses, and some people find them helpful. The NHS has free mental wellbeing audio guides, which are a good place to start before paying for anything. If a technique makes you feel worse, stop."
+      }
+    ]
+  },
+  "gp": {
+    "heading": "When to talk to your GP",
+    "intro": "Most stress eases with the habits in this guide, but it can also be a sign of something that needs help. Please speak to your GP, pharmacist or NHS 111 if any of these sounds like you.",
+    "items": [
+      {
+        "title": "Low mood that will not lift",
+        "text": "Feeling sad, flat or hopeless for two weeks or more, losing interest in life, or struggling to concentrate. Low mood that lasts this long may be depression, which is common and treatable."
+      },
+      {
+        "title": "Anxiety, worry or panic that is hard to control",
+        "text": "Constant worry, a racing heart, or sudden intense fear. Panic attacks usually last 5 to 20 minutes and are not dangerous, but if they keep coming back, or you are avoiding things because of them, speak to your GP."
+      },
+      {
+        "title": "Struggling to cope, or stress that feels severe",
+        "text": "If stress is getting in the way of your daily life, or what you are trying yourself is not helping, please do not wait. In England you can refer yourself to NHS Talking Therapies without seeing a GP, or ask your GP to help."
+      },
+      {
+        "title": "Physical symptoms that worry you",
+        "text": "Headaches, stomach problems, aches, dizziness, or feeling faint. Chest pain or high blood pressure should always be checked; if chest pain is severe, call 999."
+      },
+      {
+        "title": "Sleep that stays poor, or drinking, smoking or other substances to cope",
+        "text": "Trouble sleeping most nights for weeks, or relying on alcohol or other substances to get through. Both are common, and your GP or pharmacist can suggest help."
+      },
+      {
+        "title": "Thoughts of harming yourself",
+        "text": "If you have thoughts of suicide or self-harm, or feel you cannot keep yourself safe, get help straight away: call 999 or go to A&E. You can also call Samaritans free on 116 123 at any time."
+      }
+    ],
+    "medicines_note": "If you are pregnant or breastfeeding, take regular medicines, or have a long-term health condition, check with your GP, midwife or pharmacist before changing your diet or trying supplements or herbal remedies. Never stop a prescribed medicine without advice."
+  },
+  "diary": {
+    "heading": "Your 7-day stress and mood diary",
+    "intro": "Fill this in for a week or two, then look for patterns before you decide what to change. Many people spot the link between poor nights, packed days, skipped breaks or late caffeine and the days that felt hardest.",
+    "columns": [
+      "Day",
+      "Stress 1 to 10 (morning, afternoon, evening)",
+      "What was on my mind",
+      "What helped",
+      "Sleep (hours, how well)",
+      "Movement and time outdoors",
+      "Caffeine and alcohol"
+    ],
+    "rows": 7,
+    "tip": "Tip: score your stress from 1 (calm) to 10 (overwhelmed) three times a day, and fill the rest in each evening while you can still remember the day."
+  },
+  "next_step": {
+    "heading": "Ready for the full picture?",
+    "text": "The Stress & Calm Check was a short taster. The full assessment looks at your whole health, from food and lifestyle to stress and sleep, and builds a personal report with a food plan matched to you. It takes about 15 minutes. If sleep is your biggest concern, the Sleep Check goes deeper on that one area.",
+    "button": "Take the full assessment"
+  },
+  "sources": [
+    {
+      "label": "NHS Every Mind Matters: Stress",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/stress/"
+    },
+    {
+      "label": "NHS: 10 stress busters",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/tips-to-reduce-stress/"
+    },
+    {
+      "label": "NHS: Breathing exercises for stress",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+    },
+    {
+      "label": "NHS: Mindfulness",
+      "url": "https://www.nhs.uk/mental-health/self-help/tips-and-support/mindfulness/"
+    },
+    {
+      "label": "NHS: Get help with anxiety, fear or panic",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/"
+    },
+    {
+      "label": "NHS: Get help with low mood, sadness or depression",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/"
+    },
+    {
+      "label": "NHS Every Mind Matters: Top tips to improve your mental wellbeing",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/top-tips-to-improve-your-mental-wellbeing/"
+    },
+    {
+      "label": "NHS Every Mind Matters: Fall asleep faster and sleep better",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/"
+    },
+    {
+      "label": "NHS: Talking therapies",
+      "url": "https://www.nhs.uk/tests-and-treatments/talking-therapies/"
+    },
+    {
+      "label": "NHS: The risks of drinking too much alcohol",
+      "url": "https://www.nhs.uk/live-well/alcohol-advice/the-risks-of-drinking-too-much/"
+    },
+    {
+      "label": "NHS: 8 tips for healthy eating",
+      "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eight-tips-for-healthy-eating/"
+    },
+    {
+      "label": "NHS: Physical activity guidelines for adults aged 19 to 64",
+      "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+    },
+    {
+      "label": "Cancer Research UK: St John's wort",
+      "url": "https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/individual-therapies/st-johns-wort"
+    },
+    {
+      "label": "Patient: Adrenal fatigue",
+      "url": "https://patient.info/hormones/adrenal-fatigue"
+    }
+  ],
+  "disclaimer": "This guide is for general information and wellness education only. It is not medical advice and does not diagnose, treat or replace advice from your GP or another qualified healthcare professional. If you are worried about your health, please speak to a professional."
+}

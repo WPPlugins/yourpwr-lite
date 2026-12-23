@@ -1,0 +1,44 @@
+{
+  "version": "1",
+  "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+  "note": "Wording has not yet been reviewed by a registered professional (plan item 36). The five questions are the SCOFF screening questions (Morgan, Reid and Lacey, BMJ 1999), shown in plain UK English. Two or more 'Yes' answers is the usual SCOFF cut-off. Change 'threshold' only on professional advice. Answers to these questions are never stored.",
+  "page": {
+    "title": "A quick check-in before we begin",
+    "progress_label": "Check-in",
+    "icon": "heart",
+    "intro": [
+      "Before we look at food, here are five short questions about how you feel about eating. They are not a test, and nothing here is scored or added to your report.",
+      "These are not questions we made up. They are based on the SCOFF questions, a short screening tool developed by eating-disorder specialists, published in the BMJ in 1999 (Morgan, Reid and Lacey) and widely used by GPs and eating-disorder services in the UK. We have put them into plain English. They are a quick check, not a diagnosis.",
+    "They help us make sure a food-focused report is the right thing for you right now. Your answers to these five questions are not saved."
+    ],
+    "question_legend": "Please answer Yes or No to each one.",
+    "continue_label": "Continue",
+    "error": "Please answer every question before continuing."
+  },
+  "threshold": 2,
+  "questions": [
+    { "id": "SCR1", "text": "Do you make yourself sick because you feel uncomfortably full?" },
+    { "id": "SCR2", "text": "Do you worry that you have lost control over how much you eat?" },
+    { "id": "SCR3", "text": "Have you recently lost more than a stone (6.35 kg) in a three-month period?" },
+    { "id": "SCR4", "text": "Do you believe yourself to be fat when other people say you are too thin?" },
+    { "id": "SCR5", "text": "Would you say that food dominates your life?" }
+  ],
+  "options": [
+    { "value": "yes", "label": "Yes" },
+    { "value": "no", "label": "No" }
+  ],
+  "stop": {
+    "title": "Thank you for answering so openly",
+    "paragraphs": [
+      "From your answers, we don't think a food-focused report is the right thing for you right now, so we aren't going to give you one. That is not a judgement, and it doesn't mean anything is wrong with you. Scores, food lists and plans can be unhelpful when eating feels difficult or stressful.",
+      "Talking to someone can really help. Your GP is a good place to start. These services are free:"
+    ],
+    "support": [
+      { "name": "Beat, the UK eating disorder charity", "detail": "Helpline for adults in England: 0808 801 0677. Opening times, webchat and the helplines for Scotland, Wales and Northern Ireland are on their website.", "url": "https://www.beateatingdisorders.org.uk", "link_label": "beateatingdisorders.org.uk" },
+      { "name": "Samaritans", "detail": "Call 116 123, any time, if you need someone to talk to.", "url": "https://www.samaritans.org", "link_label": "samaritans.org" },
+      { "name": "Your GP or NHS 111", "detail": "Your GP surgery can talk this through with you, and NHS 111 can point you to help if you are not sure where to start.", "url": "https://www.nhs.uk/service-search/find-a-gp", "link_label": "Find a GP on the NHS website" }
+    ],
+    "closing": "We haven't saved your answers to these questions. You can close this page now.",
+    "mistake_label": "I answered by mistake: go back to the questions"
+  }
+}

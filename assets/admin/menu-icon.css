@@ -1,0 +1,3 @@
+/* The YourPWR menu icon: WordPress shows a URL icon at its natural size, so this sizes it to the standard 20 pixels and keeps it level with the labels. */
+#adminmenu li.menu-top > a[href$="page=yourpwr-wellness-advisors"] .wp-menu-image img{width:20px;height:20px;padding:7px 0 0;box-sizing:content-box;opacity:.85}
+#adminmenu li.menu-top > a[href$="page=yourpwr-wellness-advisors"]:hover .wp-menu-image img,#adminmenu li.current > a[href$="page=yourpwr-wellness-advisors"] .wp-menu-image img,#adminmenu li.wp-has-current-submenu > a[href$="page=yourpwr-wellness-advisors"] .wp-menu-image img{opacity:1}

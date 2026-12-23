@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "foods-schema.json",
+  "title": "Foods",
+  "description": "The canonical food catalog used by the Personal Wellness Report recommendation engine and reports.",
+  "type": "object",
+  "required": ["version", "generated", "count", "foods"],
+  "properties": {
+    "version": { "type": "string" },
+    "generated": { "type": "string" },
+    "count": { "type": "integer", "minimum": 0 },
+    "foods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "name", "scientificName", "slug", "foodGroup",
+          "foodGroupName", "evidence", "evidenceSource", "status", "monograph"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^FD[0-9]{3}$",
+            "description": "Unique food identifier."
+          },
+          "name": { "type": "string", "minLength": 1 },
+          "scientificName": { "type": "string", "minLength": 1 },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "foodGroup": {
+            "type": "string",
+            "pattern": "^FG[0-9]{3}$",
+            "description": "Must match an id in food-groups.json."
+          },
+          "foodGroupName": {
+            "type": "string",
+            "description": "Denormalised display name. Must match the name of the referenced foodGroup id in food-groups.json."
+          },
+          "evidence": {
+            "type": "string",
+            "enum": ["High", "Moderate", "Low", "Emerging", "Strong"]
+          },
+          "evidenceSource": {
+            "type": "string",
+            "description": "The body whose general dietary/nutrition guidance backs this food's evidence rating — drawn from this food's own monograph References list. See 'citations' for the specific paper(s) backing this food's own claims (Simon's call, 26 Sep 2026, extending the Evidence Library's 'real citations' upgrade from mechanisms/bioactives to foods).",
+            "enum": [
+              "NHS", "British Dietetic Association", "EFSA",
+              "USDA FoodData Central", "Harvard T.H. Chan School of Public Health",
+              "British Heart Foundation"
+            ]
+          },
+          "citations": {
+            "type": "array",
+            "description": "Specific, individually-verified sources backing this food's own health-benefit claims (Simon's call, 26 Sep 2026, extending the Evidence Library's 'real citations' upgrade from mechanisms.json/bioactives.json to foods.json) - a real peer-reviewed study, meta-analysis, systematic review or named regulatory/guideline document, never just a link to evidenceSource's home page. Human RCTs and reviews are preferred, but biomarker studies and in-vitro/compositional studies are acceptable (Simon's call, 26 Sep 2026); animal-only studies are not used. Populate only with a source personally checked to actually support this food's claims; leave empty (or omit) rather than force a loosely-related citation in.",
+            "items": {
+              "type": "object",
+              "required": ["title", "url"],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "The study/review/report's own title, not a paraphrase."
+                },
+                "publication": {
+                  "type": "string",
+                  "description": "Journal name, or the issuing body for a guideline/report (e.g. 'EFSA Journal', 'NHS')."
+                },
+                "year": {
+                  "type": "integer",
+                  "description": "Publication year, when known."
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "description": "A direct, currently-working link to the source itself (the paper, its DOI landing page, or the specific guideline page) - never a search results page or a site's homepage."
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "status": {
+            "type": "string",
+            "enum": ["Approved", "Draft", "Deprecated"]
+          },
+          "monograph": {
+            "type": "string",
+            "pattern": "^FD[0-9]{3}-[a-z0-9-]+\\.md$",
+            "description": "Filename of the corresponding monograph in knowledgebase/monographs/. Schema cannot verify the file exists on disk - a repository-level check is still required for that."
+          },
+          "allergens": {
+            "type": "array",
+            "description": "Free-text allergen tags (not currently cross-referenced against allergens.json's AL-prefixed ids).",
+            "items": {
+              "type": "string",
+              "enum": [
+                "barley", "celery", "crustaceans", "dairy", "eggs", "fish",
+                "gluten", "milk", "molluscs", "mustard", "peanuts", "sesame",
+                "shellfish", "soy", "soybeans", "tree_nuts", "wheat"
+              ]
+            }
+          },
+          "dietaryExclusions": {
+            "type": "array",
+            "description": "Dietary preference/exclusion tags this food does NOT suit.",
+            "items": {
+              "type": "string",
+              "enum": [
+                "dairy_free", "egg_free", "gluten_free", "keto", "low_fodmap",
+                "no_red_meat", "paleo", "pescatarian", "vegan", "vegetarian"
+              ]
+            }
+          },
+          "boostable": {
+            "type": "boolean",
+            "description": "false keeps the food out of the PWR plan, boosts and swaps (rare spices, supplement-style oils and similar). Defaults to true."
+          },
+          "showInDiagrams": {
+            "type": "boolean",
+            "description": "false leaves the food out of the journey diagrams (a niche food that would only confuse the picture). It is still scored and can still appear in plans. Defaults to true."
+          },
+          "serving": {
+            "type": "object",
+            "description": "An ordinary portion of this food and how often it is typically eaten, as general guidance. Draft values to be reviewed. Not a dose, and not used by the PWR Score.",
+            "required": ["label", "amount", "unit", "perWeek"],
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "amount": { "type": "number", "exclusiveMinimum": 0 },
+              "unit": { "type": "string", "enum": ["g", "ml"] },
+              "perWeek": { "type": "integer", "minimum": 1, "maximum": 14 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

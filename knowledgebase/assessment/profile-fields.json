@@ -1,0 +1,227 @@
+{
+  "version": "1.0",
+  "status": "ACTIVE",
+  "description": "Personal intake fields for the Personal Wellness Report. These fields do not contribute to wellness scoring.",
+  "fields": [
+    {
+      "id": "PF001",
+      "key": "first_name",
+      "label": "First name",
+      "type": "text",
+      "required": true,
+      "placeholder": "Enter your first name",
+      "width": "half"
+    },
+    {
+      "id": "PF002",
+      "key": "last_name",
+      "label": "Last name",
+      "type": "text",
+      "required": false,
+      "placeholder": "Optional",
+      "width": "half"
+    },
+    {
+      "id": "PF003",
+      "key": "email",
+      "label": "Email address",
+      "type": "email",
+      "required": true,
+      "placeholder": "you@example.com",
+      "width": "half"
+    },
+    {
+      "id": "PF004",
+      "key": "mobile",
+      "label": "Mobile telephone",
+      "type": "tel",
+      "required": false,
+      "placeholder": "Optional",
+      "width": "half"
+    },
+    {
+      "id": "PF005",
+      "key": "year_of_birth",
+      "label": "What year were you born?",
+      "type": "year",
+      "required": true,
+      "min": 1920,
+      "max": 2026
+    },
+    {
+      "id": "PF006",
+      "key": "biological_sex",
+      "label": "Biological sex",
+      "type": "single_select",
+      "required": true,
+      "options": [
+        {
+          "value": "female",
+          "label": "Female",
+          "routeAs": "female"
+        },
+        {
+          "value": "male",
+          "label": "Male",
+          "routeAs": "male"
+        },
+        {
+          "value": "unspecified",
+          "label": "Prefer not to say",
+          "routeAs": "female"
+        }
+      ]
+    },
+    {
+      "id": "PF014",
+      "key": "primary_goals",
+      "label": "What are your primary wellness goals?",
+      "type": "multi_select",
+      "required": true,
+      "minSelections": 1,
+      "maxSelections": 3,
+      "helper": "Select at least one, up to three, that matter most to you.",
+      "options": [
+        {
+          "value": "OUT001",
+          "label": "Better Sleep"
+        },
+        {
+          "value": "OUT002",
+          "label": "More Energy"
+        },
+        {
+          "value": "OUT003",
+          "label": "Healthy Weight Management"
+        },
+        {
+          "value": "OUT004",
+          "label": "Better Fitness & Physical Performance"
+        },
+        {
+          "value": "OUT005",
+          "label": "Digestive & Gut Health"
+        },
+        {
+          "value": "OUT006",
+          "label": "Mental Clarity & Performance Sharpness"
+        },
+        {
+          "value": "OUT007",
+          "label": "Mobility & Joint Health"
+        },
+        {
+          "value": "OUT008",
+          "label": "Healthy Ageing & Resilience"
+        },
+        {
+          "value": "OUT009",
+          "label": "Menopause Transition Resilience"
+        },
+        {
+          "value": "OUT010",
+          "label": "Heart & Cardiovascular Health"
+        },
+        {
+          "value": "OUT011",
+          "label": "Immune Resilience"
+        },
+        {
+          "value": "OUT012",
+          "label": "Sexual Health & Libido"
+        },
+        {
+          "value": "OUT013",
+          "label": "Skin, Hair & Nail Health"
+        }
+      ]
+    },
+    {
+      "id": "PF020",
+      "key": "dietary_preferences",
+      "label": "Do you follow any particular way of eating?",
+      "type": "multi_select",
+      "required": false,
+      "maxSelections": 5,
+      "helper": "Optional — we'll tailor your food recommendations to match, and won't suggest anything that conflicts with your choice.",
+      "explainer": "food-exclusions",
+      "options": [
+        {
+          "value": "vegetarian",
+          "label": "Vegetarian"
+        },
+        {
+          "value": "vegan",
+          "label": "Vegan"
+        },
+        {
+          "value": "pescatarian",
+          "label": "Pescatarian"
+        },
+        {
+          "value": "dairy_free",
+          "label": "Dairy-free"
+        },
+        {
+          "value": "gluten_free",
+          "label": "Gluten-free"
+        },
+        {
+          "value": "halal",
+          "label": "Halal"
+        },
+        {
+          "value": "kosher",
+          "label": "Kosher"
+        },
+        {
+          "value": "low_fodmap",
+          "label": "Low-FODMAP"
+        },
+        {
+          "value": "no_red_meat",
+          "label": "No red meat"
+        },
+        {
+          "value": "keto",
+          "label": "Keto"
+        },
+        {
+          "value": "paleo",
+          "label": "Paleo"
+        }
+      ],
+      "page": "NUTRITION"
+    },
+    {
+      "id": "PF023",
+      "key": "age_confirmation",
+      "label": "I am 18 or over.",
+      "type": "checkbox",
+      "required": false,
+      "hidden": true,
+      "note": "Not shown. Ticking the combined box (PF019: 18 or over + Terms) sets this answer."
+    },
+    {
+      "id": "PF018",
+      "key": "privacy_consent",
+      "label": "I have read the Privacy Policy, and I give my explicit consent for the business running this assessment to collect and use the health and lifestyle information in this assessment (including any answers I choose to add in my own words) to create my personalised report. I can withdraw my consent at any time.",
+      "type": "checkbox",
+      "required": true
+    },
+    {
+      "id": "PF019",
+      "key": "terms_consent",
+      "label": "I am 18 or over, and I agree to the Terms and Conditions.",
+      "type": "checkbox",
+      "required": true
+    },
+    {
+      "id": "PF022",
+      "key": "reminder_consent",
+      "label": "Optional: email me up to three reminders over the next few months: a nudge to finish my assessment if I leave it part-way, a nudge to book time with my Wellness Advisor and a prompt to retake the quiz. Every email has a link to stop them.",
+      "type": "checkbox",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+.pwg{position:fixed;inset:0;z-index:1000000;display:none;padding:20px;
+  background:radial-gradient(ellipse at 50% 18%,#12402f 0%,#08221a 70%);color:#fff;font-family:inherit;overflow:auto}
+.pwg.is-on{display:flex}
+.pwg-card{width:100%;max-width:520px;text-align:center;margin:auto}
+.pwg-art{width:200px;height:200px;margin:0 auto 6px}
+.pwg-art svg{width:100%;height:100%;overflow:visible}
+.pwg-ring{fill:none;stroke:rgba(255,255,255,.14);stroke-width:1.5}
+.pwg-hub{fill:#fff}
+.pwg-spoke{stroke:rgba(255,255,255,.18);stroke-width:1.5;animation:pwg-spoke 3s ease-in-out infinite;animation-delay:calc(var(--i) * .3s)}
+.pwg-node{fill:rgba(255,255,255,.28);animation:pwg-node 3s ease-in-out infinite;animation-delay:calc(var(--i) * .3s);transform-box:fill-box;transform-origin:center}
+.pwg-orbit{transform-origin:100px 100px;animation:pwg-spin 9s linear infinite}
+.pwg-orbit circle{fill:#7be0b1}
+@keyframes pwg-node{0%,100%{fill:rgba(255,255,255,.28);transform:scale(1)}12%{fill:#7be0b1;transform:scale(1.55)}30%{fill:rgba(255,255,255,.28);transform:scale(1)}}
+@keyframes pwg-spoke{0%,100%{stroke:rgba(255,255,255,.18)}12%{stroke:#7be0b1}30%{stroke:rgba(255,255,255,.18)}}
+@keyframes pwg-spin{to{transform:rotate(360deg)}}
+.pwg h2{margin:0 0 4px;font-size:1.45rem;line-height:1.25;color:#fff;border:0;padding:0}
+.pwg-sub{margin:0 0 18px;color:rgba(255,255,255,.72);font-size:.95rem}
+.pwg-stages{list-style:none;margin:0 auto 16px;padding:0;text-align:left;max-width:440px}
+.pwg-stages li{display:flex;align-items:center;gap:10px;padding:5px 0;font-size:.97rem;color:rgba(255,255,255,.45);
+  opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s,color .35s;min-height:30px}
+.pwg-stages li.is-shown{opacity:1;transform:none}
+.pwg-stages li.is-active{color:#fff}
+.pwg-stages li.is-done{color:rgba(255,255,255,.82)}
+.pwg-mark{flex:0 0 20px;width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,.3);position:relative}
+.is-active .pwg-mark{border-color:#7be0b1;border-top-color:transparent;animation:pwg-spin .8s linear infinite}
+.is-done .pwg-mark{background:#7be0b1;border-color:#7be0b1;animation:none}
+.is-done .pwg-mark::after{content:"";position:absolute;left:5px;top:2px;width:5px;height:9px;border:solid #08221a;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.pwg-num{font-weight:700;color:#7be0b1;font-variant-numeric:tabular-nums}
+.pwg-fact{min-height:3.2em;margin:0 auto 10px;max-width:440px;font-size:.95rem;line-height:1.5;color:rgba(255,255,255,.85);transition:opacity .4s}
+.pwg-fact.is-fading{opacity:0}
+.pwg-note{margin:0;font-size:.82rem;color:rgba(255,255,255,.6)}
+.pwg-fine{margin:6px 0 0;font-size:.75rem;color:rgba(255,255,255,.45)}
+@media (prefers-reduced-motion:reduce){
+  .pwg-spoke,.pwg-node,.pwg-orbit,.is-active .pwg-mark{animation:none}
+  .pwg-stages li{transition:none;opacity:1;transform:none}
+}

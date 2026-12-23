@@ -1,0 +1,161 @@
+{
+  "_comment": "Content bank for the weekly 'food of the week' email (see YourPWR_Weekly_Email_Mailer). One entry per calendar week, picked deterministically via ISO week number modulo the entry count (see YourPWR_Weekly_Email_Dispatcher::current_entry()) so every active subscriber gets the same content in a given week, repeating once the bank is exhausted. Deliberately general, educational wellness copy only — no claim here goes further than the kind of plain, well-established nutrition fact already used elsewhere in this plugin's own food monographs (see knowledgebase/monographs/). Simon asked for this to be reviewed before the dispatcher is ever switched live (see YourPWR_Settings::weekly_highlight_live()) — treat every 'why'/'tip'/wellness line below as a first draft for that review, not final copy. Each food's 'dietaryExclusions' uses the exact same slugs as PF020/taxonomy/foods.json's own dietaryExclusions field (vegetarian, vegan, pescatarian, dairy_free, gluten_free, halal, kosher, low_fodmap, no_red_meat) — copied from that food's real entry in foods.json where one exists, not invented fresh — so YourPWR_Weekly_Email_Dispatcher::content_for_preference() can filter this bank against a Wellness Advisor's own target-audience food preference (see YourPWR_Settings::weekly_food_preference_options() and YourPWR_Wellness_Advisor's '_yourpwr_weekly_food_preference' field) the same way FoodResolver already excludes foods elsewhere in the plugin.",
+  "entries": [
+    {
+      "food": {
+        "name": "Oats",
+        "tagline": "A steady-energy breakfast staple",
+        "why": "Oats are rich in beta-glucan, a soluble fibre that slows digestion — which is part of why a bowl of porridge tends to keep you fuller for longer than cereal alone.",
+        "tip": "Try swapping one sugary breakfast this week for porridge topped with fruit instead of sugar.",
+        "dietaryExclusions": ["gluten_free", "keto", "paleo"]
+      },
+      "wellness": {
+        "title": "Little and often beats all-or-nothing",
+        "body": "Small, consistent changes — one better breakfast, one extra glass of water — tend to stick far better than a complete overhaul. Pick one thing from this email to try, not everything at once."
+      }
+    },
+    {
+      "food": {
+        "name": "Blueberries",
+        "tagline": "Small fruit, big polyphenol content",
+        "why": "Blueberries are one of the richest everyday sources of polyphenols — plant compounds that have been studied for their role in supporting normal cognitive function.",
+        "tip": "A handful on top of porridge, yoghurt or in a smoothie is an easy way to work them in without any extra effort.",
+        "dietaryExclusions": ["keto"]
+      },
+      "wellness": {
+        "title": "Hydration affects energy too",
+        "body": "Feeling sluggish in the afternoon isn't always about food — mild dehydration is a common, easily overlooked cause. Keeping a glass of water at your desk is a simple habit worth trying."
+      }
+    },
+    {
+      "food": {
+        "name": "Oily fish (salmon, mackerel, sardines)",
+        "tagline": "A natural source of omega-3",
+        "why": "Oily fish is one of the best dietary sources of omega-3 fatty acids, which the UK NHS recommends eating at least once a week as part of a balanced diet.",
+        "tip": "Tinned sardines or mackerel on toast is a quick, low-effort way to get a portion in without any cooking.",
+        "dietaryExclusions": ["vegetarian", "vegan"]
+      },
+      "wellness": {
+        "title": "Movement doesn't have to mean the gym",
+        "body": "A brisk 10-minute walk, taking the stairs, or stretching while the kettle boils all count. Consistency matters more than intensity when you're just starting to build the habit."
+      }
+    },
+    {
+      "food": {
+        "name": "Spinach",
+        "tagline": "An easy way to add greens to anything",
+        "why": "Spinach is a good source of folate and provides plant iron, and it wilts down into almost any hot dish without changing the flavour much.",
+        "tip": "Stir a handful into pasta sauce, curry or scrambled eggs right at the end of cooking.",
+        "dietaryExclusions": []
+      },
+      "wellness": {
+        "title": "Sleep is part of wellness too",
+        "body": "A consistent bedtime and winding down away from screens for the last 30 minutes of the day can make a noticeable difference to how rested you feel, even without changing how many hours you sleep."
+      }
+    },
+    {
+      "food": {
+        "name": "Walnuts",
+        "tagline": "A plant-based omega-3 source",
+        "why": "Walnuts are one of the few nuts that provide a meaningful amount of plant-based omega-3 (ALA), alongside fibre and protein.",
+        "tip": "A small handful (about a tablespoon) makes a satisfying addition to porridge, salads or a mid-afternoon snack.",
+        "dietaryExclusions": []
+      },
+      "wellness": {
+        "title": "Portion size matters with nuts",
+        "body": "Nuts are nutrient-dense but also calorie-dense — a small handful is a useful rough guide for a single portion, rather than eating straight from a large bag."
+      }
+    },
+    {
+      "food": {
+        "name": "Greek yoghurt",
+        "tagline": "A protein-rich, versatile staple",
+        "why": "Greek yoghurt typically contains roughly twice the protein of regular yoghurt for a similar amount of natural sugar, and it's a source of calcium too.",
+        "tip": "Swap mayonnaise for plain Greek yoghurt in a dressing or dip — it's a simple way to cut back without losing creaminess.",
+        "dietaryExclusions": ["vegan", "dairy_free", "paleo", "low_fodmap"]
+      },
+      "wellness": {
+        "title": "Reading labels gets easier with practice",
+        "body": "Checking the 'of which sugars' line rather than just 'carbohydrates' on a label is one of the more useful habits for spotting genuinely sugary products versus naturally occurring sugars (as in plain dairy or fruit)."
+      }
+    },
+    {
+      "food": {
+        "name": "Beetroot",
+        "tagline": "Naturally rich in dietary nitrate",
+        "why": "Beetroot is one of the richest natural dietary sources of nitrate, which the body can convert into nitric oxide — a compound involved in healthy blood flow.",
+        "tip": "Pre-cooked, vacuum-packed beetroot (no vinegar) is a fuss-free way to add it to a salad or alongside a main meal.",
+        "dietaryExclusions": ["low_fodmap"]
+      },
+      "wellness": {
+        "title": "A short walk after eating",
+        "body": "A gentle 10-15 minute walk after a meal is a simple habit some people find helps with how comfortable and energised they feel afterwards — no special equipment needed."
+      }
+    },
+    {
+      "food": {
+        "name": "Avocado",
+        "tagline": "A source of monounsaturated fat",
+        "why": "Avocado is mostly made up of monounsaturated fat — the same type found in olive oil — alongside fibre and potassium.",
+        "tip": "Mashed on wholegrain toast with a squeeze of lemon and black pepper is an easy way to include it.",
+        "dietaryExclusions": ["low_fodmap"]
+      },
+      "wellness": {
+        "title": "Balanced plates, not banned foods",
+        "body": "Thinking in terms of 'what can I add' (more veg, more fibre, more protein) tends to be a more sustainable approach than focusing purely on what to cut out."
+      }
+    },
+    {
+      "food": {
+        "name": "Lentils",
+        "tagline": "An affordable plant-protein and fibre source",
+        "why": "Lentils are a good source of both plant protein and fibre, and — unlike many beans — they don't need soaking and cook quickly.",
+        "tip": "Stirring a tin of lentils into a bolognese or soup is an easy way to add fibre and bulk without changing the dish much.",
+        "dietaryExclusions": ["low_fodmap", "keto", "paleo"]
+      },
+      "wellness": {
+        "title": "Batch cooking saves decisions, not just time",
+        "body": "Having one home-cooked meal ready in the freezer for a busy evening removes a decision point where it's easiest to default to something less nutritious out of convenience."
+      }
+    },
+    {
+      "food": {
+        "name": "Turmeric",
+        "tagline": "A warming spice, best with black pepper",
+        "why": "Turmeric contains curcumin, which is far better absorbed by the body when combined with black pepper and a source of fat — which is part of why the two are often paired in cooking.",
+        "tip": "Add a pinch to scrambled eggs, rice or a soup along with a twist of black pepper and a drizzle of olive oil.",
+        "dietaryExclusions": []
+      },
+      "wellness": {
+        "title": "Herbs and spices count as flavour, not just seasoning",
+        "body": "Building flavour with garlic, ginger, herbs and spices rather than salt or sugar is a simple swap that adds variety to meals without extra effort."
+      }
+    },
+    {
+      "food": {
+        "name": "Broccoli",
+        "tagline": "A cruciferous vegetable worth the fuss",
+        "why": "Broccoli is a good source of vitamin C and fibre, and lightly steaming rather than boiling it for a long time helps retain more of its nutrients.",
+        "tip": "Steam for just 3-4 minutes until bright green and still with a bite — it's a quick change that keeps more of the goodness in.",
+        "dietaryExclusions": []
+      },
+      "wellness": {
+        "title": "Cooking method matters as much as the food itself",
+        "body": "Steaming, roasting or stir-frying vegetables briefly tends to preserve more vitamins than boiling them for a long time in a lot of water."
+      }
+    },
+    {
+      "food": {
+        "name": "Green tea",
+        "tagline": "A lighter-caffeine alternative",
+        "why": "Green tea naturally contains less caffeine than coffee and is a source of catechins, a type of plant polyphenol that's been widely studied.",
+        "tip": "Try swapping your afternoon coffee for a green tea this week and notice whether it changes how you sleep that night.",
+        "dietaryExclusions": []
+      },
+      "wellness": {
+        "title": "Noticing patterns is the first step",
+        "body": "Keeping a loose note of energy, sleep or mood for a week — nothing formal — is often enough to spot a pattern worth discussing at your next catch-up with your Wellness Advisor."
+      }
+    }
+  ]
+}

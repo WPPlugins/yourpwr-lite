@@ -1,0 +1,570 @@
+{
+  "id": "eating",
+  "quiz": "eating",
+  "version": "1",
+  "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+  "title": "Top Tips for Everyday Eating",
+  "subtitle": "A short, practical guide to balanced everyday eating, with ideas picked for you",
+  "file_name": "Top-Tips-for-Everyday-Eating.pdf",
+  "offer": {
+    "heading": "Get your free everyday eating guide",
+    "text": "We will email you a copy of our Top Tips for Everyday Eating guide. It is a short, practical read, and the first pages are picked for you from the answers you just gave.",
+    "button": "Email me the guide",
+    "email_label": "Your email address",
+    "consent_guide": "Please email me the Top Tips for Everyday Eating guide. I understand you will keep my email address to send it to me.",
+    "consent_marketing": "I would also like to hear from {contact} by email about healthy eating and wellness. I can stop these at any time."
+  },
+  "email": {
+    "subject": "Your Top Tips for Everyday Eating guide",
+    "intro": "Thank you for taking the Everyday Eating Check. Your guide is ready, with the pages picked for you at the front.",
+    "button": "Open my eating guide",
+    "quiz_text": "When you want a fuller, more personal answer, the full assessment takes about 15 minutes.",
+    "quiz_button": "Take the full assessment"
+  },
+  "intro": {
+    "heading": "How to use this guide",
+    "paragraphs": [
+      "Eating well does not need rules, scales or a long list of things to avoid. This guide gathers the everyday habits that the NHS most often suggests, in plain language, so you can pick one or two to try rather than changing everything at once. No food is off limits, and no single meal decides anything.",
+      "The numbered pages near the front are chosen from the answers you gave in the Everyday Eating Check. Start there. Small changes that fit your life and that you can keep up are worth more than big ones that last a week."
+    ],
+    "full_extra": "The food and mood diary near the end is there if you find it useful, and fine to skip if it does not suit you."
+  },
+  "how_it_works": {
+    "heading": "A quick look at balanced eating",
+    "paragraphs": [
+      "The NHS Eatwell Guide shows what a balanced diet looks like across a day or a week, rather than at every meal. It is a picture of proportions: lots of fruit, vegetables and starchy foods, some protein and dairy or alternatives, a little unsaturated oil, and foods high in fat, sugar or salt less often and in smaller amounts.",
+      "Most of us eat somewhere close to this on some days and further from it on others, and that is normal. This guide is about nudging the balance, a little at a time, towards what suits you."
+    ],
+    "facts_heading": "The Eatwell Guide in brief",
+    "facts": [
+      "Fruit and vegetables: just over a third of what you eat, at least 5 portions a day of a variety.",
+      "Starchy foods: just over a third, with wholegrain or higher-fibre choices, and potatoes with their skins on.",
+      "Beans, pulses, fish, eggs, meat and other protein: some each day. At least 2 portions of fish a week, one of them oily.",
+      "Dairy and alternatives: some, choosing lower-fat, lower-sugar options and unsweetened fortified alternatives.",
+      "Oils and spreads: unsaturated types, in small amounts.",
+      "Foods high in fat, sugar or salt: less often and in small amounts.",
+      "Fluids: at least 6 to 8 glasses a day. Water, tea and coffee all count."
+    ]
+  },
+  "chapters": [
+    {
+      "id": "plate",
+      "title": "What goes on the plate",
+      "intro": "Plants, fibre and a mix of protein foods are the foundations. Small additions usually work better than big overhauls."
+    },
+    {
+      "id": "less",
+      "title": "Less often, in smaller amounts",
+      "intro": "Processed foods, saturated fat and sweet things can all have a place. This chapter is about proportion and choice, not banning anything."
+    },
+    {
+      "id": "habits",
+      "title": "Habits, drinks and planning",
+      "intro": "Regular meals, enough to drink and a few practical routines make balanced eating easier to keep up."
+    }
+  ],
+  "tips": [
+    {
+      "id": "five_a_day",
+      "chapter": "plate",
+      "title": "Work towards 5 a day",
+      "weight": 1.3,
+      "default_rank": 1,
+      "triggers": [
+        {
+          "q": "NUT010",
+          "min": 1,
+          "reason": "You told us you eat less than one portion of fruit and vegetables a day."
+        },
+        {
+          "q": "NUT010",
+          "min": 0.8,
+          "reason": "You told us you eat one or two portions of fruit and vegetables a day."
+        }
+      ],
+      "paragraphs": [
+        "The NHS suggests at least 5 portions of a variety of fruit and vegetables a day. A portion is about 80g, such as an apple, two broccoli spears or three heaped tablespoons of cooked carrots. Fresh, frozen, tinned and dried all count."
+      ],
+      "do": [
+        "Add one portion where you already eat: fruit on cereal, a side salad at lunch, frozen veg in a sauce or soup.",
+        "Keep frozen vegetables, tinned fruit (in juice) and tinned veg (in water) to hand."
+      ],
+      "note": "Beans and pulses, and juice or smoothies (150ml), count once a day however much you have. Potatoes do not count, but sweet potato does."
+    },
+    {
+      "id": "fibre",
+      "chapter": "plate",
+      "title": "Build up your fibre with simple swaps",
+      "weight": 1.3,
+      "default_rank": 2,
+      "triggers": [
+        {
+          "q": "NUT008",
+          "min": 1,
+          "reason": "You told us you rarely eat foods that are naturally high in fibre."
+        },
+        {
+          "q": "NUT008",
+          "min": 0.5,
+          "reason": "You told us you only eat high-fibre foods now and then."
+        }
+      ],
+      "paragraphs": [
+        "Adults are advised to aim for about 30g of fibre a day, and the NHS says most adults average around 20g. Wholegrains, beans, lentils, fruit, vegetables, nuts and seeds are good sources."
+      ],
+      "do": [
+        "Swap towards wholegrain or higher-fibre versions: wholemeal bread, wholewheat pasta, brown rice, porridge or plain shredded wheat.",
+        "Leave the skin on potatoes, and add beans or lentils to stews, curries and salads."
+      ],
+      "note": "Go gradually if you are not used to much fibre, and drink water alongside it. On a label, 6g or more per 100g counts as high fibre."
+    },
+    {
+      "id": "protein",
+      "chapter": "plate",
+      "title": "Include a protein food with most meals",
+      "weight": 1.1,
+      "default_rank": 4,
+      "triggers": [
+        {
+          "q": "NUT011",
+          "min": 1,
+          "reason": "You told us you rarely include a source of protein in your meals."
+        },
+        {
+          "q": "NUT011",
+          "min": 0.67,
+          "reason": "You told us you only occasionally include a source of protein in your meals."
+        }
+      ],
+      "paragraphs": [
+        "The NHS Eatwell Guide includes beans and pulses, fish, eggs and meat, with dairy or fortified alternatives alongside. You do not need all of them, and a mix across the week works well."
+      ],
+      "do": [
+        "Add one to a meal that has none: an egg at breakfast, beans on toast, tinned fish or lentils in a salad, yoghurt or nuts as a snack.",
+        "Aim for at least 2 portions of fish a week, one of them oily, such as salmon, sardines or mackerel."
+      ],
+      "note": "If you eat a vegan diet, choose unsweetened fortified dairy alternatives, and ask your GP or a dietitian whether you need a B12 supplement."
+    },
+    {
+      "id": "red_meat",
+      "chapter": "plate",
+      "title": "Mix up your protein, and go easier on red and processed meat",
+      "weight": 1.0,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "NUT001",
+          "min": 1,
+          "reason": "You told us you eat red meat five or more times a week."
+        },
+        {
+          "q": "NUT001",
+          "min": 0.75,
+          "reason": "You told us you eat red meat three or four times a week."
+        }
+      ],
+      "paragraphs": [
+        "The NHS advises eating less red and processed meat, such as bacon, ham and sausages, because a lot of it may raise the risk of some cancers, including bowel cancer. It does not say to cut them out, and lean cuts are a better choice than fatty ones."
+      ],
+      "do": [
+        "Swap in beans, lentils, fish, eggs or poultry for a few meals a week, or stretch mince in a chilli or stew with lentils.",
+        "Choose lean cuts and skinless poultry, and keep bacon, ham and sausages for now and then."
+      ],
+      "note": "Red meat is a source of iron. If you cut down, include other sources such as beans, lentils and dark green leafy vegetables."
+    },
+    {
+      "id": "processed",
+      "chapter": "less",
+      "title": "Have highly processed foods less often",
+      "weight": 1.3,
+      "default_rank": 6,
+      "triggers": [
+        {
+          "q": "NUT009",
+          "min": 1,
+          "reason": "You told us you eat highly processed foods more than ten times a week."
+        },
+        {
+          "q": "NUT009",
+          "min": 0.8,
+          "reason": "You told us you eat highly processed foods eight to ten times a week."
+        },
+        {
+          "q": "NUT009",
+          "min": 0.6,
+          "reason": "You told us you eat highly processed foods five to seven times a week."
+        },
+        {
+          "q": "NUT007",
+          "min": 0.67,
+          "reason": "You told us your usual eating is mostly processed or convenience food."
+        }
+      ],
+      "paragraphs": [
+        "Most food is processed in some way, and not all of it is unhelpful: wholemeal bread, higher-fibre cereals and baked beans fit well in a balanced diet. The NHS suggests having ultra-processed foods high in saturated fat, salt or sugar, such as crisps, sweets, packaged cakes and some ready meals, less often and in smaller amounts."
+      ],
+      "do": [
+        "Swap one or two a week for a simpler version, such as fruit or plain popcorn for crisps.",
+        "Add a vegetable or a side salad to a ready meal, and compare labels for saturated fat, salt and sugar."
+      ],
+      "note": "A convenience meal on a busy night is fine. It is the pattern over weeks that matters."
+    },
+    {
+      "id": "sat_fat",
+      "chapter": "less",
+      "title": "Choose unsaturated fats more often",
+      "weight": 1.0,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "NUT005",
+          "min": 1,
+          "reason": "You told us you very often eat foods high in saturated fat."
+        },
+        {
+          "q": "NUT005",
+          "min": 0.75,
+          "reason": "You told us you often eat foods high in saturated fat."
+        }
+      ],
+      "paragraphs": [
+        "The NHS suggests men have no more than 30g of saturated fat a day and women no more than 20g. It is found in fatty and processed meat, butter, cheese, pastries, biscuits and cakes. The Eatwell Guide suggests unsaturated oils and spreads, in small amounts."
+      ],
+      "do": [
+        "Use a small amount of an unsaturated oil, such as olive oil, and grill, bake or steam more than you fry.",
+        "Choose leaner cuts and skinless poultry, and compare saturated fat on labels."
+      ],
+      "note": "You do not need to give anything up. Smaller portions and less frequent habits are enough."
+    },
+    {
+      "id": "cravings",
+      "chapter": "less",
+      "title": "Make friends with cravings",
+      "weight": 1.0,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "NUT003",
+          "min": 1,
+          "reason": "You told us you very often crave sweet or highly processed foods."
+        },
+        {
+          "q": "NUT003",
+          "min": 0.75,
+          "reason": "You told us you often crave sweet or highly processed foods."
+        }
+      ],
+      "paragraphs": [
+        "Cravings are common and nothing to be ashamed of. The NHS advises adults to keep free sugars, the sugars added to food and drinks, to no more than about 30g a day, around seven sugar cubes. Many people find that eating regularly, and having a smaller amount of something they enjoy, works better than banning it."
+      ],
+      "do": [
+        "Notice when cravings come, such as when you are hungry, tired, stressed or bored, and what helps.",
+        "Eat regular meals, keep a protein or higher-fibre snack to hand, and swap sugary drinks for water, lower-fat milk or no-added-sugar drinks."
+      ],
+      "note": "If eating feels out of control or distressing, or you feel guilty or ashamed afterwards, please talk to your GP. Support is available."
+    },
+    {
+      "id": "labels",
+      "chapter": "less",
+      "title": "Read labels when it helps",
+      "weight": 0.7,
+      "default_rank": 5,
+      "triggers": [],
+      "paragraphs": [
+        "Labels are a handy way to compare products, not a rulebook. The front-of-pack traffic lights show low (green), medium (amber) or high (red) fat, saturated fat, sugar and salt. Adults are advised to have no more than 6g of salt a day, and about three-quarters of it is already in shop-bought food."
+      ],
+      "do": [
+        "Compare similar products per 100g and pick the one with more green and amber. If sugar is near the top of the ingredients, the food is high in free sugars.",
+        "The free NHS Food Scanner app shows what is in a product and suggests alternatives."
+      ]
+    },
+    {
+      "id": "regular",
+      "chapter": "habits",
+      "title": "Find a rhythm that works for you",
+      "weight": 1.2,
+      "default_rank": 3,
+      "triggers": [
+        {
+          "q": "NUT007",
+          "min": 1,
+          "reason": "You told us your usual eating is highly irregular."
+        }
+      ],
+      "paragraphs": [
+        "A loose routine can make balanced eating easier. The NHS suggests not skipping breakfast and spreading your 5 a day across the day, for example fruit with breakfast, a side salad at lunch and vegetables with your evening meal."
+      ],
+      "do": [
+        "Pick a rough pattern that fits your day, such as breakfast, lunch, an evening meal and a snack if you need one. It does not have to be fixed.",
+        "Keep quick options for busy days, such as eggs, beans on wholemeal toast, tinned fish or frozen vegetables."
+      ],
+      "note": "If you often skip meals on purpose, or worry about food, please read the note on the GP page."
+    },
+    {
+      "id": "fluids",
+      "chapter": "habits",
+      "title": "Keep your fluids topped up",
+      "weight": 0.9,
+      "default_rank": 7,
+      "triggers": [
+        {
+          "q": "URI002",
+          "min": 1,
+          "reason": "You told us you drink less than 1 litre of fluid on a typical day."
+        },
+        {
+          "q": "URI002",
+          "min": 0.75,
+          "reason": "You told us you drink 1 to 1.5 litres of fluid on a typical day."
+        }
+      ],
+      "paragraphs": [
+        "The NHS advises at least 6 to 8 glasses of fluid a day, and more in hot weather or when exercising. Water, tea, coffee and lower-fat milk all count. Fruit juice counts too, but a small glass (150ml) a day is plenty."
+      ],
+      "do": [
+        "Keep a bottle or glass in view, and have a drink with each meal and each break.",
+        "A pale straw colour is a good sign. Dark urine usually means you need more."
+      ],
+      "note": "If you have a heart or kidney condition, follow your doctor's advice on how much to drink."
+    },
+    {
+      "id": "alcohol",
+      "chapter": "habits",
+      "title": "Keep an eye on alcohol",
+      "weight": 1.0,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "NUT002",
+          "min": 1,
+          "reason": "You told us you drink alcohol daily."
+        },
+        {
+          "q": "NUT002",
+          "min": 0.67,
+          "reason": "You told us you drink alcohol most days."
+        }
+      ],
+      "paragraphs": [
+        "The NHS says there is no completely safe level of drinking, but you are at lower risk if you do not regularly drink more than 14 units a week. If you do, spread it over three or more days, and have several drink-free days each week."
+      ],
+      "do": [
+        "Check how many units you have in a week. A drink diary or units app can help.",
+        "Have some drink-free days, and have food alongside alcohol when you do drink."
+      ],
+      "note": "If cutting down feels hard, or you are worried about how much you drink, talk to your GP. Help is available."
+    },
+    {
+      "id": "shop_cook",
+      "chapter": "habits",
+      "title": "Make the easy choice the balanced one",
+      "weight": 0.9,
+      "default_rank": 8,
+      "triggers": [
+        {
+          "q": "NUT007",
+          "min": 0.67,
+          "reason": "You told us your usual eating is mostly processed or convenience food."
+        },
+        {
+          "q": "NUT007",
+          "min": 1,
+          "reason": "You told us your usual eating is highly irregular."
+        }
+      ],
+      "paragraphs": [
+        "What is in your kitchen shapes what you eat, and a little planning makes balanced choices the quick ones. Ready-made foods with fruit and vegetables in them can count towards your 5 a day, but check the label for salt, sugar and fat."
+      ],
+      "do": [
+        "Cook a bit extra and freeze portions for busy days. Soups, stews, curries and sauces all freeze well.",
+        "Keep staples to hand: tinned beans, tomatoes and fish, frozen vegetables, wholegrain rice or pasta, oats."
+      ]
+    }
+  ],
+  "foods": {
+    "heading": "Everyday foods that work hard",
+    "list_heading": "Everyday foods for balanced eating",
+    "intro": "No food is good or bad, and none is a cure. These are everyday foods that the NHS Eatwell Guide and dietitians often point to, because they are affordable, familiar and give you a lot for your money. Add what you like, and skip what you do not.",
+    "list": [
+      {
+        "name": "Porridge oats and wholegrain cereals",
+        "why": "Higher-fibre starchy foods. Porridge and plain shredded wheat are easy places to start."
+      },
+      {
+        "name": "Wholemeal bread, brown rice and wholewheat pasta",
+        "why": "Simple swaps for the white versions that raise your fibre without changing what you eat."
+      },
+      {
+        "name": "Beans, lentils and chickpeas",
+        "why": "Fibre and protein in one. They count towards your 5 a day, once a day, and go well in stews, curries and salads."
+      },
+      {
+        "name": "Frozen and tinned vegetables",
+        "why": "They count as 80g portions, keep for ages and take the effort out of getting your 5 a day."
+      },
+      {
+        "name": "Fruit of all kinds",
+        "why": "Fresh, frozen, tinned in juice or dried (with meals) all count. Eat the skins where you can."
+      },
+      {
+        "name": "Oily fish",
+        "why": "Salmon, sardines, mackerel and trout. The NHS suggests at least one portion of oily fish a week."
+      },
+      {
+        "name": "Eggs",
+        "why": "A quick, cheap protein food that works at any meal."
+      },
+      {
+        "name": "Unsalted nuts and seeds",
+        "why": "A handful makes a good snack, with fibre and healthy fats."
+      },
+      {
+        "name": "Plain yoghurt and unsweetened fortified plant drinks",
+        "why": "Dairy and alternatives, with calcium. Choose lower-sugar versions and add your own fruit."
+      },
+      {
+        "name": "Potatoes with their skins on",
+        "why": "A starchy food that is also a source of fibre, whether baked, boiled or roasted."
+      }
+    ],
+    "personal_heading": "Foods picked for you",
+    "personal_intro": "These foods score well for healthy ageing and resilience in our food and nutrient data, and they respect any allergies and ways of eating you told us about.",
+    "note": "Food is one part of a wider picture. The full assessment asks about your wider health, diet and lifestyle, including the UK-recognised SCOFF questions about how you feel about eating, and gives a richer, more personal answer."
+  },
+  "extras": {
+    "heading": "Superfoods, shakes and diet products: worth knowing",
+    "intro": "Plenty of products promise to improve your eating. Here is a balanced view.",
+    "items": [
+      {
+        "title": "Superfoods and detox plans",
+        "text": "The NHS advice is to eat a variety from the main food groups, rather than relying on any one food. Your liver, kidneys and gut already clear waste from your body, and there is no good evidence that detox plans or cleanses improve this. Strict plans can leave you short of fibre and nutrients."
+      },
+      {
+        "title": "Protein powders, shakes and bars",
+        "text": "Most people can get protein from everyday food, such as beans, fish, eggs, dairy or meat. Powders and bars can be convenient, but many are sweetened or highly processed, so check the label. If you have a kidney condition or take them regularly, ask your GP or a dietitian."
+      },
+      {
+        "title": "Juicing and smoothies",
+        "text": "Juice and smoothies count as one portion of fruit and vegetables a day however much you have, because blending releases sugars. The NHS suggests a small glass of 150ml, ideally with a meal."
+      },
+      {
+        "title": "Meal replacements and diet products",
+        "text": "Meal-replacement shakes, appetite suppressants and similar products are not part of balanced everyday eating. If you are thinking about them, talk to your GP, pharmacist or a registered dietitian first. If you worry about your eating or body shape, please see the GP page."
+      },
+      {
+        "title": "Keto, carnivore, fasting and other special diets",
+        "text": "Cutting out whole food groups can leave you short of fibre and nutrients, and is not suitable for everyone. If you want to try one, or you have a health condition, take advice from your GP or a registered dietitian first. If you have ever had a difficult relationship with food, restrictive plans are best avoided."
+      },
+      {
+        "title": "Multivitamins",
+        "text": "If you eat a varied diet, you may not need one. They do not make up for an unbalanced diet. Ask a pharmacist before combining them with other supplements or medicines."
+      }
+    ]
+  },
+  "gp": {
+    "heading": "When to talk to your GP",
+    "intro": "Most everyday eating questions can be sorted out with small changes. Please speak to your GP, pharmacist or NHS 111 if any of these sounds like you. You do not have to manage them on your own.",
+    "items": [
+      {
+        "title": "Weight loss you did not intend, or a lasting loss of appetite",
+        "text": "If you keep losing weight without changing your diet or activity, or your appetite has dropped and not come back, see your GP. The sooner the cause is found, the sooner it can be treated."
+      },
+      {
+        "title": "Feeling tired, weak, cold or run down",
+        "text": "Constant tiredness, feeling weaker, getting ill often or slow healing, together with less interest in food, are worth a check. They can be signs that your body is not getting enough of what it needs."
+      },
+      {
+        "title": "Worries about eating, weight or body shape",
+        "text": "Eating that feels out of control, strict food rules, skipping meals, making yourself sick, or feeling anxious or guilty about food can be signs of an eating difficulty. See your GP as soon as you can. You can also call the eating disorder charity Beat on 0808 801 0677."
+      },
+      {
+        "title": "Swelling, breathing trouble or a rash after eating",
+        "text": "If your lips, mouth, throat or tongue swell, your breathing becomes very fast or hard, your throat feels tight, or you feel faint or dizzy after eating, call 999. For milder reactions that keep coming back, see your GP rather than cutting out foods yourself."
+      },
+      {
+        "title": "A health condition, pregnancy or regular medicines",
+        "text": "If you have diabetes, kidney or heart disease, coeliac disease or another long-term condition, are pregnant or breastfeeding, or take regular medicines, check with your GP, midwife, pharmacist or a dietitian before changing how you eat."
+      }
+    ],
+    "medicines_note": "Never stop a prescribed medicine because of something you have read in a guide. A food diary or any tracking can be unhelpful if it makes you anxious about food. If it does, stop, and talk to your GP."
+  },
+  "diary": {
+    "heading": "Your 7-day food and mood diary",
+    "intro": "This diary is for noticing, not judging. For a week, jot down what you eat and drink, how hungry you were before and after, and how you felt. Many people spot patterns, such as which meals keep them going or when cravings arrive.",
+    "columns": [
+      "Day",
+      "Breakfast",
+      "Lunch",
+      "Evening meal",
+      "Snacks and drinks",
+      "Hunger before and after",
+      "How I felt"
+    ],
+    "rows": 7,
+    "tip": "Tip: skip this page if writing food down makes you anxious. You do not need to count anything, and you can simply note how you felt."
+  },
+  "next_step": {
+    "heading": "Ready for the full picture?",
+    "text": "The Everyday Eating Check was a short taster. The full assessment looks at your whole health, from food and lifestyle to stress and sleep, and builds a personal report with a food plan matched to you. It takes about 15 minutes.",
+    "button": "Take the full assessment"
+  },
+  "sources": [
+    {
+      "label": "NHS: Eating a balanced diet",
+      "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/"
+    },
+    {
+      "label": "NHS: 8 tips for healthy eating",
+      "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eight-tips-for-healthy-eating/"
+    },
+    {
+      "label": "NHS: 5 A Day, what counts",
+      "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+    },
+    {
+      "label": "NHS: How to get more fibre into your diet",
+      "url": "https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/"
+    },
+    {
+      "label": "NHS: Processed foods",
+      "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/what-are-processed-foods/"
+    },
+    {
+      "label": "NHS: Sugar, the facts",
+      "url": "https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/"
+    },
+    {
+      "label": "NHS: Salt, food facts",
+      "url": "https://www.nhs.uk/healthier-families/food-facts/salt/"
+    },
+    {
+      "label": "NHS: The risks of drinking too much alcohol",
+      "url": "https://www.nhs.uk/live-well/alcohol-advice/the-risks-of-drinking-too-much/"
+    },
+    {
+      "label": "NHS: Eating disorders overview",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/"
+    },
+    {
+      "label": "NHS: Anaphylaxis",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+    },
+    {
+      "label": "NHS: Iron deficiency anaemia",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+    },
+    {
+      "label": "NHS: Vitamin B12 or folate deficiency anaemia",
+      "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/"
+    },
+    {
+      "label": "NHS: Malnutrition symptoms",
+      "url": "https://www.nhs.uk/conditions/malnutrition/symptoms/"
+    },
+    {
+      "label": "NHS 111 Wales: Unintentional weight loss",
+      "url": "https://111.wales.nhs.uk/encyclopaedia/u/article/unintentionalweightloss/"
+    }
+  ],
+  "disclaimer": "This guide is for general information and wellness education only. It is not medical advice and does not diagnose, treat or replace advice from your GP or another qualified healthcare professional. If you are worried about your health, please speak to a professional."
+}

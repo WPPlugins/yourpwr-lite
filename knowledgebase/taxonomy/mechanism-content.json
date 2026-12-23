@@ -1,0 +1,437 @@
+{
+  "version": "1.0",
+  "mechanisms": {
+    "MEC001": {
+      "tooltip": "Supports the binding of bile acids in the gut, one way diet can support healthy cholesterol levels.",
+      "whyItMatters": "Bile acid binding is one of the best understood mechanisms by which fibre-rich foods contribute to long-term cardiovascular and metabolic wellbeing."
+    },
+    "MEC002": {
+      "tooltip": "Supports the body's overall balance of cholesterol production, absorption and clearance.",
+      "whyItMatters": "Cholesterol balance is a central part of heart health, so a diet that supports it is a sensible foundation."
+    },
+    "MEC003": {
+      "tooltip": "Supports how the body produces, transports and clears triglycerides, the main blood fat.",
+      "whyItMatters": "Elevated triglycerides are an independent marker of cardiovascular risk, so supporting healthy triglyceride metabolism is a well-evidenced pillar of heart health."
+    },
+    "MEC004": {
+      "tooltip": "Limits how much dietary cholesterol crosses into the bloodstream from the gut.",
+      "whyItMatters": "Absorption from the gut is one of the few points in the cholesterol pathway that food can directly influence, so it is a practical way to support healthy blood fat levels."
+    },
+    "MEC005": {
+      "tooltip": "Supports healthy levels of HDL, the lipoprotein that clears cholesterol from tissues.",
+      "whyItMatters": "HDL carries cholesterol back to the liver, so supporting healthy HDL levels is part of looking after your heart."
+    },
+    "MEC006": {
+      "tooltip": "Helps lower LDL, the lipoprotein most linked to arterial plaque build-up.",
+      "whyItMatters": "LDL is the most consistently evidenced driver of atherosclerosis, so mechanisms that help lower it are among the best-supported nutritional levers for cardiovascular health."
+    },
+    "MEC007": {
+      "tooltip": "Supports the lipoproteins and transport proteins that move fats and cholesterol through the blood.",
+      "whyItMatters": "Efficient lipid transport keeps fats moving to where they're needed rather than accumulating in the bloodstream, underpinning healthy circulation and metabolism."
+    },
+    "MEC008": {
+      "tooltip": "Supports the breakdown of fatty acids for energy inside cells.",
+      "whyItMatters": "Efficient fat-burning at the cellular level supports metabolic flexibility and energy availability, particularly relevant to weight management and exercise performance."
+    },
+    "MEC009": {
+      "tooltip": "Supports a healthy balance between LDL, HDL and other cholesterol-carrying particles.",
+      "whyItMatters": "It's the ratio between lipoprotein types, not any single figure, that best reflects cardiovascular risk, making overall balance a clinically meaningful target."
+    },
+    "MEC010": {
+      "tooltip": "Supports the health of the thin cell layer lining blood vessels.",
+      "whyItMatters": "The endothelium is the thin lining of your blood vessels, and keeping it healthy is an important part of cardiovascular wellbeing."
+    },
+    "MEC011": {
+      "tooltip": "Supports the body's production of nitric oxide, which relaxes and widens blood vessels.",
+      "whyItMatters": "Nitric oxide helps blood vessels relax and widen, so it is one of the main ways diet supports healthy blood flow."
+    },
+    "MEC012": {
+      "tooltip": "Supports the flexibility of blood vessel walls as they expand and contract with each heartbeat.",
+      "whyItMatters": "Arteries naturally stiffen with age, and keeping them flexible is a recognised part of vascular health."
+    },
+    "MEC013": {
+      "tooltip": "Supports the vascular processes involved in keeping blood pressure within a normal range.",
+      "whyItMatters": "Blood pressure is one of the most direct, measurable indicators of cardiovascular health, and diet is one of the everyday things that supports it. If you have concerns about your blood pressure, speak to your GP or pharmacist."
+    },
+    "MEC014": {
+      "tooltip": "Supports blood flow through the smallest vessels that supply tissues with oxygen and nutrients.",
+      "whyItMatters": "Good microcirculation determines how well oxygen and nutrients actually reach tissues, affecting everything from skin health to muscle recovery."
+    },
+    "MEC015": {
+      "tooltip": "Supports the body's ongoing maintenance and repair of blood vessel walls.",
+      "whyItMatters": "Blood vessels undergo constant minor wear from blood flow and pressure, so efficient repair processes are part of what keeps the vascular system resilient over decades."
+    },
+    "MEC016": {
+      "tooltip": "Supports normal platelet activity involved in blood clotting.",
+      "whyItMatters": "Balanced platelet function is essential for healthy clotting without excess clumping, an important factor in overall cardiovascular risk."
+    },
+    "MEC017": {
+      "tooltip": "Supports the strength of capillary walls, the smallest vessels in the body.",
+      "whyItMatters": "Fragile capillaries are linked to easy bruising and poor microcirculation, so maintaining their integrity supports both vascular resilience and everyday tissue health."
+    },
+    "MEC018": {
+      "tooltip": "Supports the combined vascular effects that keep blood moving efficiently around the body.",
+      "whyItMatters": "Efficient blood flow underpins virtually every body system's function, from energy and cognition to muscle recovery, making this one of the broadest cardiovascular mechanisms."
+    },
+    "MEC019": {
+      "tooltip": "Supports the vascular system's capacity to handle everyday physiological stress.",
+      "whyItMatters": "Healthy blood vessels adapt to the normal ups and downs of daily life, such as changes in activity."
+    },
+    "MEC020": {
+      "tooltip": "Helps reduce excess reactive oxygen species that can damage cells, proteins and DNA.",
+      "whyItMatters": "Oxidative stress is implicated in ageing and a wide range of chronic conditions, so mechanisms that reduce it are foundational to whole-body long-term health."
+    },
+    "MEC021": {
+      "tooltip": "Donates electrons to unstable free radical molecules, neutralising them before they damage cells.",
+      "whyItMatters": "Direct free radical neutralisation is the classic antioxidant action, and remains one of the most consistently evidenced ways plant compounds protect cells."
+    },
+    "MEC022": {
+      "tooltip": "Switches on the body's own antioxidant defence systems, such as the Nrf2 pathway.",
+      "whyItMatters": "Triggering the body's own antioxidant machinery tends to produce broader, longer-lasting protection than direct antioxidants alone, since it upregulates a whole defensive network rather than a single reaction."
+    },
+    "MEC023": {
+      "tooltip": "Protects the fatty membrane surrounding cells from oxidative damage.",
+      "whyItMatters": "Cell membranes are especially vulnerable to oxidative damage because of their fat content, so protecting them helps preserve normal cell structure and function throughout the body."
+    },
+    "MEC024": {
+      "tooltip": "Protects mitochondria, the energy-producing structures within cells, from oxidative and metabolic stress.",
+      "whyItMatters": "Mitochondrial health is closely tied to energy levels and healthy ageing, making its protection relevant to everything from fatigue to long-term cellular function."
+    },
+    "MEC025": {
+      "tooltip": "Helps protect DNA from oxidative damage caused by reactive oxygen species.",
+      "whyItMatters": "Unrepaired oxidative DNA damage accumulates over a lifetime, so protecting DNA is considered one of the more fundamental ways nutrition supports healthy ageing at a cellular level."
+    },
+    "MEC026": {
+      "tooltip": "Supports the overall balance between oxidising and antioxidant processes within cells.",
+      "whyItMatters": "Redox balance underlies normal cell signalling, so keeping it steady, rather than skewed too far in either direction, is important for healthy cellular communication."
+    },
+    "MEC027": {
+      "tooltip": "Supports the everyday processes by which cells repair wear and damage.",
+      "whyItMatters": "The body is constantly repairing minor cellular damage from normal metabolism, so supporting this repair capacity is part of what keeps tissues functioning well over time."
+    },
+    "MEC028": {
+      "tooltip": "Protects proteins from oxidative modification that can impair their structure and function.",
+      "whyItMatters": "Oxidised proteins can lose their normal function or become harder for the body to break down, so protecting proteins from this damage supports healthy cell function."
+    },
+    "MEC029": {
+      "tooltip": "Supports the cumulative antioxidant and cell-protective effects associated with ageing well.",
+      "whyItMatters": "Since oxidative damage accumulates over decades, mechanisms that reduce it consistently are linked to some of the most robust evidence around dietary support for healthy ageing."
+    },
+    "MEC030": {
+      "tooltip": "Nourishes beneficial bacteria in the gut with fermentable fibre.",
+      "whyItMatters": "A well-fed population of beneficial bacteria is the foundation of a healthy gut microbiome, which in turn influences digestion, immunity and even mood."
+    },
+    "MEC031": {
+      "tooltip": "Supports gut bacteria in fermenting fibre into short-chain fatty acids like butyrate.",
+      "whyItMatters": "Short-chain fatty acids are the primary fuel source for colon cells and have knock-on benefits for gut barrier health and inflammation, making this one of the more clinically significant gut mechanisms."
+    },
+    "MEC032": {
+      "tooltip": "Supports the intestinal lining that controls what passes from the gut into the bloodstream.",
+      "whyItMatters": "A compromised gut barrier is linked to unwanted substances reaching the bloodstream, so maintaining its integrity is considered central to both digestive and immune health."
+    },
+    "MEC033": {
+      "tooltip": "Adds bulk or softens stool to support regular, comfortable bowel movements.",
+      "whyItMatters": "Regular bowel movements are one of the most directly noticeable and well-evidenced benefits of dietary fibre, with knock-on effects for comfort and gut health."
+    },
+    "MEC034": {
+      "tooltip": "Supports the enzymes that break food down into absorbable nutrients.",
+      "whyItMatters": "Efficient enzyme activity determines how well nutrients are actually released from food, directly affecting how much of what you eat the body can use."
+    },
+    "MEC035": {
+      "tooltip": "Supports a varied population of beneficial bacterial species in the gut.",
+      "whyItMatters": "A more diverse microbiome is consistently associated with better resilience and overall gut health, making diversity itself a meaningful marker, not just the presence of any one strain."
+    },
+    "MEC036": {
+      "tooltip": "Helps maintain the mildly acidic environment of the colon that favours beneficial bacteria.",
+      "whyItMatters": "A healthy gut pH creates the right conditions for beneficial bacteria to thrive over less desirable ones, making it a foundational factor in gut ecosystem balance."
+    },
+    "MEC037": {
+      "tooltip": "Supports the efficient uptake of vitamins, minerals and other nutrients across the gut lining.",
+      "whyItMatters": "Even a nutrient-rich diet delivers little benefit if absorption is poor, making this mechanism a practical bridge between what's eaten and what the body actually receives."
+    },
+    "MEC038": {
+      "tooltip": "Supports the protective mucus layer lining the digestive tract.",
+      "whyItMatters": "The mucosal layer is the gut's first physical line of defence, so keeping it healthy supports both digestive comfort and a favourable environment for beneficial bacteria."
+    },
+    "MEC039": {
+      "tooltip": "Supports reduced bloating, gas and general digestive discomfort.",
+      "whyItMatters": "Digestive comfort is one of the most immediately felt indicators of gut health, making this mechanism directly relevant to everyday quality of life."
+    },
+    "MEC040": {
+      "tooltip": "Slows how quickly sugar from food enters the bloodstream, often via soluble fibre.",
+      "whyItMatters": "Slower glucose absorption smooths out the post-meal blood sugar rise, a well-evidenced way dietary fibre supports metabolic health."
+    },
+    "MEC041": {
+      "tooltip": "Helps cells respond more effectively to insulin's signal to take up glucose.",
+      "whyItMatters": "Insulin sensitivity describes how well your cells respond to insulin, and it is an important part of steady energy and healthy blood sugar balance."
+    },
+    "MEC042": {
+      "tooltip": "Reduces the rise in blood glucose that follows a meal.",
+      "whyItMatters": "Repeated large post-meal glucose spikes, even within a 'normal' range, are increasingly linked to long-term metabolic strain, making this a practical, meal-by-meal target."
+    },
+    "MEC043": {
+      "tooltip": "Increases feelings of fullness after eating.",
+      "whyItMatters": "Feeling genuinely satisfied after meals is one of the most sustainable levers for healthy eating patterns and weight management over time."
+    },
+    "MEC044": {
+      "tooltip": "Supports steady energy availability throughout the day.",
+      "whyItMatters": "Stable energy levels reflect well-regulated blood glucose and metabolism, and are one of the most noticeable everyday benefits of good glycaemic control."
+    },
+    "MEC045": {
+      "tooltip": "Helps smooth out blood glucose fluctuations across meals and throughout the day.",
+      "whyItMatters": "Stable blood glucose is a cornerstone of metabolic health, with more stable patterns over time associated with better long-term outcomes than any single reading."
+    },
+    "MEC046": {
+      "tooltip": "Supports the pancreas's role in producing insulin and other blood-sugar-regulating hormones.",
+      "whyItMatters": "The pancreas sits right at the source of blood glucose regulation, so supporting its function is foundational to healthy metabolic control overall."
+    },
+    "MEC047": {
+      "tooltip": "Supports the movement of glucose from the bloodstream into cells, where it fuels energy production.",
+      "whyItMatters": "Efficient glucose uptake into cells, rather than glucose lingering in the blood, is central to both energy availability and healthy blood sugar levels."
+    },
+    "MEC048": {
+      "tooltip": "Supports storing glucose as glycogen in the liver and muscles for later use.",
+      "whyItMatters": "Glycogen stores act as the body's short-term energy reserve, so supporting this storage process helps maintain steady energy between meals and during activity."
+    },
+    "MEC049": {
+      "tooltip": "Reduces the size and frequency of swings in blood glucose levels over time.",
+      "whyItMatters": "Large swings in blood sugar, even between otherwise normal readings, are increasingly recognised as a metabolic stressor in their own right, making reduced variability a meaningful goal beyond any single measurement."
+    },
+    "MEC050": {
+      "tooltip": "Supports the brain's ability to form and strengthen connections between neurons.",
+      "whyItMatters": "Synaptic plasticity underlies learning and adaptation throughout life, making it a key mechanism behind cognitive flexibility at any age."
+    },
+    "MEC051": {
+      "tooltip": "Supports healthy blood flow to the brain, delivering the oxygen and nutrients it needs.",
+      "whyItMatters": "The brain is highly dependent on a constant, well-regulated blood supply, making cerebral blood flow one of the most direct physiological links between diet and cognitive performance."
+    },
+    "MEC052": {
+      "tooltip": "Provides antioxidant protection specifically for neurons, which are highly vulnerable to oxidative stress.",
+      "whyItMatters": "The brain's high metabolic activity makes neurons especially exposed to oxidative damage, so targeted antioxidant defence here is particularly relevant to long-term cognitive health."
+    },
+    "MEC053": {
+      "tooltip": "Supports the production of the chemical messengers neurons use to communicate.",
+      "whyItMatters": "Neurotransmitter production depends on adequate nutrient supply, linking diet directly to the chemistry behind mood, focus and cognitive function."
+    },
+    "MEC054": {
+      "tooltip": "Supports the brain's capacity to maintain normal function under everyday stress and with age.",
+      "whyItMatters": "Cognitive resilience reflects how well the brain copes with the cumulative wear of daily life, making it a broad, practically meaningful marker of long-term brain health."
+    },
+    "MEC055": {
+      "tooltip": "Supports the neurological processes involved in forming and consolidating new memories.",
+      "whyItMatters": "Memory formation depends on healthy synaptic and neurotransmitter function, making it one of the more tangible ways brain-supportive nutrition shows up in everyday life."
+    },
+    "MEC056": {
+      "tooltip": "Supports attention, focus and processing speed during everyday mental tasks.",
+      "whyItMatters": "Mental performance is one of the most immediately noticeable effects of brain-supportive nutrition, showing up in everyday focus and productivity."
+    },
+    "MEC057": {
+      "tooltip": "Provides broad support for healthy signalling throughout the nervous system.",
+      "whyItMatters": "As a whole-nervous-system mechanism, this underpins virtually every other brain and nerve function, from reflexes to cognition, making it a foundational rather than narrow benefit."
+    },
+    "MEC058": {
+      "tooltip": "Supports normal, healthy mood regulation via neurotransmitter and inflammatory pathways.",
+      "whyItMatters": "The links between gut health, inflammation and mood are an active and growing area of research, making nutritional support for mood regulation increasingly well-evidenced."
+    },
+    "MEC059": {
+      "tooltip": "Provides broader protection for neurons against oxidative, inflammatory or metabolic stress.",
+      "whyItMatters": "Cumulative stress on neurons over decades is a recognised factor in long-term brain health, making general neuroprotection relevant well before any specific symptoms appear."
+    },
+    "MEC060": {
+      "tooltip": "Supports a balanced inflammatory response, enough to respond to injury or infection without excess or prolonged inflammation.",
+      "whyItMatters": "Chronic low-grade inflammation is now linked to a wide range of long-term health concerns, making balanced inflammatory regulation one of the most consistently significant mechanisms in the body."
+    },
+    "MEC061": {
+      "tooltip": "Supports the body's fast-acting, non-specific first line of immune defence.",
+      "whyItMatters": "The innate immune system is the body's immediate responder to everyday exposures, so keeping it well-supported is central to day-to-day resistance to illness."
+    },
+    "MEC062": {
+      "tooltip": "Supports the immune system's ability to develop targeted, longer-lasting immunity.",
+      "whyItMatters": "Adaptive immunity is what allows the body to respond more effectively to pathogens it has encountered before, making it central to long-term immune memory and resilience."
+    },
+    "MEC063": {
+      "tooltip": "Supports communication between immune cells via cytokines and other signalling molecules.",
+      "whyItMatters": "Coordinated immune cell communication is what allows the body to mount an appropriately sized, well-targeted response rather than an excessive or muted one."
+    },
+    "MEC064": {
+      "tooltip": "Supports the active process of winding down inflammation once it has served its purpose.",
+      "whyItMatters": "Inflammation that fails to properly resolve is now understood to be as significant a health concern as excess inflammation itself, making active resolution its own important mechanism."
+    },
+    "MEC065": {
+      "tooltip": "Supports the body's natural defences against harmful bacteria and other microbes.",
+      "whyItMatters": "Your body's first-line defences are part of how it copes with everyday exposure to microbes."
+    },
+    "MEC066": {
+      "tooltip": "Supports the body's natural defences against viral infection.",
+      "whyItMatters": "With viral illness being one of the most common everyday health challenges, nutritional support for antiviral defence has clear, practical relevance."
+    },
+    "MEC067": {
+      "tooltip": "Supports the immune system's ongoing monitoring for abnormal or damaged cells.",
+      "whyItMatters": "Continuous immune surveillance is part of how the body identifies and manages cellular problems early, making it a quietly important background process for long-term health."
+    },
+    "MEC068": {
+      "tooltip": "Supports a balanced profile of the signalling proteins that coordinate immune responses.",
+      "whyItMatters": "Cytokine balance determines whether an immune response stays proportionate, making it a key regulatory layer behind broader inflammatory and immune health."
+    },
+    "MEC069": {
+      "tooltip": "Supports the immune system's overall capacity to respond effectively and return to baseline.",
+      "whyItMatters": "An immune system that responds proportionately and recovers well is a practical, whole-system marker of long-term immune health, beyond any single immune function."
+    },
+    "MEC080": {
+      "tooltip": "Supports the biochemical pathways that produce hormones from their precursor molecules.",
+      "whyItMatters": "Nutrient availability is a rate-limiting factor in hormone production, making this a foundational link between diet and healthy endocrine function."
+    },
+    "MEC081": {
+      "tooltip": "Supports the thyroid gland's role in producing hormones that regulate metabolism and energy.",
+      "whyItMatters": "The thyroid influences metabolic rate throughout the body, so supporting its function has wide-reaching effects on energy, weight and overall metabolic health."
+    },
+    "MEC082": {
+      "tooltip": "Supports the cellular signalling pathways triggered by insulin.",
+      "whyItMatters": "Insulin signalling is how cells respond to the sugar in your blood, so it is closely tied to steady energy and metabolic wellbeing."
+    },
+    "MEC083": {
+      "tooltip": "Supports the body's normal balance of sex hormones such as oestrogen and testosterone.",
+      "whyItMatters": "Sex hormone balance affects far more than reproductive health, influencing bone density, mood and metabolism, though this reflects support for normal physiological balance, not treatment of hormonal conditions."
+    },
+    "MEC084": {
+      "tooltip": "Supports the adrenal glands' role in producing stress and metabolic hormones like cortisol.",
+      "whyItMatters": "The adrenal glands are central to the body's stress response, so supporting their function is relevant to how well the body copes with everyday physical and mental demands."
+    },
+    "MEC085": {
+      "tooltip": "Supports the pathways by which the body processes and clears its own oestrogen.",
+      "whyItMatters": "How the body metabolises and clears oestrogen is relevant to long-term hormonal balance. This reflects support for the body's own clearance pathways, not a claim to alter hormone levels therapeutically."
+    },
+    "MEC086": {
+      "tooltip": "Supports the body's own physiological pathways for producing testosterone.",
+      "whyItMatters": "Testosterone affects muscle, bone and energy in both men and women, making support for its normal production relevant well beyond reproductive health, though this is not a claim to treat low testosterone."
+    },
+    "MEC087": {
+      "tooltip": "Supports the overall balance and regulation of the body's hormonal systems.",
+      "whyItMatters": "As a broad, cross-system mechanism, hormonal homeostasis underlies much of the body's day-to-day regulation, from energy to mood to metabolism."
+    },
+    "MEC088": {
+      "tooltip": "Supports the endocrine system's capacity to maintain balance under everyday stress.",
+      "whyItMatters": "An endocrine system that adapts well to daily stress supports steady energy, mood and metabolism."
+    },
+    "MEC090": {
+      "tooltip": "Supports collagen synthesis, the main structural protein in skin, bone and connective tissue.",
+      "whyItMatters": "Collagen production naturally declines with age, so supporting synthesis is one of the more direct nutritional levers for skin, joint and bone resilience over time."
+    },
+    "MEC091": {
+      "tooltip": "Supports the deposition of calcium and other minerals into bone tissue.",
+      "whyItMatters": "Bone density built and maintained through good mineralisation is a key determinant of long-term skeletal strength and fracture risk."
+    },
+    "MEC092": {
+      "tooltip": "Supports the process by which the body builds new muscle protein.",
+      "whyItMatters": "Muscle protein synthesis is the foundation of muscle maintenance and growth, becoming increasingly important for preserving strength and function with age."
+    },
+    "MEC093": {
+      "tooltip": "Supports the structural strength of tendons, ligaments and other connective tissue.",
+      "whyItMatters": "Strong connective tissue underlies joint stability and injury resilience, relevant both to everyday movement and physical activity."
+    },
+    "MEC094": {
+      "tooltip": "Supports joint structures and comfort, including cartilage and surrounding tissue.",
+      "whyItMatters": "Joint health directly affects mobility and comfort in daily life, making this one of the more noticeable musculoskeletal mechanisms as people age or stay active."
+    },
+    "MEC095": {
+      "tooltip": "Supports the repair and recovery of muscle tissue following physical activity.",
+      "whyItMatters": "Efficient recovery between bouts of activity is what allows consistent training and daily movement without cumulative strain, relevant to anyone staying physically active."
+    },
+    "MEC096": {
+      "tooltip": "Supports the natural, ongoing cycle of bone breakdown and rebuilding.",
+      "whyItMatters": "Bone is a living tissue constantly renewing itself, and supporting healthy remodelling is central to maintaining skeletal strength throughout life."
+    },
+    "MEC097": {
+      "tooltip": "Supports the structure and resilience of tendons, which connect muscle to bone.",
+      "whyItMatters": "Tendons are slower to adapt and repair than muscle, so good nutrition for them matters if you are active."
+    },
+    "MEC098": {
+      "tooltip": "Supports strength, endurance and physical capacity during activity.",
+      "whyItMatters": "Physical performance draws on the combined health of muscle, bone and metabolic systems, making it a practical, whole-body indicator of musculoskeletal wellbeing."
+    },
+    "MEC099": {
+      "tooltip": "Supports bone, muscle and joint health together as part of healthy ageing.",
+      "whyItMatters": "Preserving muscle, bone and joint function is one of the clearest predictors of independence and quality of life in later years, making this a genuinely long-view mechanism."
+    },
+    "MEC100": {
+      "tooltip": "Supports the growth-factor signalling pathways that keep brain cells healthy and adaptable.",
+      "whyItMatters": "Neurotrophic signalling (such as via BDNF) is closely tied to the brain's ability to form new connections and adapt, an area of growing research interest for long-term cognitive health."
+    },
+    "MEC101": {
+      "tooltip": "Supports the protective barrier that controls what passes from the blood into brain tissue.",
+      "whyItMatters": "The blood-brain barrier is a protective lining that controls what passes from the blood into the brain, so maintaining its integrity is considered important for long-term brain health."
+    },
+    "MEC102": {
+      "tooltip": "Supports mitochondrial activity and ATP generation across cells.",
+      "whyItMatters": "As a mechanism that spans multiple body systems, cellular energy production underlies everything from brain function to muscle performance, making it one of the most far-reaching mechanisms in the body."
+    },
+    "MEC103": {
+      "tooltip": "Supports healthy regulation of inflammation within the airways and respiratory tissue.",
+      "whyItMatters": "Balanced airway inflammation supports normal breathing comfort, particularly relevant for anyone whose airways are more reactive to everyday triggers."
+    },
+    "MEC104": {
+      "tooltip": "Supports normal airway responsiveness rather than overreaction to triggers.",
+      "whyItMatters": "How reactive the airways are to everyday stimuli affects breathing comfort, making healthy reactivity a practical marker of respiratory wellbeing."
+    },
+    "MEC105": {
+      "tooltip": "Supports the protective lining of the respiratory tract.",
+      "whyItMatters": "The airway lining is the first point of contact with everything we breathe, so its integrity is foundational to overall respiratory resilience."
+    },
+    "MEC106": {
+      "tooltip": "Supports kidney cells through everyday oxidative and metabolic stress.",
+      "whyItMatters": "The kidneys filter the blood continuously throughout life, so looking after their cells with good nutrition and hydration supports them in doing that job."
+    },
+    "MEC107": {
+      "tooltip": "Supports the body's physiological adaptation during the hormonal changes of perimenopause and menopause.",
+      "whyItMatters": "The menopausal transition involves significant physiological adaptation, and nutritional support for that process is an active area of interest, though this reflects general resilience, not treatment of menopause itself."
+    },
+    "MEC108": {
+      "tooltip": "Supports the gut's processing of plant compounds with oestrogen-like activity into their active forms.",
+      "whyItMatters": "How well the gut converts dietary phytoestrogens into their active forms varies between individuals and affects how much benefit someone may get from phytoestrogen-rich foods. This reflects metabolism and bioavailability, not a claim to replace the body's own oestrogen."
+    },
+    "MEC109": {
+      "tooltip": "Supports the liver's first-stage processing of everyday compounds via cytochrome P450 enzymes.",
+      "whyItMatters": "Phase I is the liver's opening step in processing compounds from food, medicines and the environment, converting them into forms that the next step can handle. Your liver does this by itself every day; food can support the nutrients it relies on."
+    },
+    "MEC110": {
+      "tooltip": "Supports the liver's second processing step, which prepares compounds so the body can remove them.",
+      "whyItMatters": "Phase II conjugation is the step that prepares processed compounds for removal from the body, so it works hand in hand with Phase I. It depends on a steady supply of certain amino acids, vitamins and minerals from food."
+    },
+    "MEC111": {
+      "tooltip": "Supports the body's production and recycling of glutathione, one of its principal natural antioxidants.",
+      "whyItMatters": "Glutathione is used in the liver's processing steps and in antioxidant defence, so the body's ability to make it is one of the foundations of everyday resilience to oxidative stress."
+    },
+    "MEC112": {
+      "tooltip": "Supports the transport and removal of processed environmental compounds and metabolic waste.",
+      "whyItMatters": "Removal is the final step after the liver has processed a compound. It relies on healthy bile flow, regular bowel movements and good hydration, all of which food can support."
+    },
+    "MEC113": {
+      "tooltip": "Supports the resilience of liver cells during normal everyday processing.",
+      "whyItMatters": "The liver's processing work can create reactive by-products, so protecting liver cells is part of how the liver keeps working well over the long term. Antioxidant-rich foods are one way to support this."
+    },
+    "MEC114": {
+      "tooltip": "Helps stop certain bacteria from sticking to the walls of the urinary tract.",
+      "whyItMatters": "Most urinary discomfort starts with bacteria adhering to the urinary tract lining before they can multiply, so supporting the tract's natural resistance to that adhesion is one of the more direct nutritional levers for urinary comfort."
+    },
+    "MEC115": {
+      "tooltip": "Citrate from foods like lemons, oranges and grapefruit binds minerals in urine, helping keep them dissolved rather than clumping together.",
+      "whyItMatters": "Diet is the main lever most people have over their own urinary mineral balance day to day, and citrate is the best-evidenced dietary compound for supporting it."
+    },
+    "MEC116": {
+      "tooltip": "Nutrients that support the keratin production behind strong hair and nails.",
+      "whyItMatters": "Hair and nails are made almost entirely of keratin, a protein whose production depends on a steady supply of specific nutrients. Iron plays a well-established role here - deficiency is one of the most common nutritional causes of noticeable hair shedding, even before it's severe enough to show up as anaemia on a blood test. Zinc and biotin support the same keratin-building process, contributing to hair and nail strength alongside iron."
+    },
+    "MEC117": {
+      "tooltip": "Antioxidants and fats that help protect skin from everyday UV and support its moisture barrier.",
+      "whyItMatters": "Skin is exposed to UV light and environmental stress every day, and a network of dietary antioxidants helps it cope. Carotenoids like lycopene, beta-carotene and astaxanthin build up in skin tissue over weeks and have been shown in controlled trials to modestly increase skin's resistance to UV-induced reddening. Vitamin C and vitamin E work together as skin's main water- and fat-soluble antioxidants, while omega-3 fats help maintain the lipid barrier that keeps skin hydrated."
+    },
+    "MEC135": {
+      "tooltip": "Nutrients that support skin's normal renewal and structure.",
+      "whyItMatters": "Skin cells are constantly being replaced, and this normal turnover depends on a steady supply of specific nutrients. Vitamin A drives the differentiation of new skin cells as part of its well-established role in skin maintenance, while zinc supports the cell division and protein synthesis this renewal process relies on. This is separate from the antioxidant, UV-facing protection covered elsewhere -- this pathway is about the skin's own structural renewal."
+    },
+    "MEC136": {
+      "tooltip": "A mineral involved in producing the pigment that gives hair its colour.",
+      "whyItMatters": "Hair colour comes from melanin, and copper is a required cofactor for tyrosinase, the enzyme that drives melanin production. Observational studies have found lower blood copper levels in people with premature hair greying, though this reflects a biochemical association in deficiency, not evidence that extra copper reverses grey hair in someone who isn't deficient."
+    }
+  }
+}

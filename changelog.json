@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "updated": "2026-10-29",
+  "entries": [
+    {
+      "id": "lite-first-release",
+      "version": "2.30.8",
+      "date": "2026-10-29",
+      "tag": "New",
+      "tier": "all",
+      "main": true,
+      "title": "Welcome to YourPWR Lite",
+      "summary": "The full adaptive quiz, a plain-English report for each client, the reference guides, two games, the Advisor Hub and your digital business card. Everything stays on your own website. Reports and guides open as pages on your site, and nothing is sent to us."
+    }
+  ]
+}

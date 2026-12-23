@@ -1,0 +1,607 @@
+{
+  "id": "energy",
+  "quiz": "energy",
+  "version": "1",
+  "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+  "title": "Top Tips for Steady Energy",
+  "subtitle": "A short, practical guide to feeling less tired, with ideas picked for you",
+  "file_name": "Top-Tips-for-Steady-Energy.pdf",
+  "offer": {
+    "heading": "Get your free energy guide",
+    "text": "We will email you a copy of our Top Tips for Steady Energy guide. It is a short, practical read, and the first pages are picked for you from the answers you just gave.",
+    "button": "Email me the guide",
+    "email_label": "Your email address",
+    "consent_guide": "Please email me the Top Tips for Steady Energy guide. I understand you will keep my email address to send it to me.",
+    "consent_marketing": "I would also like to hear from {contact} by email about energy and wellness. I can stop these at any time."
+  },
+  "email": {
+    "subject": "Your Top Tips for Steady Energy guide",
+    "intro": "Thank you for taking the Energy Check. Your guide is ready, with the pages picked for you at the front.",
+    "button": "Open my energy guide",
+    "quiz_text": "When you want a fuller, more personal answer, the full assessment takes about 15 minutes.",
+    "quiz_button": "Take the full assessment"
+  },
+  "intro": {
+    "heading": "How to use this guide",
+    "paragraphs": [
+      "Feeling tired is one of the most common reasons people visit their GP, and most of the time it comes down to everyday things: how we sleep, eat, move and cope with pressure. This guide gathers the habits that the NHS and dietitians most often suggest, in plain language, so you can pick a few to try rather than changing everything at once.",
+      "The numbered pages near the front are chosen from the answers you gave in the Energy Check. Start there. Give each change two to three weeks before you decide whether it is helping. Tiredness that does not lift can also have a medical cause, so please read the page on when to talk to your GP."
+    ],
+    "full_extra": "The energy diary near the end helps you see for yourself what lifts you and what drains you."
+  },
+  "how_it_works": {
+    "heading": "A quick look at tiredness",
+    "paragraphs": [
+      "Everybody feels tired now and then. Your energy through the day comes from many things working together: enough good-quality sleep, regular meals and drinks, movement, daylight, and a nervous system that is not running on stress all the time. When one of these slips, tiredness is often the first thing you notice.",
+      "Sometimes tiredness has a medical cause, such as low iron, a sleep problem, a thyroid problem or low mood, and these are usually found with a conversation and a simple blood test. You cannot tell the difference from the inside, which is why this guide puts everyday habits first and your GP second, not either one alone."
+    ],
+    "facts_heading": "Common reasons for feeling tired",
+    "facts": [
+      "Too little sleep, or sleep that is broken or poor quality, including insomnia.",
+      "Everyday habits: a poor diet, little exercise, too much caffeine or alcohol.",
+      "Stress, worry or low mood, and big life events such as a bereavement, a new baby or caring for someone.",
+      "Hormonal changes, such as in puberty, pregnancy or the menopause.",
+      "Recovering from an illness, such as glandular fever or COVID-19, and some medicines.",
+      "Medical conditions, including anaemia, sleep apnoea, diabetes and thyroid problems. Only a GP can tell these apart."
+    ]
+  },
+  "chapters": [
+    {
+      "id": "fuel",
+      "title": "Fuel and fluids",
+      "intro": "Regular meals, enough to drink and sensible caffeine are the foundations. Little changes here often make the afternoons easier."
+    },
+    {
+      "id": "move",
+      "title": "Movement, light and motivation",
+      "intro": "It sounds backwards, but moving more and getting outdoors usually leaves you with more energy, not less."
+    },
+    {
+      "id": "rest",
+      "title": "Sleep, stress and recovery",
+      "intro": "Rest is part of having energy. This chapter covers sleep, pressure and recovering well."
+    }
+  ],
+  "tips": [
+    {
+      "id": "eat_regular",
+      "chapter": "fuel",
+      "title": "Eat regularly and build meals on slow-release carbs",
+      "weight": 1.1,
+      "default_rank": 1,
+      "triggers": [
+        {
+          "q": "COG001",
+          "min": 1,
+          "reason": "You told us you are never or hardly ever mentally sharp and able to focus."
+        },
+        {
+          "q": "COG001",
+          "min": 0.75,
+          "reason": "You told us you are only rarely mentally sharp and able to focus."
+        }
+      ],
+      "paragraphs": [
+        "For some people, long gaps between meals, a skipped breakfast or meals made mostly of sugar and refined starch lead to a flat, foggy afternoon. The NHS suggests basing meals on higher-fibre starchy foods, and not skipping breakfast."
+      ],
+      "do": [
+        "Aim for regular meals, each with a higher-fibre starchy food (porridge oats, wholemeal bread, brown rice, potatoes with their skins) and some protein or beans.",
+        "Keep sugary drinks and sweet snacks to a minimum. Sweet things usually sit better after a meal than on an empty stomach."
+      ]
+    },
+    {
+      "id": "fluids",
+      "chapter": "fuel",
+      "title": "Drink enough through the day",
+      "weight": 0.8,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "COG001",
+          "min": 0.5,
+          "reason": "You told us you are only sometimes mentally sharp and able to focus."
+        }
+      ],
+      "paragraphs": [
+        "Being short of fluid can leave you tired, headachy and less able to concentrate. The NHS suggests about 6 to 8 glasses of fluid a day, on top of the fluid in food, and more in hot weather or when exercising."
+      ],
+      "do": [
+        "Keep a bottle or glass in view and sip through the day. Water, lower-fat milk and lower-sugar drinks are the best choices; tea and coffee count too.",
+        "A pale straw colour is a good sign. Dark urine usually means you need more."
+      ],
+      "note": "If you have a heart or kidney condition, follow your doctor's advice on how much to drink."
+    },
+    {
+      "id": "caffeine",
+      "chapter": "fuel",
+      "title": "Caffeine, alcohol and energy drinks",
+      "weight": 1.2,
+      "default_rank": 5,
+      "triggers": [
+        {
+          "q": "SLP001",
+          "min": 1,
+          "reason": "You told us your sleep is consistently poor."
+        },
+        {
+          "q": "SLP001",
+          "min": 0.75,
+          "reason": "You told us your sleep is often poor."
+        },
+        {
+          "q": "SLP006",
+          "min": 0.6,
+          "reason": "You told us you usually sleep under six hours, or that your hours vary a lot."
+        }
+      ],
+      "paragraphs": [
+        "Caffeine is a stimulant. A cup or two can help you feel more awake, but too much, or too late in the day, makes sleep worse, and poorer sleep leaves you more tired tomorrow. People differ a lot in how sensitive they are. Alcohol can make you drowsy but tends to break up sleep; the NHS advises not regularly drinking more than 14 units a week, spread over three or more days."
+      ],
+      "do": [
+        "Keep caffeine (tea, coffee, cola, energy drinks) to the morning and early afternoon. The NHS advises avoiding it for a couple of hours before bed; if you are sensitive, stop earlier. Try decaf or herbal tea later on.",
+        "If you cut down, do it over a week or two, as stopping suddenly gives some people a headache. Avoid alcohol for an hour or two before bed."
+      ],
+      "note": "If you are pregnant or breastfeeding, ask your midwife about the NHS advice on caffeine."
+    },
+    {
+      "id": "nutrients",
+      "chapter": "fuel",
+      "title": "Look after iron, B12 and vitamin D",
+      "weight": 0.9,
+      "default_rank": 7,
+      "triggers": [
+        {
+          "q": "PHY004",
+          "min": 1,
+          "reason": "You told us your stamina in everyday activities is weak."
+        },
+        {
+          "q": "IMM003",
+          "min": 1,
+          "reason": "You told us you recover very slowly when you are unwell."
+        },
+        {
+          "q": "IMM003",
+          "min": 0.67,
+          "reason": "You told us you recover slowly when you are unwell."
+        }
+      ],
+      "paragraphs": [
+        "Low iron (iron deficiency anaemia) is a well-known cause of tiredness, and heavy periods are a very common reason for it. Low vitamin B12 can also cause extreme tiredness; it is uncommon from diet alone, but can happen on a vegan diet with no fortified foods or supplements. The way to find out is a blood test through your GP, not guessing."
+      ],
+      "do": [
+        "Include iron-rich foods: dark green leafy vegetables, beans, peas and lentils, fortified cereals and bread, dried fruit such as apricots, and meat.",
+        "Large amounts of tea, coffee and dairy can make iron harder to absorb, so have them between meals if iron is a concern.",
+        "If you eat a vegan diet, make sure you get B12 from fortified foods or a supplement."
+      ],
+      "note": "Please do not start iron tablets without a blood test and your GP's advice. Too much iron can do harm, and tablets must be kept away from children."
+    },
+    {
+      "id": "move",
+      "chapter": "move",
+      "title": "Move a little more, a little more often",
+      "weight": 1.3,
+      "default_rank": 2,
+      "triggers": [
+        {
+          "q": "PHY008",
+          "min": 1,
+          "reason": "You told us you do less than 30 minutes of moderate or vigorous activity a week."
+        },
+        {
+          "q": "PHY008",
+          "min": 0.8,
+          "reason": "You told us you do 30 to 59 minutes of moderate or vigorous activity a week."
+        },
+        {
+          "q": "PHY004",
+          "min": 1,
+          "reason": "You told us your stamina in everyday activities is weak."
+        }
+      ],
+      "paragraphs": [
+        "When you are tired, resting seems the obvious answer, but regular activity usually helps energy over time. The NHS suggests adults aim for at least 150 minutes of moderate activity a week (you can talk but not sing), or 75 minutes of vigorous activity, plus strengthening work on two days. These are targets to build towards, not to hit on day one."
+      ],
+      "do": [
+        "Start easy, such as a 10-minute brisk walk after a meal, and add a few minutes each week.",
+        "Choose something you enjoy: dancing, cycling, swimming, gardening or walking with a friend all count, and spread across four or five days is better than one big effort."
+      ],
+      "note": "If you have not been active for a while or have a health condition, speak to your GP before starting something new."
+    },
+    {
+      "id": "sitting",
+      "chapter": "move",
+      "title": "Break up long spells of sitting",
+      "weight": 1.0,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "EXP005",
+          "min": 1,
+          "reason": "You told us you are sitting or inactive for more than 8 hours on a typical day."
+        },
+        {
+          "q": "EXP005",
+          "min": 0.75,
+          "reason": "You told us you are sitting or inactive for 6 to 8 hours on a typical day."
+        }
+      ],
+      "paragraphs": [
+        "Long spells of sitting tend to leave people stiff and sluggish. The NHS advises cutting down on the time you spend sitting or lying down and breaking up long periods of inactivity with some movement. Even a little, often, helps."
+      ],
+      "do": [
+        "Stand, stretch or walk for a minute or two every half hour or so. A phone timer is a good reminder.",
+        "Take calls standing or walking, use the stairs, and put a short walk at the natural breaks in your day."
+      ]
+    },
+    {
+      "id": "daylight",
+      "chapter": "move",
+      "title": "Get outdoors in daylight",
+      "weight": 1.1,
+      "default_rank": 3,
+      "triggers": [
+        {
+          "q": "EXP007",
+          "min": 1,
+          "reason": "You told us you rarely go outdoors."
+        },
+        {
+          "q": "EXP007",
+          "min": 0.75,
+          "reason": "You told us you spend less than 15 minutes a day outdoors in daylight."
+        }
+      ],
+      "paragraphs": [
+        "Daylight helps set your body clock, which is one reason time outdoors, especially in the morning, can help you feel more awake by day and sleepy at night. From late March to the end of September most people also make the vitamin D they need from sunlight. From October to early March the sun is too weak, and the NHS suggests adults consider a 10 microgram vitamin D supplement each day."
+      ],
+      "do": [
+        "Try to get outside for 15 to 30 minutes a day, ideally earlier in the day. Even a cloudy day is brighter than indoors.",
+        "Fit it into something you already do: your commute, your lunch break or the school run."
+      ],
+      "note": "The NHS advises a vitamin D supplement all year round if you are rarely outdoors, cover most of your skin outdoors or have dark skin. Stay at the label dose, and protect your skin in strong sun."
+    },
+    {
+      "id": "sleep_routine",
+      "chapter": "rest",
+      "title": "Give your sleep a steady routine",
+      "weight": 1.3,
+      "default_rank": 4,
+      "triggers": [
+        {
+          "q": "SLP001",
+          "min": 1,
+          "reason": "You told us your sleep is consistently poor."
+        },
+        {
+          "q": "SLP001",
+          "min": 0.75,
+          "reason": "You told us your sleep is often poor."
+        },
+        {
+          "q": "SLP001",
+          "min": 0.5,
+          "reason": "You told us your sleep quality is variable."
+        },
+        {
+          "q": "SLP006",
+          "min": 0.6,
+          "reason": "You told us you usually sleep under six hours, or that your hours vary a lot."
+        }
+      ],
+      "paragraphs": [
+        "The NHS suggests most adults need about 6 to 9 hours of sleep a night, but regular, restful sleep matters most. Going to bed and getting up at similar times, even at weekends, is one of the most effective habits."
+      ],
+      "do": [
+        "Wind down for an hour or so before bed: read, listen to music or a podcast, or do some gentle breathing. Put screens away for the last hour.",
+        "Keep your bedroom quiet, dark and cool, and avoid large meals, caffeine, alcohol and nicotine in the hour or two before bed.",
+        "If you are still awake after about 20 minutes, get up and do something calm in another room until you feel sleepy."
+      ],
+      "note": "If sleep is your biggest issue, our short Sleep Check looks at that one area in more detail."
+    },
+    {
+      "id": "sleepy",
+      "chapter": "rest",
+      "title": "Take daytime sleepiness seriously",
+      "weight": 1.4,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "SLP003",
+          "min": 1,
+          "reason": "You told us you feel very sleepy or tired during the day on three or more days a week."
+        },
+        {
+          "q": "SLP003",
+          "min": 0.8,
+          "reason": "You told us you feel very sleepy or tired during the day on two days a week."
+        }
+      ],
+      "paragraphs": [
+        "Feeling very sleepy in the day on several days a week is worth a closer look, rather than something to push through. It may be as simple as too little sleep, but it can also be a sleep problem such as sleep apnoea, anaemia, a thyroid problem, low mood or a side effect of a medicine. Your GP can help find which."
+      ],
+      "do": [
+        "Note what time you go to bed and get up, and how rested you feel. The diary near the end has space for this.",
+        "Ask anyone who shares your room whether you snore loudly, gasp or seem to stop breathing in your sleep.",
+        "Mention it to your GP if it carries on for a few weeks, and bring what you have noticed."
+      ],
+      "note": "If you ever feel sleepy while driving, stop somewhere safe and take a break. Do not push on."
+    },
+    {
+      "id": "stress",
+      "chapter": "rest",
+      "title": "Turn down the pressure",
+      "weight": 1.2,
+      "default_rank": 6,
+      "triggers": [
+        {
+          "q": "MND002",
+          "min": 1,
+          "reason": "You told us you feel stressed or under pressure very often."
+        },
+        {
+          "q": "MND002",
+          "min": 0.75,
+          "reason": "You told us you often feel stressed or under pressure."
+        },
+        {
+          "q": "MND007",
+          "min": 1,
+          "reason": "You told us you bounce back from a stressful day with great difficulty."
+        },
+        {
+          "q": "MND007",
+          "min": 0.75,
+          "reason": "You told us you bounce back from a stressful day with some difficulty."
+        }
+      ],
+      "paragraphs": [
+        "Feeling under pressure uses up energy, and worry often disturbs sleep, which makes the next day harder. You cannot always remove the cause, but the NHS suggests a few habits that make it easier to cope."
+      ],
+      "do": [
+        "Be active: exercise will not remove stress, but it can calm intense feelings and help you think more clearly.",
+        "Make regular time for yourself, and spend time with people who help you relax.",
+        "Take control of what you can, do the most important tasks first, and accept that you cannot do everything."
+      ],
+      "note": "If stress or worry is affecting your daily life, talk to your GP. In England you can often refer yourself to NHS Talking Therapies."
+    },
+    {
+      "id": "recovery",
+      "chapter": "rest",
+      "title": "Build in proper recovery",
+      "weight": 1.0,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "IMM003",
+          "min": 1,
+          "reason": "You told us you recover very slowly when you are unwell."
+        },
+        {
+          "q": "IMM003",
+          "min": 0.67,
+          "reason": "You told us you recover slowly when you are unwell."
+        },
+        {
+          "q": "MND007",
+          "min": 0.75,
+          "reason": "You told us you find it hard to bounce back after a stressful day."
+        }
+      ],
+      "paragraphs": [
+        "Recovery is part of having energy, not time wasted. After an illness such as glandular fever or COVID-19, tiredness can last a while, and pushing too hard too soon often sets people back. After a hard day, a short, real break helps you reset."
+      ],
+      "do": [
+        "Return to normal activity gradually after being ill, adding a little each day.",
+        "Alternate hard days with easier ones, and plan a rest or a gentle walk into your week.",
+        "Protect your sleep, eat regularly and drink enough while you recover."
+      ],
+      "note": "If you have not recovered weeks after an illness, or feel worse each time you do more, see your GP."
+    },
+    {
+      "id": "spark",
+      "chapter": "move",
+      "title": "Rebuild your spark with small steps",
+      "weight": 1.1,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "MND003",
+          "min": 1,
+          "reason": "You told us you never feel motivated to do the things you enjoy."
+        },
+        {
+          "q": "MND003",
+          "min": 0.75,
+          "reason": "You told us you only occasionally feel motivated to do the things you enjoy."
+        }
+      ],
+      "paragraphs": [
+        "When motivation is low, everything feels harder, and low motivation and low energy feed each other. Starting very small, and doing things with other people, often helps more than waiting to feel like it."
+      ],
+      "do": [
+        "Pick one thing you used to enjoy and do it for just 10 minutes. Stopping is allowed; starting is the goal.",
+        "Plan time with someone you like. Connecting with other people is one of the NHS's tips for coping with stress.",
+        "Set one small, achievable goal each day and notice when you meet it."
+      ],
+      "note": "Losing interest in things you used to enjoy, or feeling low most days, is worth talking to your GP about. Support is available."
+    }
+  ],
+  "foods": {
+    "heading": "Eating for steady energy",
+    "list_heading": "Everyday foods for steady energy",
+    "intro": "No single food gives you energy, and none is a cure for tiredness. A regular, varied diet with plenty of wholegrains, vegetables, fruit, beans, fish and eggs gives you steady fuel and the vitamins and minerals your body needs. These are everyday foods that the NHS and dietitians often point to.",
+    "list": [
+      {
+        "name": "Porridge oats and other wholegrains",
+        "why": "Higher-fibre starchy foods that release their energy more slowly. A bowl of porridge is an easy start to the day."
+      },
+      {
+        "name": "Eggs",
+        "why": "A source of protein, and the yolk contains vitamin D. Quick to prepare at any time of day."
+      },
+      {
+        "name": "Oily fish",
+        "why": "Salmon, sardines, trout and mackerel provide protein and vitamin D. The NHS suggests at least one portion of oily fish a week."
+      },
+      {
+        "name": "Beans, lentils and chickpeas",
+        "why": "Protein, fibre and iron in one cheap food. Add them to soups, stews and salads."
+      },
+      {
+        "name": "Dark green leafy vegetables",
+        "why": "Kale, spinach and watercress contain iron, as well as folate and fibre."
+      },
+      {
+        "name": "Nuts and seeds",
+        "why": "A handful makes a better snack than a sugary one, with fibre, protein and healthy fats."
+      },
+      {
+        "name": "Fruit, especially berries and bananas",
+        "why": "Fibre and natural sweetness with vitamins. Dried apricots and prunes add some iron."
+      },
+      {
+        "name": "Fortified breakfast cereals",
+        "why": "Often fortified with iron and some B vitamins. Choose a lower-sugar, higher-fibre one."
+      },
+      {
+        "name": "Yoghurt and fortified plant milks",
+        "why": "Protein and calcium, and fortified plant versions often add B12 and vitamin D. Choose unsweetened."
+      },
+      {
+        "name": "Water, and tea or coffee in moderation",
+        "why": "Being short of fluid can leave you tired. Keep caffeine to the first half of the day."
+      }
+    ],
+    "personal_heading": "Foods picked for you",
+    "personal_intro": "These foods score well for the body systems behind energy in our food and nutrient data, and they respect any allergies and ways of eating you told us about.",
+    "note": "Food is one part of a wider picture. The full assessment asks about your wider health, diet and lifestyle, including the UK-recognised SCOFF questions about how you feel about eating, and gives a richer, more personal answer."
+  },
+  "extras": {
+    "heading": "Energy products and supplements: worth knowing",
+    "intro": "Many products promise a quick lift. Here is a balanced view.",
+    "items": [
+      {
+        "title": "Energy drinks and shots",
+        "text": "Many contain a lot of caffeine and sugar. They may give a short lift, but they can disturb sleep, leave you jittery, and make the next day's tiredness worse. Sugar-free versions still carry the caffeine. They are best kept occasional, and not taken late in the day."
+      },
+      {
+        "title": "Iron and B12 tablets, and B12 shots",
+        "text": "Low iron and low B12 can cause tiredness, but the NHS does not advise treating yourself. A GP confirms it with a blood test and finds the cause first, because the treatment depends on the cause. Taking them without a test can mask a problem that needs looking into, and too much iron can be harmful."
+      },
+      {
+        "title": "Vitamin D",
+        "text": "The NHS suggests that adults consider a 10 microgram supplement each day in autumn and winter, and all year round if they are rarely outdoors, cover most of their skin outdoors or have dark skin. Higher doses are not better and long-term excess can cause harm, so stay at the label dose unless your doctor advises otherwise."
+      },
+      {
+        "title": "\"Adrenal fatigue\" and adrenal supplements",
+        "text": "\"Adrenal fatigue\" is not a recognised medical diagnosis, according to the Endocrine Society, and doctors warn that the label can lead to the real cause of tiredness being missed. If you are tired, it is better to see your GP than to buy a supplement or test for it."
+      },
+      {
+        "title": "Multivitamins and \"energy\" supplements",
+        "text": "If you eat a varied diet, you probably do not need them, and they will not fix tiredness caused by poor sleep, stress or a medical condition. Avoid products that promise to boost energy, and ask a pharmacist before combining them with medicines."
+      }
+    ]
+  },
+  "gp": {
+    "heading": "When to talk to your GP",
+    "intro": "Most tiredness gets better with the habits in this guide, but it can also be a sign of something that needs treating. Please speak to your GP, pharmacist or NHS 111 if any of these sounds like you.",
+    "items": [
+      {
+        "title": "Tiredness you cannot explain, or that is getting in the way of life",
+        "text": "Feeling tired for a few weeks with no clear reason, tiredness that affects your work or home life, or severe tiredness that lasts three months or longer. Please do not just wait for it to pass."
+      },
+      {
+        "title": "Breathlessness, a racing heart or pale skin",
+        "text": "These can be signs of anaemia and other conditions. If you are very breathless, have chest pain or feel faint, call 999 or go to A&E."
+      },
+      {
+        "title": "Heavy periods, or blood in your poo",
+        "text": "Heavy periods are a very common cause of low iron, and slow bleeding from the stomach or bowel can cause it too. Black or very dark stools, or blood in your poo, need prompt attention."
+      },
+      {
+        "title": "Weight loss you did not intend, extreme thirst or passing urine a lot",
+        "text": "Tiredness with weight loss or mood changes, or with extreme thirst and needing to pass urine often, especially at night, should be checked. These can be signs of diabetes or a thyroid problem."
+      },
+      {
+        "title": "Loud snoring, or gasping and choking in your sleep",
+        "text": "If someone has told you that you gasp, snort or stop breathing in your sleep, or you feel very sleepy in the day, ask your GP about sleep apnoea. If you feel sleepy while driving, stop somewhere safe."
+      },
+      {
+        "title": "Low mood, anxiety or losing interest",
+        "text": "Feeling low, anxious or flat most days, or no longer enjoying things, is worth talking about, as it often goes along with tiredness. If you ever feel you might harm yourself, call 999 or contact Samaritans free on 116 123."
+      },
+      {
+        "title": "Pins and needles, memory problems, or tiredness after an illness or new medicine",
+        "text": "A sore red tongue, pins and needles or memory and concentration problems can be signs of low vitamin B12 or folate, where early treatment matters. Tiredness that lingers after an illness, or began with a new medicine, is also worth checking. Never stop a prescribed medicine without advice."
+      }
+    ],
+    "medicines_note": "If you are pregnant or breastfeeding, take regular medicines, or have a long-term health condition, check with your GP, midwife or pharmacist before changing your diet or trying supplements."
+  },
+  "diary": {
+    "heading": "Your 7-day energy diary",
+    "intro": "Fill this in for a week or two, then look for patterns before you decide what to change. Many people spot the link between poor nights, skipped meals, long gaps without a break or late caffeine and the days they feel flat.",
+    "columns": [
+      "Day",
+      "Sleep (bed, up, how well)",
+      "Meals and snacks",
+      "Caffeine and alcohol",
+      "Movement and daylight",
+      "Energy 1 to 10 (morning, afternoon, evening)"
+    ],
+    "rows": 7,
+    "tip": "Tip: score your energy from 1 (flat) to 10 (great) three times a day, and fill the rest in each evening while you can still remember the day."
+  },
+  "next_step": {
+    "heading": "Ready for the full picture?",
+    "text": "The Energy Check was a short taster. The full assessment looks at your whole health, from food and lifestyle to stress and sleep, and builds a personal report with a food plan matched to you. It takes about 15 minutes. If sleep is your biggest concern, the Sleep Check goes deeper on that one area.",
+    "button": "Take the full assessment"
+  },
+  "sources": [
+    {
+      "label": "NHS: Tiredness and fatigue",
+      "url": "https://www.nhs.uk/symptoms/tiredness-and-fatigue/"
+    },
+    {
+      "label": "NHS: Iron deficiency anaemia",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+    },
+    {
+      "label": "NHS: Vitamin B12 or folate deficiency anaemia",
+      "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/"
+    },
+    {
+      "label": "NHS: Vitamin D",
+      "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+    },
+    {
+      "label": "NHS: Physical activity guidelines for adults aged 19 to 64",
+      "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+    },
+    {
+      "label": "NHS: 8 tips for healthy eating",
+      "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eight-tips-for-healthy-eating/"
+    },
+    {
+      "label": "NHS: 10 stress busters",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/tips-to-reduce-stress/"
+    },
+    {
+      "label": "NHS Every Mind Matters: Fall asleep faster and sleep better",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/"
+    },
+    {
+      "label": "NHS: Sleep apnoea",
+      "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+    },
+    {
+      "label": "NHS: The risks of drinking too much alcohol",
+      "url": "https://www.nhs.uk/live-well/alcohol-advice/the-risks-of-drinking-too-much/"
+    },
+    {
+      "label": "Patient: Adrenal fatigue",
+      "url": "https://patient.info/hormones/adrenal-fatigue"
+    }
+  ],
+  "disclaimer": "This guide is for general information and wellness education only. It is not medical advice and does not diagnose, treat or replace advice from your GP or another qualified healthcare professional. If you are worried about your health, please speak to a professional."
+}

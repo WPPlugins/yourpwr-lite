@@ -1,0 +1,247 @@
+{
+  "_about": "Drafted wording for the public body-system, pathway and compound pages. Everything else on those pages is read straight from the taxonomy. A field named in an entry's \"check\" object is still waiting for someone to look at it: the page shows it to administrators only, highlighted, until the note is removed. To approve a field, delete its line from \"check\". To change it, edit the text and then delete the note.",
+  "systems": {
+    "BS001": {
+      "intro": "The digestive system covers the stomach and upper digestive tract: breaking food down and absorbing the nutrients it contains. How smoothly it works shapes how well the rest of the body is supplied, and a comfortable meal is often the first sign that it is being looked after.",
+      "how": "What you eat is broken down in the stomach and small intestine, and the compounds in your food are released there. Some, like soluble fibre, travel on to feed the gut bacteria; others support the liver and the lining of the gut. Each pathway below is one of the ways food can support this part of the body.",
+      "tips": [
+        "Build meals around a variety of plant foods, since different fibres and plant compounds feed different parts of the digestive tract.",
+        "Eat slowly and chew well: digestion starts in the mouth, and a calmer pace is easier on the stomach.",
+        "Add pulses such as lentils or chickpeas to a meal you already make, a little at a time if your gut is not used to them."
+      ],
+      "whatTitle": "What is the digestive system?",
+      "what": "The digestive system is the route food takes from the moment you eat it until what is left is passed out of the body. It runs from the mouth to the anus as one long, winding tube, known as the gastrointestinal or GI tract. Three solid organs sit alongside it and help with the work: the liver, the pancreas and the gallbladder. As food moves along, it is broken down into pieces small enough for the body to absorb. Gut bacteria, nerves, hormones and the blood supply all play a part.",
+      "parts": [
+        "Mouth",
+        "Oesophagus",
+        "Stomach",
+        "Small intestine",
+        "Large intestine",
+        "Liver",
+        "Pancreas",
+        "Gallbladder"
+      ]
+    },
+    "BS002": {
+      "intro": "The intestinal system covers the gut microbiome and bowel function: the trillions of bacteria that help digest food, support immunity and influence mood, alongside regular, comfortable bowel movements. Diet has a bigger influence here than almost anywhere else in the body.",
+      "how": "Fibre and plant compounds that your own digestion cannot break down reach the large intestine, where gut bacteria use them as food. The bacteria turn them into other compounds, such as short-chain fatty acids, that the gut lining relies on. A wider range of plant foods tends to feed a wider range of bacteria, which is why the pathways below keep returning to fibre and variety.",
+      "tips": [
+        "Diversity is the key here. Aim for variety across the week: different beans, grains, vegetables, nuts and seeds feed different gut bacteria.",
+        "Swap one refined grain for a wholegrain such as oats or barley, which supply the soluble fibre beta-glucan, assuming no known intolerances.",
+        "Include fermented foods such as live yoghurt or sauerkraut if you enjoy them, and build up slowly."
+      ],
+      "whatTitle": "What is the intestinal system?",
+      "what": "The intestines are the long part of the digestive tract that comes after the stomach. The small intestine, made up of the duodenum, jejunum and ileum, finishes breaking food down and absorbs most of the nutrients. What is left moves on to the large intestine, which takes in water and salts and passes out waste. The large intestine is also home to most of the trillions of bacteria in the gut, known as the gut microbiome. The intestinal system is part of the wider digestive system.",
+      "parts": [
+        "Small intestine (duodenum, jejunum and ileum)",
+        "Large intestine (caecum, colon and rectum)",
+        "Gut microbiome"
+      ]
+    },
+    "BS003": {
+      "intro": "The circulatory system covers the heart and blood vessels, which carry oxygen and nutrients to every cell in the body. It is closely tied to everyday energy levels and long-term cardiovascular health.",
+      "how": "Compounds in food reach the bloodstream or work in the gut before they get there. Some support the lining of the blood vessels and the way they widen and narrow, some help the gut handle fats and cholesterol, and some provide the minerals that keep fluid in balance. The pathways below show which of these routes are best supported by the research.",
+      "tips": [
+        "Cook with extra virgin olive oil in place of some butter or cream, as part of a Mediterranean-style way of eating.",
+        "Add a portion of nitrate-rich vegetables such as beetroot, rocket or celery to a few meals each week.",
+        "Choose oats, barley or beans at breakfast or lunch for soluble fibre."
+      ],
+      "whatTitle": "What is the circulatory system?",
+      "what": "The circulatory system, also called the cardiovascular system, is made up of the heart and the blood vessels. The heart pumps blood around the body through arteries, veins and tiny capillaries. The blood delivers oxygen, nutrients and hormones to every part of the body, and carries away carbon dioxide and other waste so it can be removed. It works closely with the lungs, which top up the blood with oxygen and let carbon dioxide out.",
+      "parts": [
+        "Heart",
+        "Arteries",
+        "Veins",
+        "Capillaries",
+        "Blood"
+      ]
+    },
+    "BS004": {
+      "intro": "The brain and nervous system cover the brain, nerves and stress response: how you think, focus, sleep and handle everyday pressure. Nutrition plays a real part in mood, mental clarity and resilience to stress, alongside sleep and other lifestyle factors.",
+      "how": "The brain is supplied through the bloodstream, so what you eat can influence the fats it is built from, the nutrients its chemical messengers are made from and the antioxidants that protect its cells. The pathways below cover those routes, from blood flow to the brain through to the way nerve cells connect and adapt.",
+      "tips": [
+        "Include oily fish such as salmon, mackerel or sardines once or twice a week if you eat fish.",
+        "Add berries, leafy greens and nuts to meals you already enjoy for their plant compounds and healthy fats.",
+        "Keep regular meals and drink enough fluids throughout the day, since both can affect concentration levels."
+      ],
+      "whatTitle": "What is the nervous system?",
+      "what": "The nervous system is the body's communication network. It is made up of the brain and spinal cord, known as the central nervous system, and the nerves that branch out from them to the rest of the body, known as the peripheral nervous system. Nerve cells pass electrical signals back and forth, carrying information in from the senses and sending instructions out to muscles and organs. It underlies thinking, memory, mood and movement, and it handles things that happen on their own, such as breathing and heartbeat.",
+      "parts": [
+        "Brain",
+        "Spinal cord",
+        "Nerves",
+        "Somatic nervous system (voluntary movement)",
+        "Autonomic nervous system (automatic functions)"
+      ]
+    },
+    "BS005": {
+      "intro": "The immune system covers the body's defence against infection and illness, and how it manages inflammation. A well-supported immune system depends on a broad range of nutrients working together, not on any single one.",
+      "how": "Immune cells need a steady supply of vitamins, minerals and protein, and many plant compounds help keep the body's inflammatory response in balance. The pathways below are grouped by what they do, from everyday defence to settling the body back down after it has dealt with a challenge.",
+      "tips": [
+        "Eat a range of colours across the week: deep greens, reds, oranges and purples bring different plant compounds.",
+        "Include garlic, onions and the cabbage family, which feature strongly in the foods linked to these pathways.",
+        "Make sure meals contain a source of protein, since immune cells and antibodies are made from it."
+      ],
+      "whatTitle": "What is the immune system?",
+      "what": "The immune system is the body's defence network. It is made up of white blood cells, antibodies and other proteins, and a number of organs and tissues that work together. Its job is to recognise what belongs in the body and what does not, and to respond to germs such as bacteria, viruses, fungi and parasites. It also remembers germs it has met before, which helps it respond faster the next time.",
+      "parts": [
+        "White blood cells",
+        "Lymph nodes",
+        "Spleen",
+        "Thymus",
+        "Tonsils and adenoids",
+        "Bone marrow",
+        "Skin and mucous membranes",
+        "Gut lining"
+      ]
+    },
+    "BS006": {
+      "intro": "The respiratory system covers the lungs and airways: breathing easily during everyday activity and exercise. It is also sensitive to the environment, including air quality and smoke, and not to diet alone.",
+      "how": "The lungs are exposed to oxygen and to the air around you, so they rely on the body's own antioxidant defences. Many of the compounds in fruit, vegetables and other plant foods help support those defences, and some help keep inflammation in the airways in balance. That is the focus of the pathways below.",
+      "tips": [
+        "Include fruit and vegetables at most meals, since they are the main sources of the plant compounds linked to these pathways.",
+        "Try berries, pomegranate or grapes as a snack in place of something processed.",
+        "Keep up fluids through the day, particularly in dry or heated rooms."
+      ],
+      "whatTitle": "What is the respiratory system?",
+      "what": "The respiratory system is the set of airways, lungs and muscles that let you breathe. Air comes in through the nose or mouth, passes down the throat and windpipe, and branches through the bronchial tubes into the lungs. In the tiny air sacs at the ends of the airways, oxygen passes into the blood and carbon dioxide passes out to be breathed away. The diaphragm and the muscles between the ribs do the work of moving air in and out. The airways also warm and moisten the air and trap dust before it reaches the lungs.",
+      "parts": [
+        "Nose and mouth",
+        "Sinuses",
+        "Throat (pharynx)",
+        "Windpipe (trachea)",
+        "Bronchial tubes",
+        "Lungs",
+        "Diaphragm"
+      ]
+    },
+    "BS007": {
+      "intro": "The urinary system covers the kidneys and bladder, which filter waste from the blood and manage fluid balance. Hydration habits have a direct, everyday effect on how this system works.",
+      "how": "The kidneys filter everything that reaches the blood, including the by-products of the food you eat, and the bladder stores what is passed out. Some compounds in food support the cells of the kidneys, some help keep the lining of the urinary tract in good condition and some influence the make-up of urine. The pathways below set out each one.",
+      "tips": [
+        "Drink regularly through the day: pale straw-coloured urine is a handy everyday guide.",
+        "Include citrus fruit and berries, which feature among the foods linked to these pathways.",
+        "Go easy on very salty foods, since salt affects how the kidneys manage fluid."
+      ],
+      "whatTitle": "What is the urinary system?",
+      "what": "The urinary system filters the blood and removes what the body does not need as urine. The two kidneys do the filtering, returning useful water, minerals and nutrients to the blood and passing the rest on. Urine travels down two thin tubes called ureters to the bladder, where it is stored until you pass it out through the urethra. The kidneys also help keep the body's fluid and mineral levels in balance.",
+      "parts": [
+        "Kidneys",
+        "Ureters",
+        "Bladder",
+        "Urethra"
+      ]
+    },
+    "BS008": {
+      "intro": "The glandular system covers the hormone-producing glands that regulate metabolism, energy and mood, including how the body responds to stress over time. Hormones also shift naturally across life stages, such as the menstrual cycle or menopause.",
+      "how": "Hormones are made from building blocks that come from food: fats, amino acids, vitamins and minerals such as iodine, zinc and selenium. Some plant compounds also help the body handle hormones once they have done their job. The pathways below show which parts of that process food can support.",
+      "tips": [
+        "Include a source of iodine and selenium regularly, such as fish, dairy or Brazil nuts, as part of a varied diet.",
+        "Add seeds such as flaxseed or sesame to breakfast or salads for their fibre and plant compounds.",
+        "Eat regular meals that combine protein, fibre and healthy fats to keep energy steadier through the day."
+      ],
+      "whatTitle": "What is the glandular system?",
+      "what": "The glandular system, also called the endocrine system, is a group of glands that make hormones. Hormones are chemical messengers that travel in the blood and tell organs and tissues what to do and when. They help steer how the body uses energy, as well as growth, mood, sleep and the response to stress. The pituitary gland, at the base of the brain, acts as a control centre, working with the hypothalamus to keep hormone levels in step.",
+      "parts": [
+        "Hypothalamus",
+        "Pituitary gland",
+        "Thyroid",
+        "Parathyroid glands",
+        "Adrenal glands",
+        "Pineal gland",
+        "Pancreas",
+        "Ovaries and testes"
+      ]
+    },
+    "BS009": {
+      "intro": "The structural system covers muscles, joints, bones and skin: the physical structures that support movement and everyday activity. Diet, movement and recovery all play a part in keeping this system resilient over time.",
+      "how": "Bones, muscles and connective tissue are built and repaired from protein, minerals such as calcium and magnesium, and vitamins such as C and D. Food supplies these building blocks, and the pathways below show which parts of the process the research supports most strongly.",
+      "tips": [
+        "Spread protein across the day, with a portion at each meal, rather than most of it at dinner.",
+        "Include calcium-rich foods such as dairy, tinned fish with soft bones, tofu or fortified alternatives.",
+        "Pair a healthy diet with regular weight-bearing movement, which matters as much as food for bones and muscles."
+      ],
+      "whatTitle": "What is the structural system?",
+      "what": "The structural system is the body's framework: the bones of the skeleton and the connective tissue that holds them together, including cartilage, ligaments and tendons. Together with the muscles it is also called the musculoskeletal system. It gives the body its shape, supports its weight, protects organs such as the brain, heart and lungs, and lets you move at the joints. Bone marrow inside the bones makes blood cells, and the bones store minerals such as calcium.",
+      "parts": [
+        "Bones",
+        "Joints",
+        "Cartilage",
+        "Ligaments",
+        "Tendons",
+        "Muscles"
+      ]
+    },
+    "BS010": {
+      "intro": "The skin, hair and nails are all built largely from the same collagen and connective-tissue proteins, and they reflect a lot of what is happening elsewhere in the body. Food cannot change them overnight, but a steady supply of the right nutrients supports how they are made and renewed.",
+      "how": "Skin, hair and nails are renewed continually, and that depends on protein, vitamins such as A and C, and minerals such as zinc and copper. Compounds in plant foods, including carotenoids and polyphenols, also help protect them from everyday wear. The pathways below set out how each of those is linked to food.",
+      "tips": [
+        "Include a source of vitamin C, such as peppers, citrus or berries, with meals, since the body needs it to make collagen.",
+        "Choose orange and red vegetables such as carrots, sweet potato and tomatoes for their carotenoids.",
+        "Make sure you eat enough protein across the day, since hair and nails are made of it."
+      ],
+      "whatTitle": "What are skin, hair and nails?",
+      "what": "Skin, hair and nails make up the body's outer covering. The skin is the body's largest organ. It forms a barrier against the outside world, helps control body temperature and gives us the sense of touch. It has two main layers, a thin outer epidermis and a thicker dermis beneath it, which holds blood vessels, nerves, and the glands that make sweat and oil. Hair and nails grow from the skin. Skin, hair and nails are all made largely of proteins such as collagen and keratin, and they depend on the body's supply of nutrients to renew themselves.",
+      "parts": [
+        "Skin (epidermis and dermis)",
+        "Hair",
+        "Nails",
+        "Sweat and oil glands"
+      ]
+    }
+  },
+  "pathways": {
+    "MEC118": {
+      "why": "Some bacteria cause trouble by sticking to the lining of the bladder and urinary tract. Certain compounds in cranberries, and a simple sugar called D-mannose, make it harder for them to stick. The research here is still growing."
+    },
+    "MEC119": {
+      "why": "The inside of the bladder is coated with a thin protective layer made from compounds that are also found in cartilage. Foods and supplements that supply similar building blocks may play a part, but the evidence for this pathway is still at an early stage."
+    },
+    "MEC120": {
+      "why": "The kidneys filter the blood through tiny vessels, and healthy blood flow through them matters for that work. Nitrate-rich vegetables such as beetroot and rocket, and certain amino acids, help the body make nitric oxide, which helps blood vessels relax and widen."
+    },
+    "MEC121": {
+      "why": "The lining of the urinary tract is renewed all the time, and vitamin A has a part in that renewal. Orange, red and dark green vegetables contain carotenoids, which the body can turn into vitamin A."
+    },
+    "MEC122": {
+      "why": "The deeper layers of the skin hold water thanks to a substance called hyaluronic acid, which is part of what keeps skin feeling moist and plump. Studies suggest that some foods and supplements can modestly improve how well skin holds on to moisture."
+    },
+    "MEC123": {
+      "why": "The outer layer of the skin works as a barrier that keeps water in, and it depends on a mix of fats, including essential fatty acids and ceramides. Getting enough of these fats helps the barrier stay in good condition."
+    },
+    "MEC124": {
+      "why": "Carotenoids from foods such as tomatoes, carrots and sweet potatoes collect in the outer layers of the skin and add to its natural colour. Studies suggest people who eat more of them can show a slightly warmer, healthier-looking skin tone."
+    },
+    "MEC125": {
+      "why": "Over time, sugars in the body can attach to collagen and make it stiffer. Some plant compounds and a small protein building block called carnosine have been shown in laboratory and some human studies to interfere with this process. Evidence in people is still limited."
+    },
+    "MEC126": {
+      "why": "Hair grows from follicles that need a good blood supply to bring them oxygen and nutrients. Nitrate-rich vegetables help the body make nitric oxide, which helps small blood vessels relax and widen, as it does elsewhere in the body."
+    },
+    "MEC127": {
+      "why": "Iron is a key part of haemoglobin, the protein in red blood cells that picks up oxygen in the lungs and carries it around the body. It is also stored in the body, ready to be used when needed. A steady supply from food keeps this system working."
+    },
+    "MEC128": {
+      "why": "Zinc helps several hundred enzymes in the body do their work, including those involved in turning food into energy, building protein and copying DNA. Because the body does not store much of it, a steady supply from food matters."
+    },
+    "MEC129": {
+      "why": "Your liver makes bile acids to help digest fats, and gut bacteria then change them into new forms. These act as chemical messengers that influence how the gut moves and how fats are handled. A diverse gut microbiome and plenty of fermentable fibre support this process."
+    },
+    "MEC130": {
+      "why": "Melatonin is the hormone that signals night-time to the body, and the body makes it from tryptophan, an amino acid found in food, with the help of vitamin B6. Eating foods that supply these ingredients supports the body's own production."
+    },
+    "MEC131": {
+      "why": "The fluid inside your joints is thick and slippery, which lets the surfaces glide smoothly and cushions movement. Hyaluronic acid is a main ingredient, and some foods and supplements supply it or compounds related to it."
+    },
+    "MEC132": {
+      "why": "Sodium, potassium, chloride and magnesium help control how water moves in and out of your cells. This balance underpins how nerves send signals and how muscles contract, and it depends on getting the right amounts from food and drink."
+    },
+    "MEC133": {
+      "why": "Homocysteine is an amino acid that your body makes as it uses protein, and it is normally recycled into other useful compounds. B vitamins, including B12, B6 and folate, do this recycling work, so a steady supply of them from food keeps the process running."
+    },
+    "MEC134": {
+      "why": "Blood clots are made of a mesh of protein strands, and the body continually breaks that mesh down as part of normal upkeep. Some food enzymes, such as nattokinase from the fermented soya food natto, are linked to this process. Evidence for diet here is still growing."
+    }
+  },
+  "compounds": {}
+}

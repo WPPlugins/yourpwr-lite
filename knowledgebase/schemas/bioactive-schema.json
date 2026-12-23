@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://personalwellnessblueprint.com/schema/bioactive-schema.json",
+
+  "title": "Personal Wellness Report Bioactive",
+
+  "description": "Schema defining a bioactive compound used by the Personal Wellness Report knowledge graph.",
+
+  "type": "object",
+
+  "additionalProperties": false,
+
+  "required": [
+    "id",
+    "name",
+    "canonicalName",
+    "aliases",
+    "category",
+    "subcategory",
+    "plainEnglish",
+    "primaryAction",
+    "description",
+    "scientificSummary",
+    "evidence",
+    "evidenceSource",
+    "clinicalImportance",
+    "maturity",
+    "status",
+    "keywords"
+  ],
+
+  "properties": {
+
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}[0-9]{3}$",
+      "description": "Unique bioactive identifier."
+    },
+
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "canonicalName": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+
+    "category": {
+      "type": "string",
+      "enum": [
+        "Dietary Fibre",
+        "Polyphenols",
+        "Sulphur Compounds",
+        "Carotenoids",
+        "Fatty Acids",
+        "Phytosterols",
+        "Terpenes",
+        "Functional Compounds"
+      ],
+      "description": "Glucosinolates is a subcategory value (under Sulphur Compounds), not a top-level category - see the subcategory field."
+    },
+
+    "subcategory": {
+      "type": "string"
+    },
+
+    "plainEnglish": {
+      "type": "string"
+    },
+
+    "primaryAction": {
+      "type": "string"
+    },
+
+    "description": {
+      "type": "string"
+    },
+
+    "scientificSummary": {
+      "type": "string"
+    },
+
+    "evidence": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Moderate",
+        "Low"
+      ]
+    },
+
+    "evidenceSource": {
+      "type": "string",
+      "description": "The body whose general guidance best fits this bioactive's evidence rating (not a citation to a specific paper).",
+      "enum": [
+        "NHS",
+        "British Dietetic Association",
+        "EFSA",
+        "USDA FoodData Central",
+        "Harvard T.H. Chan School of Public Health",
+        "British Heart Foundation"
+      ]
+    },
+
+    "clinicalImportance": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+
+    "maturity": {
+      "type": "string",
+      "enum": [
+        "Established",
+        "Growing",
+        "Proposed"
+      ]
+    },
+
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Deprecated",
+        "Merged"
+      ]
+    },
+
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+
+    "citations": {
+      "type": "array",
+      "description": "Specific, individually-verified sources backing THIS bioactive's exact claim (Simon's call, 26 Sep 2026, for the Evidence Library's 'real citations' upgrade) - a real peer-reviewed study, meta-analysis or named guideline document, never just a link to evidenceSource's home page. Populate only with a source personally checked to actually support the wording in description/plainEnglish; leave empty (or omit) rather than force a loosely-related citation in. Most real claims have more than one legitimate source, hence an array rather than a single url. Mirrors mechanisms-schema.json's own citations field exactly.",
+      "items": {
+        "type": "object",
+        "required": ["title", "url"],
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "The study/review/report's own title, not a paraphrase."
+          },
+          "publication": {
+            "type": "string",
+            "description": "Journal name, or the issuing body for a guideline/report (e.g. 'EFSA Journal', 'NHS')."
+          },
+          "year": {
+            "type": "integer",
+            "description": "Publication year, when known."
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "A direct, currently-working link to the source itself (the paper, its DOI landing page, or the specific guideline page) - never a search results page or a site's homepage."
+          },
+          "pmid": {
+            "type": "string",
+            "pattern": "^[0-9]{1,9}$",
+            "description": "The PubMed ID, for a study found through PubMed."
+          },
+          "doi": {
+            "type": "string",
+            "pattern": "^10\\.[0-9]{4,9}/\\S+$",
+            "description": "The DOI, without the https://doi.org/ prefix."
+          },
+          "studyType": {
+            "type": "string",
+            "enum": ["meta-analysis", "systematic-review", "randomised-trial", "narrative-review", "fact-sheet"],
+            "description": "What kind of source this is. A fact-sheet is an authority page (for example the NIH Office of Dietary Supplements), not a study."
+          },
+          "evidenceBasis": {
+            "type": "string",
+            "enum": ["human", "background"],
+            "description": "human: the source studied people and bears on the effect itself. background: it explains the mechanism or compound but is not human evidence for the effect."
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+
+  }
+
+}

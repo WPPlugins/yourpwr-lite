@@ -1,0 +1,512 @@
+{
+  "id": "sleep",
+  "quiz": "sleep",
+  "version": "1",
+  "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+  "title": "Top Tips for Better Sleep",
+  "subtitle": "A short, practical guide to sleeping better, with ideas picked for you",
+  "file_name": "Top-Tips-for-Better-Sleep.pdf",
+  "offer": {
+    "heading": "Get your free sleep guide",
+    "text": "We will email you a copy of our Top Tips for Better Sleep guide. It is a short, practical read, and the first pages are picked for you from the answers you just gave.",
+    "button": "Email me the guide",
+    "email_label": "Your email address",
+    "consent_guide": "Please email me the Top Tips for Better Sleep guide. I understand you will keep my email address to send it to me.",
+    "consent_marketing": "I would also like to hear from {contact} by email about sleep and wellness. I can stop these at any time."
+  },
+  "email": {
+    "subject": "Your Top Tips for Better Sleep guide",
+    "intro": "Thank you for taking the Sleep Check. Your guide is ready, with the pages picked for you at the front.",
+    "button": "Open my sleep guide",
+    "quiz_text": "When you want a fuller, more personal answer, the full assessment takes about 15 minutes.",
+    "quiz_button": "Take the full assessment"
+  },
+  "intro": {
+    "heading": "How to use this guide",
+    "paragraphs": [
+      "Sleep is one of those things that is easy to take for granted until it goes wrong. This guide gathers the everyday habits that sleep specialists most often suggest, in plain language, so you can pick a few to try rather than changing everything at once.",
+      "The numbered pages near the front are chosen from the answers you gave in the Sleep Check. Start there. Give each change about two weeks before you decide whether it is working."
+    ],
+    "full_extra": "The sleep diary near the end helps you see for yourself."
+  },
+  "how_it_works": {
+    "heading": "A quick look at how sleep works",
+    "paragraphs": [
+      "Two things work together to decide when you feel sleepy. The first is your body clock, which runs on a roughly 24-hour cycle and is set mainly by light. It makes you sleepy at night and helps you wake in the morning. The second is sleep pressure: the longer you have been awake, the stronger your need for sleep becomes, until you sleep and it resets.",
+      "A night of sleep is made up of repeating cycles of around 90 minutes. Each cycle moves from light sleep into deep sleep, then into REM sleep, which is when most dreaming happens. Deep sleep comes mostly in the first half of the night and REM sleep in the second half, so cutting a night short, or going to bed at very different times, can leave you short of one or the other."
+    ],
+    "facts_heading": "How much sleep do I need?",
+    "facts": [
+      "Most adults feel and function best on 7 to 9 hours a night. Adults aged 65 and over are usually fine with 7 to 8 hours.",
+      "Needs vary from person to person. A good test is how you feel: if you wake refreshed and stay alert through the day, you are probably getting enough.",
+      "It is the pattern over weeks that matters. One short night is not a problem, and you do not need to panic about it."
+    ]
+  },
+  "chapters": [
+    {
+      "id": "light",
+      "title": "Light and your body clock",
+      "intro": "Light is the strongest signal your body clock listens to. Getting it right at both ends of the day makes the biggest difference for many people."
+    },
+    {
+      "id": "intake",
+      "title": "What you drink and eat",
+      "intro": "What and when you consume can help or hinder sleep, often without you noticing the link."
+    },
+    {
+      "id": "mind",
+      "title": "Winding down and a quieter mind",
+      "intro": "It is hard to fall asleep while switched on. These ideas help your mind and body shift gears."
+    },
+    {
+      "id": "room",
+      "title": "Your bedroom and routine",
+      "intro": "A few small changes to the room and the routine can make sleep easier to come by and easier to keep."
+    }
+  ],
+  "tips": [
+    {
+      "id": "daylight",
+      "chapter": "light",
+      "title": "Get daylight early in the day",
+      "weight": 1.0,
+      "default_rank": 1,
+      "triggers": [
+        {
+          "q": "EXP007",
+          "min": 0.75,
+          "reason": "You told us you spend less than 15 minutes outdoors in daylight on a typical day."
+        },
+        {
+          "q": "EXP007",
+          "min": 0.5,
+          "reason": "You told us you spend only 15 to 30 minutes outdoors in daylight on a typical day."
+        }
+      ],
+      "paragraphs": [
+        "Morning and daytime light tells your body clock that the day has started, and it helps you feel sleepier at the right time that evening. Even a cloudy day outside is far brighter than the inside of most homes."
+      ],
+      "do": [
+        "Aim for 15 to 30 minutes outside in the first part of the day. A walk, a coffee on the doorstep or your lunch break all count.",
+        "On dark mornings, sit near a bright window, or open the curtains as soon as you are up.",
+        "Never look directly at the sun."
+      ]
+    },
+    {
+      "id": "routine",
+      "chapter": "room",
+      "title": "Keep a steady sleep and wake time",
+      "weight": 1.2,
+      "default_rank": 2,
+      "triggers": [
+        {
+          "q": "SLP007",
+          "min": 0.6,
+          "reason": "You told us your sleep and wake times are irregular from day to day."
+        }
+      ],
+      "paragraphs": [
+        "Your body clock likes routine. Going to bed and, even more, getting up at around the same time every day, weekends included, makes it easier to feel sleepy at bedtime and to wake without a struggle."
+      ],
+      "do": [
+        "Pick a wake-up time you can keep seven days a week, then count back to find a bedtime that leaves room for the sleep you need.",
+        "If you need to catch up after a late night, try to keep the lie-in to an hour or so.",
+        "Go to bed when you feel sleepy, not just because it is time."
+      ]
+    },
+    {
+      "id": "protect",
+      "chapter": "room",
+      "title": "Protect your sleep window",
+      "weight": 1.1,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "SLP006",
+          "min": 0.8,
+          "reason": "You told us you usually get less than five hours of sleep, or that the amount varies a lot."
+        },
+        {
+          "q": "SLP006",
+          "min": 0.6,
+          "reason": "You told us you usually get five to six hours of sleep."
+        }
+      ],
+      "paragraphs": [
+        "If you are regularly getting well under seven hours, the first fix may be more time in bed rather than a clever trick. Sleep often gets squeezed because it is the last thing to be scheduled."
+      ],
+      "do": [
+        "Work out when you really need to be up, and set a firm lights-out time that gives you seven to eight hours.",
+        "Bring bedtime forward in steps of 15 minutes every few days rather than all at once.",
+        "Treat the last hour before bed as protected: no work, no admin."
+      ]
+    },
+    {
+      "id": "caffeine",
+      "chapter": "intake",
+      "title": "Keep caffeine to the first half of the day",
+      "weight": 1.2,
+      "default_rank": 4,
+      "triggers": [
+        {
+          "q": "SLP005",
+          "min": 0.6,
+          "reason": "You told us your last caffeinated drink is usually after 4pm."
+        },
+        {
+          "q": "SLP004",
+          "min": 0.8,
+          "reason": "You told us you have four or more caffeinated drinks a day."
+        },
+        {
+          "q": "SLP004",
+          "min": 0.6,
+          "reason": "You told us you have three caffeinated drinks a day."
+        },
+        {
+          "q": "SLP005",
+          "min": 0.4,
+          "reason": "You told us your last caffeinated drink is usually between 2pm and 4pm."
+        }
+      ],
+      "paragraphs": [
+        "Caffeine stays in your body for many hours, so an afternoon coffee can still be active at bedtime, even if you fall asleep without trouble. It can make sleep lighter and shorter. Tea, cola, energy drinks, chocolate and some pain-relief tablets also contain caffeine."
+      ],
+      "do": [
+        "Try making lunchtime your cut-off, or around eight hours before bed if that suits you better.",
+        "Swap afternoon drinks for decaf, herbal tea or water.",
+        "Cut down gradually if you drink a lot, to avoid headaches."
+      ]
+    },
+    {
+      "id": "alcohol",
+      "chapter": "intake",
+      "title": "Go easy on alcohol, especially late",
+      "weight": 1.0,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "NUT002",
+          "min": 0.67,
+          "reason": "You told us you drink alcohol most days."
+        },
+        {
+          "q": "NUT002",
+          "min": 1,
+          "reason": "You told us you drink alcohol daily."
+        }
+      ],
+      "paragraphs": [
+        "A drink can make you feel drowsy, but it tends to fragment sleep later in the night, cut down on REM sleep and bring you to the bathroom more often. Many people wake earlier and feel less refreshed after drinking."
+      ],
+      "do": [
+        "Try some alcohol-free evenings each week and notice how you feel the next morning.",
+        "If you do drink, finish at least three to four hours before bed and have water alongside.",
+        "Do not use alcohol as a way of getting to sleep."
+      ]
+    },
+    {
+      "id": "meals",
+      "chapter": "intake",
+      "title": "Make dinner lighter and earlier",
+      "weight": 0.6,
+      "default_rank": 6,
+      "triggers": [],
+      "paragraphs": [
+        "A big, rich or spicy meal close to bedtime can cause discomfort and reflux that keeps you awake. Going to bed very hungry can do the same."
+      ],
+      "do": [
+        "Try to finish your main meal two to three hours before bed.",
+        "If you are hungry later, choose a small, simple snack such as a banana, a small bowl of porridge or some wholegrain toast.",
+        "Drink most of your fluids earlier in the day, so you are less likely to be woken by needing the toilet."
+      ]
+    },
+    {
+      "id": "screens",
+      "chapter": "mind",
+      "title": "Switch off screens before bed",
+      "weight": 1.2,
+      "default_rank": 3,
+      "triggers": [
+        {
+          "q": "SLP008",
+          "min": 0.75,
+          "reason": "You told us you spend 30 minutes or more on a screen in the hour before bed."
+        },
+        {
+          "q": "SLP008",
+          "min": 0.5,
+          "reason": "You told us you spend 15 to 30 minutes on a screen in the hour before bed."
+        }
+      ],
+      "paragraphs": [
+        "Bright screens in the evening can hold your body clock back, and the content on them, from news to messages to games, keeps your mind busy. Both make it harder to wind down."
+      ],
+      "do": [
+        "Aim for a screen-free half hour to an hour before bed. Charge your phone outside the bedroom if you can.",
+        "If you do use a screen, turn the brightness down and use the night or warm-colour setting.",
+        "Replace scrolling with something calm: a book, a podcast, a warm drink or gentle stretching."
+      ],
+      "note": "Blue-light glasses are not proven to improve sleep, so cutting screen time and brightness is the better place to start."
+    },
+    {
+      "id": "racing_mind",
+      "chapter": "mind",
+      "title": "Quieten a busy mind",
+      "weight": 1.3,
+      "default_rank": 5,
+      "triggers": [
+        {
+          "q": "MND006",
+          "min": 0.75,
+          "reason": "You told us your mind often races or cannot settle."
+        },
+        {
+          "q": "MND004",
+          "min": 1,
+          "reason": "You told us you often find it hard to switch off or relax."
+        },
+        {
+          "q": "MND006",
+          "min": 0.5,
+          "reason": "You told us your mind sometimes races or cannot settle."
+        },
+        {
+          "q": "MND002",
+          "min": 0.75,
+          "reason": "You told us you often feel stressed or under pressure."
+        }
+      ],
+      "paragraphs": [
+        "Lying in bed going over the day, or tomorrow, is one of the most common reasons people struggle to nod off. The trick is to give those thoughts somewhere to go before you get into bed, and to have a few calming techniques ready for when they come anyway."
+      ],
+      "do": [
+        "Write a worry list earlier in the evening: what is on your mind, and one small next step for each. Then close the notebook.",
+        "Try slow breathing: in through the nose for four, out through the mouth for six, for a few minutes.",
+        "Try a body scan or a guided relaxation. Move your attention slowly from your toes to your head, relaxing each part.",
+        "Picture a calm place in as much detail as you can: what you can see, hear, smell and feel."
+      ]
+    },
+    {
+      "id": "winddown",
+      "chapter": "mind",
+      "title": "Build a wind-down hour",
+      "weight": 0.9,
+      "default_rank": 7,
+      "triggers": [
+        {
+          "q": "SLP001",
+          "min": 0.75,
+          "reason": "You described your sleep as often or consistently poor."
+        }
+      ],
+      "paragraphs": [
+        "A regular, calm routine tells your body that sleep is coming. It does not need to be long or complicated; what matters is that it is the same most nights."
+      ],
+      "do": [
+        "Dim the lights and turn off bright overhead lighting about an hour before bed.",
+        "Take a warm bath or shower an hour or so before bed. The drop in body temperature afterwards can help you feel sleepy.",
+        "Try five minutes of gentle stretching, a few pages of a book, or calm music. Keep it low effort."
+      ]
+    },
+    {
+      "id": "daytime",
+      "chapter": "light",
+      "title": "Move more, and nap with care",
+      "weight": 0.8,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "SLP003",
+          "min": 0.5,
+          "reason": "You told us you feel very sleepy or tired during the day on one or more days a week."
+        }
+      ],
+      "paragraphs": [
+        "Regular activity helps most people sleep more deeply. Daytime sleepiness can tempt you into long naps, but those can take the edge off your sleep pressure so that it is harder to fall asleep at night."
+      ],
+      "do": [
+        "Aim for about 30 minutes of activity most days. A brisk walk is plenty.",
+        "Finish vigorous exercise a few hours before bed if it leaves you wired. Gentle movement later on is fine.",
+        "If you nap, keep it to 20 minutes or so and before mid-afternoon."
+      ],
+      "note": "If you feel sleepy during the day most days despite a full night in bed, see the \"When to talk to your GP\" page."
+    },
+    {
+      "id": "bedroom",
+      "chapter": "room",
+      "title": "Make your bedroom sleep-friendly",
+      "weight": 0.7,
+      "default_rank": 8,
+      "triggers": [],
+      "paragraphs": [
+        "Your bedroom should say \"sleep\" as clearly as possible. Dark, cool, quiet and comfortable is the goal."
+      ],
+      "do": [
+        "Keep the room dark. Blackout curtains or a sleep mask help, and a dim amber night light is fine if you need one.",
+        "Keep it cool. Around 16 to 18°C suits most people, with bedding you can add or remove.",
+        "Reduce noise with earplugs, a fan or steady, soft background sound.",
+        "Keep the bedroom for sleep and intimacy. Work, TV and long phone sessions are better done elsewhere.",
+        "Make sure your mattress and pillows are comfortable and supportive. A mattress that is sagging or worn out is worth replacing."
+      ]
+    },
+    {
+      "id": "awake",
+      "chapter": "room",
+      "title": "If you cannot sleep",
+      "weight": 0.7,
+      "default_rank": 9,
+      "triggers": [],
+      "paragraphs": [
+        "Lying awake and trying hard to sleep usually backfires, because the effort itself is alerting. It helps to stop watching the clock and to break the link between bed and being awake."
+      ],
+      "do": [
+        "If you have been awake for what feels like 20 minutes or more, get up and do something quiet in low light, such as reading or listening to calm audio.",
+        "Go back to bed when you feel sleepy. Repeat as needed, and keep your usual wake-up time next day.",
+        "Turn the clock away so you cannot check the time."
+      ]
+    }
+  ],
+  "foods": {
+    "heading": "Eating for better sleep",
+    "list_heading": "Everyday sleep-friendly foods",
+    "intro": "No single food is a cure for poor sleep, but a regular, varied diet that is rich in vegetables, fruit, wholegrains, beans, nuts and seeds supports the body systems behind sleep. These are some everyday foods that sleep researchers and dietitians often point to.",
+    "list": [
+      {
+        "name": "Oily fish",
+        "why": "Provides omega-3 fats and vitamin D. Small studies link regular fish eating with better sleep."
+      },
+      {
+        "name": "Kiwi fruit",
+        "why": "A small study found that two kiwis an hour before bed helped some people fall asleep faster. More research is needed."
+      },
+      {
+        "name": "Tart cherries",
+        "why": "A natural source of melatonin. Small studies suggest a modest benefit."
+      },
+      {
+        "name": "Oats and wholegrains",
+        "why": "Slow-release carbohydrates that keep blood sugar steady overnight."
+      },
+      {
+        "name": "Nuts and seeds",
+        "why": "Good sources of magnesium and tryptophan, which the body uses to make serotonin and melatonin."
+      },
+      {
+        "name": "Bananas",
+        "why": "Contain magnesium and potassium, and make an easy light snack before bed."
+      },
+      {
+        "name": "Leafy greens",
+        "why": "Rich in magnesium and folate, which support the nervous system."
+      },
+      {
+        "name": "Turkey, chicken, eggs and dairy",
+        "why": "Provide tryptophan, an amino acid the body uses to make sleep-related chemicals."
+      }
+    ],
+    "personal_heading": "Foods picked for you",
+    "personal_intro": "These foods score well for the body systems behind sleep in our food and nutrient data, and they respect any allergies and ways of eating you told us about.",
+    "note": "Food is one part of a wider picture. The full assessment asks about your wider health, diet and lifestyle, including the UK-recognised SCOFF questions about how you feel about eating, and gives a richer, more personal answer."
+  },
+  "extras": {
+    "heading": "Gadgets, scents and supplements: worth knowing",
+    "intro": "You will see many products promising better sleep. Here is a balanced view.",
+    "items": [
+      {
+        "title": "Sleep trackers and apps",
+        "text": "Wearables and apps can be a useful way to spot patterns, such as the effect of late caffeine, but they are estimates and are not as accurate as a sleep clinic for measuring sleep stages. If checking your score makes you anxious, take a break from it."
+      },
+      {
+        "title": "Calming sounds and music",
+        "text": "Soft music, nature sounds or guided relaxation can help you wind down. Keep the volume low and try a sleep timer."
+      },
+      {
+        "title": "Essential oils",
+        "text": "The scent of lavender and similar oils is a pleasant part of a wind-down for many people, and evidence for a modest effect on relaxation is growing. Use them with care: some oils are harmful to pets, particularly cats, and to babies and young children, and some are not suitable in pregnancy. Never swallow them, and follow the label."
+      },
+      {
+        "title": "Supplements and herbal products",
+        "text": "Herbal products and supplements sold for sleep, including melatonin and magnesium, are widely available. Natural does not mean risk-free: they can interact with medicines, may not suit you in pregnancy, while breastfeeding, in children or with some health conditions, and should not be combined with alcohol. Check with a pharmacist or your GP first, and do not stop prescribed medicines because of a supplement."
+      }
+    ]
+  },
+  "gp": {
+    "heading": "When to talk to your GP",
+    "intro": "Tips like these help with everyday sleep problems. Please speak to your GP, pharmacist or NHS 111 if any of the following sounds like you.",
+    "items": [
+      {
+        "title": "Sleep problems that will not shift",
+        "text": "Trouble sleeping on most nights for a few weeks despite trying the ideas here, or sleep that is affecting your work, driving or relationships."
+      },
+      {
+        "title": "Loud snoring, pauses in breathing or gasping at night",
+        "text": "Especially with feeling very sleepy in the day. These can be signs of sleep apnoea, which is treatable."
+      },
+      {
+        "title": "Strong urges to move your legs",
+        "text": "Uncomfortable creeping or tingling feelings in your legs that ease when you move them, particularly in the evening, can be restless legs syndrome."
+      },
+      {
+        "title": "Waking often to pass urine",
+        "text": "Getting up more than once or twice a night to urinate is worth mentioning, as there are several possible causes that are easy to check."
+      },
+      {
+        "title": "Low mood, anxiety or worry that is taking over",
+        "text": "Poor sleep and mood affect each other. Support is available, and talking about it is a good first step."
+      },
+      {
+        "title": "Feeling unsafe sleepy",
+        "text": "If you are nodding off while driving or at work, stop and seek advice promptly."
+      }
+    ],
+    "medicines_note": "If you are pregnant or breastfeeding, take regular medicines, or have a long-term health condition, check with your GP, midwife or pharmacist before trying herbal products, supplements or essential oils."
+  },
+  "diary": {
+    "heading": "Your 7-night sleep diary",
+    "intro": "Fill this in for a week, then look for patterns before you decide what to change. Many people spot the link between late caffeine, screens or alcohol and a poorer night within a few days.",
+    "columns": [
+      "Night",
+      "Bedtime",
+      "Lights out",
+      "Woke up",
+      "Last caffeine",
+      "Screens off",
+      "Sleep quality 1 to 5",
+      "Notes"
+    ],
+    "rows": 7
+  },
+  "next_step": {
+    "heading": "Ready for the full picture?",
+    "text": "The Sleep Check was a short taster. The full assessment looks at your whole health, from food and lifestyle to stress, and builds a personal report with a food plan matched to you. It takes about 15 minutes.",
+    "button": "Take the full assessment"
+  },
+  "sources": [
+    {
+      "label": "NHS: Insomnia",
+      "url": "https://www.nhs.uk/conditions/insomnia/"
+    },
+    {
+      "label": "NHS: Sleep apnoea",
+      "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+    },
+    {
+      "label": "NHS: Restless legs syndrome",
+      "url": "https://www.nhs.uk/conditions/restless-legs-syndrome/"
+    },
+    {
+      "label": "NHS Every Mind Matters: Sleep",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/"
+    },
+    {
+      "label": "NINDS: Brain Basics, Understanding Sleep",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+    },
+    {
+      "label": "Sleep Foundation: How much sleep do we really need?",
+      "url": "https://www.sleepfoundation.org/how-sleep-works/how-much-sleep-do-we-really-need"
+    }
+  ],
+  "disclaimer": "This guide is for general information and wellness education only. It is not medical advice and does not diagnose, treat or replace advice from your GP or another qualified healthcare professional. If you are worried about your health, please speak to a professional."
+}

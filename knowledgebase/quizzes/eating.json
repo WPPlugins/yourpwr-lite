@@ -1,0 +1,131 @@
+{
+  "id": "eating",
+  "title": "Everyday Eating Check",
+  "version": "1",
+  "questions": [
+    "NUT001",
+    "NUT003",
+    "NUT005",
+    "NUT007",
+    "NUT008",
+    "NUT011",
+    "NUT002",
+    "URI002",
+    "NUT009",
+    "NUT010",
+    "SAF002",
+    "SAF006"
+  ],
+  "taster": {
+    "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+    "note": "Result wording, band names and the short-taster note have not yet been reviewed by a registered professional (plan item 36). Band cut-offs (12 and 25) are provisional, set from simulated answers, and should be recalibrated from real completions. This taster counts the Circulatory and Glandular systems, with mapping overrides so cravings, protein, alcohol and fluids count toward them. It uses the Healthy Ageing & Resilience goal for its food ideas because there is no general eating goal, and deliberately avoids any weight-loss framing.",
+    "snapshot": "Eating Snapshot",
+    "welcome_note": "This is a short check on one area. It takes about three minutes, is not saved, and ends with a result and a few food ideas. The full assessment takes about 15 minutes, covers eight areas and gives you a complete, personalised report.",
+    "goal": "OUT008",
+    "systems": [
+      "BS003",
+      "BS008"
+    ],
+    "scored": [
+      "NUT001",
+      "NUT003",
+      "NUT005",
+      "NUT007",
+      "NUT008",
+      "NUT011",
+      "NUT002",
+      "URI002",
+      "NUT009",
+      "NUT010"
+    ],
+    "weights": {
+      "NUT008": 2,
+      "NUT009": 2,
+      "NUT010": 2
+    },
+    "bands": [
+      {
+        "min": 0,
+        "key": "settled",
+        "label": "Well balanced",
+        "summary": "Your answers suggest your everyday eating is in reasonably good shape, with a decent mix of plants, fibre and protein. A few small tweaks can still make a difference, and the full report shows where."
+      },
+      {
+        "min": 12,
+        "key": "room",
+        "label": "Room to improve",
+        "summary": "Your answers suggest a few everyday eating habits could be working harder for you, such as more plants and fibre or less processed food. Small, steady changes work better than strict rules, and the full report shows which ones to start with."
+      },
+      {
+        "min": 25,
+        "key": "attention",
+        "label": "Worth a closer look",
+        "summary": "Your answers suggest several everyday eating habits could be improved at once. It is worth taking this further. Small, steady changes work better than strict rules. If you are worried about your eating, please speak to your GP."
+      }
+    ],
+    "page_order": [
+      "NUTRITION",
+      "LIFESTYLE",
+      "MEDICAL"
+    ],
+    "profile_fields": [
+      "PF001",
+      "PF005",
+      "PF018",
+      "PF019",
+      "PF020"
+    ],
+    "profile_pages": {
+      "PF020": "MEDICAL"
+    },
+    "page_changes": {
+      "WELCOME": {
+        "title": "Everyday Eating Check",
+        "subtitle": "A short check on your everyday eating habits, with a few food ideas to start you off.",
+        "estimated_minutes": 3,
+        "icon": "leaf"
+      },
+      "PROFILE": {
+        "subtitle": "Just a few details before we begin."
+      },
+      "MEDICAL": {
+        "title": "Food ideas",
+        "subtitle": "A couple of quick questions so the food ideas suit you.",
+        "progress_label": "Food ideas",
+        "nav_title": "Food ideas",
+        "icon": "leaf"
+      },
+      "FINISH": {
+        "title": "Your Everyday Eating Check",
+        "subtitle": "Your result is ready.",
+        "nav_title": "See your result"
+      }
+    },
+    "teaser": {
+      "foods": 3,
+      "heading": "A few food ideas to start with",
+      "intro": "These foods score well for healthy ageing and resilience in our food and nutrient data, which covers circulation, brain, immune, glandular and structural health. They are a taste of the full report, not a plan.",
+      "short_note": "This is a short taster. It has not asked the wider set of questions the full assessment does, including the UK-recognised SCOFF questions about how you feel about eating, so these ideas are general. The full assessment asks those questions first and gives a richer, more personal answer."
+    },
+    "continue": {
+      "heading": "Want the full picture?",
+      "text": "The full assessment takes about 15 minutes. Your answers so far are filled in for you, so you only answer what is new.",
+      "button": "Continue to the full assessment"
+    },
+    "mapping": {
+      "NUT003": [
+        "BS008",
+        "BS003"
+      ],
+      "NUT011": [
+        "BS008"
+      ],
+      "NUT002": [
+        "BS008"
+      ],
+      "URI002": [
+        "BS008"
+      ]
+    }
+  }
+}

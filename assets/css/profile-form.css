@@ -1,0 +1,12 @@
+.pwr-profile-form { max-width: 720px; }
+.pwr-profile-form fieldset { border: 1px solid #d9e2e0; border-radius: 8px; padding: 14px 18px 8px; margin: 0 0 20px; }
+.pwr-profile-form legend { font-weight: 700; padding: 0 8px; }
+.pwr-profile-form .pwr-row { margin: 0 0 14px; }
+.pwr-profile-form label.pwr-label { display: block; font-weight: 600; margin-bottom: 4px; }
+.pwr-profile-form input[type=text], .pwr-profile-form input[type=email], .pwr-profile-form input[type=url], .pwr-profile-form select, .pwr-profile-form textarea { width: 100%; box-sizing: border-box; }
+.pwr-profile-form .pwr-help { font-size: 13px; color: #5b6b73; margin: 4px 0 0; }
+.pwr-profile-form .pwr-pro { font-size: 13px; margin: 0 0 12px; }
+.pwr-profile-form .pwr-ok { background: #e7f5ec; border: 1px solid #9fd3b1; padding: 10px 14px; border-radius: 6px; margin-bottom: 16px; }
+.pwr-profile-form .pwr-err { background: #fdecec; border: 1px solid #f0a8a8; padding: 10px 14px; border-radius: 6px; margin-bottom: 16px; }
+.pwr-profile-form .pwr-groups label { display: inline-block; min-width: 150px; margin: 0 12px 6px 0; }
+.pwr-profile-form .pwr-photo img { width: 72px; height: 72px; object-fit: cover; border-radius: 50%; display: block; margin-bottom: 8px; }

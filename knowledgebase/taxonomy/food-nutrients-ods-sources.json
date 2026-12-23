@@ -1,0 +1,399 @@
+{
+  "source": "NIH Office of Dietary Supplements, Health Professional fact sheets (food-source tables)",
+  "added": "2026-11-04",
+  "note": "Presence only; no quantities are stored. ODS data is US-based.",
+  "links": [
+    {
+      "foodId": "FD033",
+      "food": "Herring",
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD658",
+      "food": "Red Salmon (Sockeye)",
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD067",
+      "food": "Soybeans",
+      "nutrientId": "V013",
+      "nutrient": "Vitamin K",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD104",
+      "food": "Trout",
+      "nutrientId": "V002",
+      "nutrient": "Thiamin (B1)",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD170",
+      "food": "Mussels",
+      "nutrientId": "V002",
+      "nutrient": "Thiamin (B1)",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD127",
+      "food": "Liver (Beef)",
+      "nutrientId": "V003",
+      "nutrient": "Riboflavin (B2)",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD072",
+      "food": "Lean Beef",
+      "nutrientId": "V003",
+      "nutrient": "Riboflavin (B2)",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD233",
+      "food": "Clams",
+      "nutrientId": "V003",
+      "nutrient": "Riboflavin (B2)",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD127",
+      "food": "Liver (Beef)",
+      "nutrientId": "V004",
+      "nutrient": "Niacin (B3)",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD103",
+      "food": "Tuna",
+      "nutrientId": "V004",
+      "nutrient": "Niacin (B3)",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD126",
+      "food": "Pork Loin",
+      "nutrientId": "V004",
+      "nutrient": "Niacin (B3)",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD106",
+      "food": "Shiitake Mushrooms",
+      "nutrientId": "V005",
+      "nutrient": "Pantothenic acid (B5)",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD103",
+      "food": "Tuna",
+      "nutrientId": "V005",
+      "nutrient": "Pantothenic acid (B5)",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD127",
+      "food": "Liver (Beef)",
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD103",
+      "food": "Tuna",
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD127",
+      "food": "Liver (Beef)",
+      "nutrientId": "V007",
+      "nutrient": "Biotin",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD127",
+      "food": "Liver (Beef)",
+      "nutrientId": "V008",
+      "nutrient": "Folate",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD105",
+      "food": "Oysters",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD089",
+      "food": "Potato",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD106",
+      "food": "Shiitake Mushrooms",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD168",
+      "food": "Crab",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD151",
+      "food": "Sunflower Seeds",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD068",
+      "food": "Tofu",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD111",
+      "food": "Millet",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD028",
+      "food": "Avocados",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD097",
+      "food": "Figs",
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD105",
+      "food": "Oysters",
+      "nutrientId": "M004",
+      "nutrient": "Iodine",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD128",
+      "food": "Greek Yoghurt",
+      "nutrientId": "M004",
+      "nutrient": "Iodine",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD197",
+      "food": "Cannellini Beans",
+      "nutrientId": "M005",
+      "nutrient": "Iron",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD170",
+      "food": "Mussels",
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD105",
+      "food": "Oysters",
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD233",
+      "food": "Clams",
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD083",
+      "food": "Peanuts",
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD044",
+      "food": "Black Tea",
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD014",
+      "food": "Lentils",
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD127",
+      "food": "Liver (Beef)",
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD035",
+      "food": "Live Yoghurt",
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD073",
+      "food": "Milk",
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD089",
+      "food": "Potato",
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD085",
+      "food": "Bananas",
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD083",
+      "food": "Peanuts",
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD061",
+      "food": "Eggs",
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD070",
+      "food": "Chicken Breast",
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD035",
+      "food": "Live Yoghurt",
+      "nutrientId": "M009",
+      "nutrient": "Phosphorus",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD126",
+      "food": "Pork Loin",
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD072",
+      "food": "Lean Beef",
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "strength": 4,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD075",
+      "food": "Cottage Cheese",
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD001",
+      "food": "Oats",
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    },
+    {
+      "foodId": "FD079",
+      "food": "Brown Rice",
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "strength": 3,
+      "source": "NIH Office of Dietary Supplements fact sheet - listed among the higher dietary sources"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "version": "1",
+  "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+  "note": "Text for the [yourpwr_methodology] page (includes/class-methodology.php). Figures in {curly brackets} are filled in from the plugin's own data when the page is shown, so they cannot go out of date. Plain text only. To record a professional review, fill in the 'review' block and set its status to 'reviewed'; the page then shows a notice at the top naming the reviewer and date. Until then it shows no review banner; the 'What is still to be checked' section and the website FAQ explain where things stand. A review applies to the wording as it stood on the date given, so after any change to this file, review it again or change the status back.",
+
+  "review": {
+    "status": "not_reviewed",
+    "reviewer_name": "",
+    "reviewer_role": "",
+    "registration": "",
+    "review_date": "",
+    "scope": "",
+    "reviewed_plugin_version": ""
+  },
+
+  "page": {
+    "title": "How your PWR Score works",
+    "lede": "This page explains, in plain English, how your PWR Score and food plan are worked out, where the information comes from, what has been checked and what has not. A short technical appendix at the end is for dietitians, clinics and anyone who wants the detail."
+  },
+
+  "sections": [
+    {
+      "id": "short-version",
+      "title": "The short version",
+      "paragraphs": [
+        "You answer {questions} questions about how you feel and what matters to you. Your answers show which of {bodySystems} body systems you most want to support. For each of those, we look at the biological pathways that food can influence, and then at which foods have published links to those pathways through the compounds, vitamins and minerals they contain.",
+        "Your PWR Score, from 0 to 1000, shows how well a plan of ten foods, chosen to work together, covers your priorities. It is a way of organising published nutrition knowledge around what you told us. It is not a measurement of your health."
+      ]
+    },
+    {
+      "id": "what-it-is-not",
+      "title": "What it is not",
+      "bullets": [
+        "Not a diagnosis. It cannot tell you whether you have, or are likely to have, any health condition.",
+        "Not treatment or medical advice. The food ideas are general wellbeing suggestions. They do not replace advice from your GP, a registered dietitian or a registered nutritionist.",
+        "Not a promise of results. A higher score means the foods match your stated priorities more closely. It does not guarantee a change in how you feel.",
+        "Not a judgement of you. The score is about a list of foods, never about a person.",
+        "Not complete. The questions ask whether you regularly take prescribed medicines and, if relevant, whether you are pregnant, trying to conceive or breastfeeding. If you say yes, your report reminds you to check the plan with a professional first. The food plan itself does not change for either answer, and we do not ask which medicines you take. If you take medicines, are pregnant or breastfeeding, or have a diagnosed condition, please check with a healthcare professional before changing what you eat."
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Built-in safety checks",
+      "paragraphs": [
+        "Before the questions, the quiz can show a short check-in about how you feel about eating. It is based on the SCOFF questions (Morgan, Reid and Lacey, BMJ 1999), a short screening tool widely used by GPs and eating-disorder services in the UK. If your answers suggest that a food-focused report may not be right for you at the moment, the quiz stops, no report is made, and the page points you to support. The check-in answers are not saved. The site owner can switch it off, and it is on by default.",
+        "Separately, some answers add a note to your report suggesting you mention something to your GP, for example feeling breathless very often during everyday activities."
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works, step by step",
+      "steps": [
+        {
+          "title": "You answer the questions",
+          "text": "There are {questions} questions in {sections} sections. Each answer is linked to one or more of {bodySystems} body systems: {bodySystemNames}. Your answers are turned into a priority for each body system, from 0 to 100. If you pick wellness goals (up to three), the body systems that relate to those goals get a small lift. A body system that only a few questions speak to is treated cautiously, so one answer alone cannot make it your top priority."
+        },
+        {
+          "title": "Priorities become pathways",
+          "text": "Each body system is linked to the biological pathways that matter for it, such as oxidative stress or blood vessel function. There are {mechanisms} pathways. The higher a body system's priority, the more weight its pathways carry."
+        },
+        {
+          "title": "Foods are linked to pathways",
+          "text": "The catalogue holds {foods} foods. Each food is linked to the pathways it can influence, mostly through the {bioactives} food compounds it contains (for example beta-glucan fibre in oats) and through its vitamins and minerals ({nutrients} are mapped). Every link has a strength from 1 (minimal) to 5 (very strong) and a confidence level showing how well established it is. Where a food reaches a pathway through a chain (food, then compound, then pathway), the chain counts only as strongly as its weakest link."
+        },
+        {
+          "title": "Each food is scored for you",
+          "text": "A food's score for you adds up the pathways that matter to you, each multiplied by the strength and confidence of the food's link to it. A food's best matches count the most and each further match counts a little less, so a food that is very good at a few relevant things can beat one that is only fair at many. The result is put on a scale of 0 to 1000."
+        },
+        {
+          "title": "Allergies and diets are respected",
+          "text": "If you tell us about an allergy, or choose a way of eating such as vegetarian, foods that do not fit are left out completely. They are not just ranked lower."
+        },
+        {
+          "title": "Your plan and your PWR Score",
+          "text": "We choose ten foods to work together. The first is the food that covers the most on its own. Each one after that is the food that adds the most on top of those already chosen. A second food doing the same job as one already in the plan adds nothing, which is why ten foods doing ten different jobs score higher than ten that repeat each other. Your PWR Score shows how fully the ten cover your priorities, giving more weight to the priorities that matter most to you. A PWR Boost shows what one more food would change."
+        }
+      ],
+      "paragraphs_after": [
+        "Because the score is measured against your own priorities, two people with different answers can have the same score for very different reasons. Use it to compare your own plans over time, not to compare yourself with other people."
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Where the information comes from",
+      "blocks": [
+        {
+          "title": "Pathways and their evidence",
+          "paragraphs": [
+            "Every pathway carries an evidence rating: {evHigh} are rated High, {evModerate} Moderate and {evLow} Low. The rating is our own editorial judgement of how strong the published evidence is. It is not a formal systematic review.",
+            "Each pathway also names the kind of authority whose published guidance fits its topic best. The bodies named include {evidenceSources}. This shows where to look for general guidance on that subject. It does not mean that any of these organisations has reviewed or endorsed YourPWR. {citedPhrase} at least one specific published paper or article, which you can browse on this site's Evidence Library page where it is shown."
+          ]
+        },
+        {
+          "title": "Links between foods, compounds and pathways",
+          "paragraphs": [
+            "These links were compiled by YourPWR from published nutrition and food-science literature and are stored with a strength and a confidence level. They are a summary of existing research, not the result of a new study. Research behind them is often about single compounds, laboratory work or particular groups of people, so a strength rating describes the research in general and cannot promise the same effect for every person."
+          ]
+        },
+        {
+          "title": "Nutrition figures",
+          "paragraphs": [
+            "Typical values per 100g come from published national food composition tables: McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID) 2021, published by the UK Government under the Open Government Licence v3.0; USDA FoodData Central (public domain); and, for some foods, the German Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut, 2025, DOI 10.25826/Data20251217-134202-0), the Canadian Nutrient File 2026 (Health Canada), the French Ciqual 2020 table (ANSES), the Swedish Food Agency food database (2026), the Norwegian Food Composition Table 2026 (Norwegian Food Safety Authority, matvaretabellen.no) and the Australian Food Composition Database Release 3 (Food Standards Australia New Zealand). {nutritionFoods} of the {foods} foods have figures. Where a food shows a source entry, its figures were taken from that entry, and where other countries' tables list a similar entry that agrees with ours, the food page says so. Foods that show \"approximate figures\" have not yet been matched to a published entry. Real foods vary with variety, season and cooking, so these are typical values, not exact ones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checked",
+      "title": "What has been checked",
+      "bullets": [
+        "The knowledge files have written structures (schemas), and a validator checks them for required fields and correct types.",
+        "Every nutrition figure was matched to a named entry in its source. Figures that looked wrong, for example calories that did not agree with the protein, fat and carbohydrate shown, were flagged and corrected.",
+        "Automatic tests run on each release over the question flow, the scoring, the report, the privacy features and the eating check-in.",
+        "The cut-offs used inside the engine to order foods and choose boosts were set by running made-up test profiles (not real people) through it and looking at the spread of results.",
+        "Reports show the evidence rating and source next to each pathway, so anyone can see what a recommendation rests on."
+      ]
+    },
+    {
+      "id": "not-checked",
+      "title": "What is still to be checked",
+      "paragraphs": [
+        "Here is where things stand today, so you know what this page can and cannot tell you."
+      ],
+      "bullets": [
+        "No clinical trial or outcome study has yet tested whether following a YourPWR plan changes health or how people feel.",
+        "A registered nutritionist or dietitian has not yet reviewed the wording and the method. Until that review is done, please read this page as a plain description of how the tool works, not as a professional endorsement of it.",
+        "The strength and confidence ratings are our own summary of published research. They have not been independently audited.",
+        "Everything depends on your own answers. No tests, blood results or medical records are used.",
+        "The foods have not been checked against medicine interactions, and the plan does not adjust for medicines or pregnancy. These answers only add a reminder to your report."
+      ],
+      "paragraphs_after": [
+        "We will update this page as each of these is completed."
+      ]
+    }
+  ],
+
+  "appendix": {
+    "title": "Technical appendix",
+    "intro": "For dietitians, clinics and anyone who wants the detail. Plugin version {pluginVersion}; PWR scale version {scaleVersion}.",
+    "blocks": [
+      {
+        "title": "1. Body-system priorities",
+        "bullets": [
+          "Each answer has a value (for example 0, 0.33, 0.67, 1 for a four-step frequency question). Each question has weights linking it to body systems. Raw points for a body system are the sum of answer value times weight.",
+          "Raw points are divided by the most that body system could score, giving a value from 0 to 100.",
+          "Shrinkage: with n answered questions feeding a body system, trust = n / (n + 6). The final value is trust times the raw value, plus (1 minus trust) times the person's average across body systems. A system backed by few questions therefore leans towards the person's own average.",
+          "Goals: up to three chosen goals add 15 points to a goal's primary body systems and 7 points to its secondary ones. Where several goals apply to a body system, the largest single bonus is used and they are not added together."
+        ]
+      },
+      {
+        "title": "2. Pathway weights",
+        "bullets": [
+          "A pathway's score is the body system's priority times the pathway's weight within that system (as a percentage). A pathway linked to more than one body system takes the highest of those values rather than the sum."
+        ]
+      },
+      {
+        "title": "3. Food-to-pathway links",
+        "bullets": [
+          "Food to compound and compound to pathway links each carry a strength (1 to 5) and a confidence label (High 0.95, Moderate 0.87, Emerging 0.75).",
+          "For a chain, strength is the lower of the two strengths and confidence is the product of the two confidences, rounded to two places. Where several chains reach the same pathway, the best by strength, then confidence, is used.",
+          "Vitamin and mineral links join the same list through a separate route (food to nutrient, nutrient to pathway)."
+        ]
+      },
+      {
+        "title": "4. Scoring one food",
+        "bullets": [
+          "Contribution of a matched pathway = pathway score x (strength / 5) x confidence. Contributions under 0.5 are ignored.",
+          "Contributions are ranked from largest to smallest and combined with a decay of 0.6 per rank: the total is the sum of contribution x 0.6 to the power of its rank, starting at rank 0.",
+          "Raw food score = 0.8 x that total + 0.2 x that total x the average of (strength / 5 x confidence) over the matched pathways.",
+          "Food points = raw food score / {ceiling} x 1000, capped at 1000. The ceiling is the raw score of the best food when every body system is at priority 100, so it is the highest value the engine can produce for the current catalogue.",
+          "A food that matches an allergy or dietary tag is excluded before scoring."
+        ]
+      },
+      {
+        "title": "5. The plan and the PWR Score",
+        "bullets": [
+          "For each body system, coverage is the weighted share of that system's pathways reached by the plan, each counted at the strength of the best food in the plan that reaches it (strength 1 to 5).",
+          "PWR Score = the priority-weighted mean coverage across body systems x 1000.",
+          "Plan selection is greedy: the first food is the one with the highest plan score alone, and each next food is the one that raises the plan score most. Choices are drawn from the person's best 300 foods by individual score.",
+          "A PWR Boost is the plan score recalculated with one more food. Up to 3 boosts are shown, and a boost smaller than 5 points is not shown. Foods in the Algae & Botanicals group and the Sea Vegetables group are never offered as boosts, and a few specialist foods are also left out."
+        ]
+      },
+      {
+        "title": "6. What the number means",
+        "paragraphs": [
+          "The PWR Score is a number out of 1000. It shows how much of the person's priority areas the plan of ten foods would reach if they ate those foods. It is a projection, not a measurement of their health.",
+          "It is not a grade, and it is not compared with other people. There are no bands or ratings such as \"good\" or \"excellent\" attached to it. Inside the engine a few cut-offs are used to put foods in order and to choose which PWR Boosts to show, but they are not shown to the person as labels."
+        ]
+      },
+      {
+        "title": "7. Versions",
+        "bullets": [
+          "The 0 to 1000 scale depends on the food catalogue. When foods or links are added, the ceiling is re-derived and the scale version is increased. Each report records the scale version it was scored with, so older numbers stay understood.",
+          "Nutrition facts file: version {nutritionVersion}."
+        ]
+      }
+    ]
+  }
+}

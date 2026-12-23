@@ -1,0 +1,522 @@
+{
+  "id": "digestive",
+  "quiz": "digestive",
+  "version": "1",
+  "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+  "title": "Top Tips for a Happier Gut",
+  "subtitle": "A short, practical guide to digestion and gut health, with ideas picked for you",
+  "file_name": "Top-Tips-for-a-Happier-Gut.pdf",
+  "offer": {
+    "heading": "Get your free gut health guide",
+    "text": "We will email you a copy of our Top Tips for a Happier Gut guide. It is a short, practical read, and the first pages are picked for you from the answers you just gave.",
+    "button": "Email me the guide",
+    "email_label": "Your email address",
+    "consent_guide": "Please email me the Top Tips for a Happier Gut guide. I understand you will keep my email address to send it to me.",
+    "consent_marketing": "I would also like to hear from {contact} by email about digestion and wellness. I can stop these at any time."
+  },
+  "email": {
+    "subject": "Your Top Tips for a Happier Gut guide",
+    "intro": "Thank you for taking the Digestive Check. Your guide is ready, with the pages picked for you at the front.",
+    "button": "Open my gut health guide",
+    "quiz_text": "When you want a fuller, more personal answer, the full assessment takes about 15 minutes.",
+    "quiz_button": "Take the full assessment"
+  },
+  "intro": {
+    "heading": "How to use this guide",
+    "paragraphs": [
+      "Digestion is something most of us never think about until it gives us trouble. This guide gathers the everyday habits that dietitians and the NHS most often suggest for a happier gut, in plain language, so you can pick a few to try rather than changing everything at once.",
+      "The numbered pages near the front are chosen from the answers you gave in the Digestive Check. Start there. The gut adapts slowly, so give each change two to three weeks before you decide whether it is working, and build up fibre gradually."
+    ],
+    "full_extra": "The food and symptom diary near the end helps you see for yourself."
+  },
+  "how_it_works": {
+    "heading": "A quick look at your digestion",
+    "paragraphs": [
+      "Food travels from your mouth through your stomach and small intestine, where most nutrients are absorbed, and on into the large intestine (the colon or large bowel), where water is absorbed and what is left is prepared to leave the body. The whole journey usually takes between one and three days.",
+      "Trillions of microbes, mostly bacteria, live in your large bowel. Together they are called your gut microbiome, and everybody's is different. They feed on fibre and other plant foods that you cannot digest, and in doing so make substances that nourish the lining of your gut. What you eat is one of the biggest things you can change to support them. Your gut and brain also talk to each other constantly, which is why stress and worry can show up in your digestion."
+    ],
+    "facts_heading": "The Bristol Stool Chart, in brief",
+    "facts": [
+      "Types 1 and 2: separate hard lumps, or a lumpy sausage shape. Usually a sign of constipation.",
+      "Types 3 and 4: a sausage or snake shape, with or without cracks on the surface, smooth and soft. These are usually what a healthy gut produces.",
+      "Types 5 to 7: soft blobs, a mushy or fluffy texture, or entirely liquid. Loose stools, and diarrhoea at type 7.",
+      "What is normal varies from person to person. A change that is new for you, or that carries on, is what is worth noticing. Going anywhere from three times a day to three times a week can be normal."
+    ]
+  },
+  "chapters": [
+    {
+      "id": "feed",
+      "title": "Feeding your gut",
+      "intro": "What you eat is the biggest thing within your control. Fibre, plant variety and less highly processed food are the foundations."
+    },
+    {
+      "id": "habits",
+      "title": "How and when you eat and go",
+      "intro": "Eating habits, knowing what is normal for you, and the toilet routine all affect how comfortable digestion feels."
+    },
+    {
+      "id": "mind",
+      "title": "Stress, sleep and movement",
+      "intro": "Your gut is closely linked with your mind and your daily rhythm. Small changes here often help more than people expect."
+    }
+  ],
+  "tips": [
+    {
+      "id": "fibre",
+      "chapter": "feed",
+      "title": "Build up your fibre, slowly",
+      "weight": 1.3,
+      "default_rank": 1,
+      "triggers": [
+        {
+          "q": "NUT008",
+          "min": 1,
+          "reason": "You told us you rarely eat foods that are naturally high in fibre."
+        },
+        {
+          "q": "NUT008",
+          "min": 0.5,
+          "reason": "You told us you only eat high-fibre foods now and then."
+        }
+      ],
+      "paragraphs": [
+        "Fibre is the part of plant foods your body cannot digest. It adds bulk, helps things move along and feeds friendly gut microbes. Adults are advised to aim for about 30g a day, and most people in the UK eat well below that."
+      ],
+      "do": [
+        "Swap a little at a time: wholemeal or seeded bread, brown rice, wholewheat pasta, oats or a wholegrain cereal.",
+        "Add beans, lentils or chickpeas to soups and stews. Start with a spoonful or two, as they can cause wind until your gut adjusts.",
+        "Build up over two to three weeks and drink plenty of water, as fibre needs fluid to work well."
+      ],
+      "note": "If wholegrains make bloating worse, get fibre from fruit, vegetables and oats instead."
+    },
+    {
+      "id": "plants",
+      "chapter": "feed",
+      "title": "Aim for variety: lots of different plants",
+      "weight": 1.0,
+      "default_rank": 2,
+      "triggers": [
+        {
+          "q": "NUT010",
+          "min": 1,
+          "reason": "You told us you eat less than one portion of fruit and vegetables a day."
+        },
+        {
+          "q": "NUT010",
+          "min": 0.8,
+          "reason": "You told us you eat only one or two portions of fruit and vegetables a day."
+        }
+      ],
+      "paragraphs": [
+        "Different plants feed different microbes. Some research suggests people who eat a wide variety of plant foods, often quoted as around 30 kinds a week, tend to have a more varied gut microbiome. Variety is a good rule of thumb; you do not need to count."
+      ],
+      "do": [
+        "Aim for at least five portions of fruit and vegetables a day. Fresh, frozen, tinned and dried all count.",
+        "Count wholegrains, beans, nuts, seeds, herbs and spices as different plants too.",
+        "Add one new plant food to your shopping each week, or a handful of mixed seeds or frozen berries to what you already eat."
+      ]
+    },
+    {
+      "id": "bowels",
+      "chapter": "habits",
+      "title": "Get to know your normal",
+      "weight": 1.2,
+      "default_rank": 3,
+      "triggers": [
+        {
+          "q": "DIG004",
+          "min": 1,
+          "reason": "You told us you often notice changes in your bowel habits, such as constipation or diarrhoea."
+        },
+        {
+          "q": "DIG004",
+          "min": 0.5,
+          "reason": "You told us you sometimes notice changes in your bowel habits."
+        }
+      ],
+      "paragraphs": [
+        "There is no single right pattern: anything from three times a day to three times a week can be normal. What matters is what is normal for you, and any change that is new or lasts. The Bristol Stool Chart, which doctors use, sorts poo into seven types and is a helpful way to describe it."
+      ],
+      "do": [
+        "For a week or two, note how often you go and which type it is, using the chart on \"The basics\" page and the diary near the end.",
+        "Constipated? More fibre, plenty of water, regular movement and a regular toilet routine. Often loose? A food diary can help you spot triggers.",
+        "Do not use laxatives for more than a short time without advice from a pharmacist or GP."
+      ],
+      "note": "A change in bowel habit that is new for you, or carries on, is worth checking with your GP."
+    },
+    {
+      "id": "processed",
+      "chapter": "feed",
+      "title": "Cut back on ultra-processed foods",
+      "weight": 1.1,
+      "default_rank": 4,
+      "triggers": [
+        {
+          "q": "NUT009",
+          "min": 0.8,
+          "reason": "You told us you eat highly processed foods eight or more times a week."
+        },
+        {
+          "q": "NUT009",
+          "min": 0.6,
+          "reason": "You told us you eat highly processed foods five to seven times a week."
+        },
+        {
+          "q": "NUT007",
+          "min": 0.67,
+          "reason": "You told us your usual eating is mostly processed or convenience food."
+        }
+      ],
+      "paragraphs": [
+        "Packaged snacks, ready meals, sweets, biscuits and processed meats tend to be low in fibre and high in refined starch, sugar, salt and fat. Eating a lot of them usually means fewer of the whole plant foods your gut microbes feed on."
+      ],
+      "do": [
+        "Swap one or two a week: plain popcorn or nuts for crisps, fruit and natural yoghurt for a sweet dessert, a jacket potato or wholegrain sandwich for a ready meal.",
+        "Cook a double batch of soup, chilli or a bean stew and freeze portions for busy days.",
+        "Read labels: shorter ingredient lists of foods you recognise are a good sign."
+      ]
+    },
+    {
+      "id": "regular",
+      "chapter": "habits",
+      "title": "Eat regularly, slowly and without rushing",
+      "weight": 1.2,
+      "default_rank": 5,
+      "triggers": [
+        {
+          "q": "DIG003",
+          "min": 1,
+          "reason": "You told us you get discomfort, bloating or heartburn after most meals."
+        },
+        {
+          "q": "DIG003",
+          "min": 0.75,
+          "reason": "You told us you often get discomfort, bloating or heartburn after eating."
+        },
+        {
+          "q": "DIG003",
+          "min": 0.5,
+          "reason": "You told us you sometimes get discomfort, bloating or heartburn after eating."
+        },
+        {
+          "q": "NUT007",
+          "min": 1,
+          "reason": "You told us your eating pattern is highly irregular."
+        }
+      ],
+      "paragraphs": [
+        "Digestion starts in the mouth. Eating quickly or on the run means swallowing more air and bigger pieces of food, which can lead to bloating, wind and indigestion. Skipping or delaying meals can have a similar effect for some people."
+      ],
+      "do": [
+        "Sit down to eat, put your fork down between mouthfuls and chew well. Aim for a meal to take at least 15 to 20 minutes.",
+        "Try to eat at regular times rather than skipping meals and then eating a lot at once.",
+        "For heartburn, try smaller meals, leave two to three hours before bed, and notice triggers such as large fatty meals, alcohol, fizzy drinks and caffeine."
+      ],
+      "note": "Heartburn on most days for three weeks or more should be checked by your GP."
+    },
+    {
+      "id": "triggers",
+      "chapter": "habits",
+      "title": "Spot your trigger foods with a diary",
+      "weight": 1.3,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "DIG002",
+          "min": 1,
+          "reason": "You told us you very often have difficulty digesting certain foods."
+        },
+        {
+          "q": "DIG002",
+          "min": 0.75,
+          "reason": "You told us you often have difficulty digesting certain foods."
+        },
+        {
+          "q": "DIG002",
+          "min": 0.5,
+          "reason": "You told us you sometimes have difficulty digesting certain foods."
+        },
+        {
+          "q": "SAF004",
+          "min": 1,
+          "reason": "You told us you have food, chemical or environmental sensitivities or intolerances."
+        }
+      ],
+      "paragraphs": [
+        "If some foods seem to upset you, a simple diary is the most reliable place to start. Writing down what you eat and how you feel, and when, often shows a pattern that is hard to see in your head."
+      ],
+      "do": [
+        "Use the diary near the end of this guide for two weeks: meals, drinks, symptoms, timing and your bowel type.",
+        "Look for patterns, such as symptoms a few hours after particular foods, big meals or stressful days. Change one thing at a time rather than cutting out lots of foods at once.",
+        "If you suspect lactose, gluten or another intolerance, or are thinking of cutting out whole food groups, speak to your GP or a registered dietitian first."
+      ],
+      "note": "Over-the-counter food intolerance tests are not a reliable way to find triggers."
+    },
+    {
+      "id": "stress",
+      "chapter": "mind",
+      "title": "Look after the gut-brain link",
+      "weight": 1.1,
+      "default_rank": 6,
+      "triggers": [
+        {
+          "q": "MND002",
+          "min": 0.75,
+          "reason": "You told us you often feel stressed or under pressure."
+        },
+        {
+          "q": "MND002",
+          "min": 0.5,
+          "reason": "You told us you sometimes feel stressed or under pressure."
+        }
+      ],
+      "paragraphs": [
+        "Your gut and brain are in constant two-way communication. Stress and worry can speed up or slow down digestion and make cramps, bloating and heartburn feel worse, and gut symptoms can make you feel more stressed. Looking after one helps the other."
+      ],
+      "do": [
+        "Before meals, take three slow breaths, drop your shoulders and put your phone away.",
+        "Try slow breathing: in through the nose for four, out through the mouth for six, for a few minutes.",
+        "Make time for something calming most days, such as a walk outside, stretching, a hobby or time with friends. Steady sleep helps too."
+      ]
+    },
+    {
+      "id": "move",
+      "chapter": "mind",
+      "title": "Move through the day",
+      "weight": 0.8,
+      "default_rank": 7,
+      "triggers": [],
+      "paragraphs": [
+        "Regular activity helps food and waste move through your gut and can ease bloating and constipation. It does not need to be hard exercise; gentle, regular movement is what counts."
+      ],
+      "do": [
+        "Aim for about 30 minutes of activity most days. A brisk walk is plenty.",
+        "A short, gentle walk after a meal can help some people feel less full and bloated.",
+        "Break up long periods of sitting: stand and move for a couple of minutes every hour."
+      ]
+    },
+    {
+      "id": "fluids",
+      "chapter": "feed",
+      "title": "Drink enough, mostly water",
+      "weight": 0.7,
+      "default_rank": 99,
+      "triggers": [],
+      "paragraphs": [
+        "Fibre soaks up water, so you need to drink enough for it to do its job. Too little fluid can make constipation worse."
+      ],
+      "do": [
+        "Aim for around six to eight glasses of fluid a day, mostly water. Tea, coffee and lower-sugar drinks count too.",
+        "Have a glass of water with each meal, and go easy on alcohol and fizzy drinks if you get heartburn or bloating."
+      ]
+    },
+    {
+      "id": "fermented",
+      "chapter": "feed",
+      "title": "Try fermented foods",
+      "weight": 0.6,
+      "default_rank": 99,
+      "triggers": [],
+      "paragraphs": [
+        "Foods such as live natural yoghurt, kefir, sauerkraut, kimchi and miso contain live microbes. Research on what they do for health is still growing, and they will not suit everyone, but many people enjoy them as part of a varied diet."
+      ],
+      "do": [
+        "Start small: a spoonful of live natural yoghurt or sauerkraut with a meal.",
+        "Choose products labelled \"live\" or \"unpasteurised\", and check labels for added sugar and salt."
+      ],
+      "note": "If you have a weakened immune system, are pregnant or have a long-term condition, check with your GP or pharmacist first."
+    },
+    {
+      "id": "toilet",
+      "chapter": "habits",
+      "title": "Make time for the toilet",
+      "weight": 0.7,
+      "default_rank": 99,
+      "triggers": [],
+      "paragraphs": [
+        "Ignoring the urge to go, or rushing, can make constipation more likely. A relaxed, regular routine helps."
+      ],
+      "do": [
+        "Try to go at a similar time each day, such as after breakfast, give yourself enough time, and do not ignore the urge.",
+        "Resting your feet on a low stool, so your knees sit higher than your hips, can make it easier. Do not strain; if you often do, tell your GP or pharmacist."
+      ]
+    },
+    {
+      "id": "medicines",
+      "chapter": "habits",
+      "title": "Medicines, alcohol and smoking",
+      "weight": 0.6,
+      "default_rank": 99,
+      "triggers": [],
+      "paragraphs": [
+        "Some medicines can affect digestion or gut microbes, including antibiotics, iron tablets, some painkillers and acid-reducing medicines. Alcohol and smoking can also irritate the gut and make reflux worse."
+      ],
+      "do": [
+        "Never stop or change a prescribed medicine yourself. If you think one is upsetting your gut, ask your GP or pharmacist.",
+        "Keep to lower-risk alcohol advice with some alcohol-free days each week. If you smoke, your GP, pharmacist or local stop smoking service can help."
+      ]
+    }
+  ],
+  "foods": {
+    "heading": "Eating for a happier gut",
+    "list_heading": "Everyday gut-friendly foods",
+    "intro": "No single food is a cure, but a regular, varied diet that is rich in vegetables, fruit, wholegrains, beans, nuts and seeds supports your digestion and your gut microbes. These are everyday foods that dietitians often point to. Introduce them gradually, especially if you are not used to much fibre.",
+    "list": [
+      {
+        "name": "Oats",
+        "why": "A good source of soluble fibre that many people find gentle. Porridge or overnight oats are an easy start."
+      },
+      {
+        "name": "Beans, lentils and chickpeas",
+        "why": "Rich in fibre and plant protein. Introduce them slowly, as they can cause wind until your gut adjusts."
+      },
+      {
+        "name": "Berries, apples and pears",
+        "why": "Fibre and a wide range of plant compounds. Eat the skins where you can."
+      },
+      {
+        "name": "Kiwi fruit",
+        "why": "Some small trials suggest kiwi fruit can help with constipation in some people."
+      },
+      {
+        "name": "Wholegrain bread, brown rice and wholewheat pasta",
+        "why": "Simple swaps that raise your daily fibre without changing what you eat much."
+      },
+      {
+        "name": "Nuts and seeds",
+        "why": "Fibre and healthy fats. Linseeds and chia are popular additions to porridge or yoghurt; drink water alongside."
+      },
+      {
+        "name": "Live natural yoghurt and kefir",
+        "why": "Contain live microbes, and are easy to add to breakfast. Choose unsweetened."
+      },
+      {
+        "name": "Sauerkraut, kimchi and miso",
+        "why": "Fermented foods that contain live microbes when unpasteurised. Start with small amounts."
+      },
+      {
+        "name": "Leafy greens and other vegetables",
+        "why": "Fibre, folate and many plant compounds. Aim for a wide variety of colours."
+      },
+      {
+        "name": "Onion, garlic, leeks and bananas",
+        "why": "Contain types of fibre that friendly gut microbes feed on. Some people with sensitive guts find these upset them, so see how you get on."
+      }
+    ],
+    "personal_heading": "Foods picked for you",
+    "personal_intro": "These foods score well for the body systems behind digestion in our food and nutrient data, and they respect any allergies and ways of eating you told us about.",
+    "note": "Food is one part of a wider picture. The full assessment asks about your wider health, diet and lifestyle, including the UK-recognised SCOFF questions about how you feel about eating, and gives a richer, more personal answer."
+  },
+  "extras": {
+    "heading": "Supplements, tests and cleanses: worth knowing",
+    "intro": "You will see many products promising a better gut. Here is a balanced view.",
+    "items": [
+      {
+        "title": "Probiotic supplements",
+        "text": "Evidence for probiotics is mixed. They may help some people with some conditions, such as IBS, but results depend on the strain, and they are not necessary for most people. If you try one, give it about four weeks, and speak to your GP or pharmacist first if you have a health condition or a weakened immune system."
+      },
+      {
+        "title": "Fibre supplements",
+        "text": "Fibre supplements are sold for constipation or regularity. Food is a better first step, but a supplement can help some people. Follow the label, drink plenty of water, and ask a pharmacist if you take regular medicines."
+      },
+      {
+        "title": "Gut microbiome and food intolerance tests",
+        "text": "Home test kits are widely sold, but they cannot yet reliably tell you what to eat or diagnose a problem. Food intolerance tests in particular have not been shown to be reliable. A food and symptom diary, and advice from a dietitian, are better guides."
+      },
+      {
+        "title": "Cleanses, detox plans and laxative teas",
+        "text": "Your liver, kidneys and gut already clear waste from your body, and there is no good evidence that cleanses improve this. Laxative teas and strict plans can cause cramps, dehydration and dependence on laxatives, and are best avoided."
+      },
+      {
+        "title": "Cutting out food groups, and special diets",
+        "text": "Special diets, such as low-FODMAP, can help some people with IBS, but they are best done with a registered dietitian, because cutting out lots of foods can leave you short of nutrients and can make eating more stressful. If you have ever had a difficult relationship with food, please speak to your GP before restricting what you eat."
+      }
+    ]
+  },
+  "gp": {
+    "heading": "When to talk to your GP",
+    "intro": "Tips like these help with everyday digestive problems. Please speak to your GP, pharmacist or NHS 111 if any of the following sounds like you. Do not try to manage these on your own.",
+    "items": [
+      {
+        "title": "Blood in your poo, or black or dark red poo",
+        "text": "Blood on the paper or in the toilet, black or very dark red stools, or bloody diarrhoea. Ask for an urgent GP appointment or call NHS 111. If you are bleeding heavily or passing a lot of blood or large clots, call 999 or go to A&E."
+      },
+      {
+        "title": "A change in your bowel habit",
+        "text": "Looser stools, diarrhoea, or constipation that is unusual for you, needing to go more or less often, or a feeling that you still need to go. Please do not wait for it to go away."
+      },
+      {
+        "title": "Weight loss you did not intend, or feeling tired or breathless for no reason",
+        "text": "These can sometimes be signs of a problem in the gut, including anaemia."
+      },
+      {
+        "title": "Bloating that keeps coming back",
+        "text": "Bloating that does not go away, comes back often, or happens along with weight loss, blood in your poo, tummy pain, vomiting or feeling full quickly needs checking. Bloating that does not settle can occasionally be a sign of something more serious, such as ovarian cancer."
+      },
+      {
+        "title": "Heartburn or indigestion that will not shift",
+        "text": "Heartburn most days for three weeks or more, indigestion that is not getting better with your usual treatments, any difficulty swallowing, or vomiting for more than two days."
+      },
+      {
+        "title": "Tummy pain, a lump or swelling",
+        "text": "Persistent tummy pain, or a lump or swelling in your tummy. If your tummy is swollen and you have sudden, severe pain, or you are being sick repeatedly or cannot pass wind or poo, get urgent help from NHS 111, or call 999."
+      },
+      {
+        "title": "Symptoms that are getting in the way of life",
+        "text": "If food, bowel or tummy symptoms are affecting your work, social life or mood, or if you are worried about your eating, speak to your GP. Support is available."
+      }
+    ],
+    "medicines_note": "If you are pregnant or breastfeeding, take regular medicines, or have a long-term health condition such as coeliac disease or inflammatory bowel disease, check with your GP, midwife or pharmacist before changing your diet or trying supplements. Never stop a prescribed medicine because of something you have read in a guide."
+  },
+  "diary": {
+    "heading": "Your 7-day food and symptom diary",
+    "intro": "Fill this in for a week or two, then look for patterns before you decide what to change. Many people spot the link between particular foods, big meals or stressful days and their symptoms within a few days.",
+    "columns": [
+      "Day",
+      "Breakfast",
+      "Lunch",
+      "Evening meal",
+      "Snacks and drinks",
+      "Symptoms and when",
+      "Bowel type 1 to 7"
+    ],
+    "rows": 7,
+    "tip": "Tip: fill it in each evening, while you can still remember the day."
+  },
+  "next_step": {
+    "heading": "Ready for the full picture?",
+    "text": "The Digestive Check was a short taster. The full assessment looks at your whole health, from food and lifestyle to stress and sleep, and builds a personal report with a food plan matched to you. It takes about 15 minutes.",
+    "button": "Take the full assessment"
+  },
+  "sources": [
+    {
+      "label": "NHS: Good foods to help your digestion",
+      "url": "https://www.nhs.uk/live-well/eat-well/digestive-health/good-foods-to-help-your-digestion/"
+    },
+    {
+      "label": "NHS: Irritable bowel syndrome, diet, lifestyle and medicines",
+      "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/diet-lifestyle-and-medicines/"
+    },
+    {
+      "label": "NHS: Constipation",
+      "url": "https://www.nhs.uk/conditions/constipation/"
+    },
+    {
+      "label": "NHS: Bloating",
+      "url": "https://www.nhs.uk/symptoms/bloating/"
+    },
+    {
+      "label": "NHS: Symptoms of bowel cancer",
+      "url": "https://www.nhs.uk/conditions/bowel-cancer/symptoms/"
+    },
+    {
+      "label": "NHS: Symptoms of oesophageal cancer",
+      "url": "https://www.nhs.uk/conditions/oesophageal-cancer/symptoms/"
+    },
+    {
+      "label": "British Dietetic Association: Fibre food fact sheet",
+      "url": "https://www.bda.uk.com/resource/fibre.html"
+    }
+  ],
+  "disclaimer": "This guide is for general information and wellness education only. It is not medical advice and does not diagnose, treat or replace advice from your GP or another qualified healthcare professional. If you are worried about your health, please speak to a professional."
+}

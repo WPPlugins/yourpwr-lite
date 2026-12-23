@@ -1,0 +1,46 @@
+
+            .pwb-portal-card{background:#fff;border:1px solid #e2e8e5;border-radius:12px;padding:24px;margin-bottom:20px;}
+            .pwb-portal-card h2{margin-top:0;font-size:1.05rem;color:#2f7d52;}
+            .pwb-portal-code{display:inline-block;background:#eef6f0;border-radius:6px;padding:6px 10px;font-size:.9rem;word-break:break-all;}
+            .pwb-portal-qr{margin-top:12px;display:block;}
+            .pwb-portal-table{width:100%;border-collapse:collapse;font-size:.9rem;}
+            .pwb-portal-table th,.pwb-portal-table td{text-align:left;padding:8px 6px;border-bottom:1px solid #e2e8e5;}
+            .pwb-portal-btn{display:inline-block;background:#2f7d52;color:#fff;text-decoration:none;font-size:.8rem;padding:5px 10px;border-radius:6px;margin-right:4px;}
+            .pwb-portal-btn:hover{background:#256040;}
+            .pwb-portal-btn-active{background:#14532d;}
+            .pwb-portal-pagination{margin-top:16px;}
+            .pwb-leads-filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;}
+            .pwb-leads-pill{display:inline-block;padding:5px 12px;border-radius:999px;background:#eef6f0;color:#2f7d52;text-decoration:none;font-size:.82rem;font-weight:600;}
+            .pwb-leads-pill span{opacity:.7;margin-left:3px;}
+            .pwb-leads-pill.is-active{background:#2f7d52;color:#fff;}
+            .pwb-leads-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+            .pwb-leads-table{min-width:640px;}
+            .pwb-leads-table td{vertical-align:top;}
+            .pwb-leads-sub{color:#52606d;font-size:.8rem;}
+            .pwb-leads-badge{display:block;margin:0 0 4px;padding:3px 8px;border-radius:6px;background:#f1f5f3;font-size:.78rem;color:#33413a;}
+            .pwb-leads-badge.is-hot{background:#fff1d6;color:#7a4a00;font-weight:600;}
+            .pwb-leads-status{font-size:.85rem;padding:4px 6px;border-radius:6px;border:1px solid #cfd8d3;}
+            .pwb-leads-status.is-saved{border-color:#2f7d52;box-shadow:0 0 0 2px #cfe8d8;}
+            .pwb-leads-actions{white-space:normal;}
+            .pwb-leads-actions .pwb-portal-btn{margin-bottom:4px;}
+            .pwb-portal-btn{display:inline-flex;align-items:center;gap:6px;}
+            .pwb-portal-btn svg{width:14px;height:14px;flex:none;}
+            .pwb-portal-btn.is-ghost{background:#fff;color:#2f7d52;border:1px solid #cfe3d6;}
+            .pwb-portal-btn.is-ghost:hover{background:#eef6f0;color:#14532d;}
+            .pwb-avatar{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;font-weight:700;font-size:.95rem;flex:none;}
+            .pwb-leads-who-in{display:flex;gap:12px;align-items:flex-start;}
+            .pwb-leads-status{appearance:none;-webkit-appearance:none;border:0;border-radius:999px;padding:6px 28px 6px 12px;min-width:7.4rem;width:auto;font-size:.8rem;font-weight:700;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23555' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;}
+            .pwb-leads-status[data-status="new"]{background-color:#fff1d6;color:#7a4a00;}
+            .pwb-leads-status[data-status="contacted"]{background-color:#e3eefb;color:#1e4f8a;}
+            .pwb-leads-status[data-status="booked"]{background-color:#e0f3e8;color:#1d6b3f;}
+            .pwb-leads-status[data-status="client"]{background-color:#1d6b3f;color:#fff;}
+            .pwb-leads-status[data-status="not_now"]{background-color:#eceff0;color:#56636b;}
+            @media (max-width:720px){
+                .pwb-leads-table{min-width:0;display:block;}
+                .pwb-leads-table thead{display:none;}
+                .pwb-leads-table tbody,.pwb-leads-table tr,.pwb-leads-table td{display:block;width:100%;}
+                .pwb-leads-table tr{border:1px solid #e2e8e5;border-radius:14px;padding:12px;margin-bottom:12px;background:#fff;}
+                .pwb-leads-table td{border:0;padding:5px 0;}
+                .pwb-leads-table td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;color:#52606d;margin-bottom:2px;}
+            }
+        .pwb-portal-notice{color:#52606d;font-size:.9rem;}

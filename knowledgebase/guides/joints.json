@@ -1,0 +1,536 @@
+{
+  "id": "joints",
+  "quiz": "joints",
+  "version": "1",
+  "status": "DRAFT_PENDING_PROFESSIONAL_REVIEW",
+  "title": "Top Tips for Supple Joints and Strong Muscles",
+  "subtitle": "A short, practical guide to everyday movement, with ideas picked for you",
+  "file_name": "Top-Tips-for-Supple-Joints-and-Strong-Muscles.pdf",
+  "offer": {
+    "heading": "Get your free joints and muscles guide",
+    "text": "We will email you a copy of our Top Tips for Supple Joints and Strong Muscles guide. It is a short, practical read, and the first pages are picked for you from the answers you just gave.",
+    "button": "Email me the guide",
+    "email_label": "Your email address",
+    "consent_guide": "Please email me the Top Tips for Supple Joints and Strong Muscles guide. I understand you will keep my email address to send it to me.",
+    "consent_marketing": "I would also like to hear from {contact} by email about movement and wellness. I can stop these at any time."
+  },
+  "email": {
+    "subject": "Your Top Tips for Supple Joints and Strong Muscles guide",
+    "intro": "Thank you for taking the Joints & Muscles Check. Your guide is ready, with the pages picked for you at the front.",
+    "button": "Open my joints and muscles guide",
+    "quiz_text": "When you want a fuller, more personal answer, the full assessment takes about 15 minutes.",
+    "quiz_button": "Take the full assessment"
+  },
+  "intro": {
+    "heading": "How to use this guide",
+    "paragraphs": [
+      "Aches, stiffness and feeling less supple are common, and for most people they ease with the right kind of movement, done regularly and built up gently. This guide gathers the everyday habits the NHS suggests for looking after your joints and muscles, in plain language, so you can pick a few to try rather than changing everything at once.",
+      "The numbered pages near the front are chosen from the answers you gave in the Joints & Muscles Check. Start there. Build up slowly over several weeks. Doing too much too quickly can do more harm than good, and pain that carries on should be looked at, so please read the page on when to talk to your GP."
+    ],
+    "full_extra": "The movement and comfort diary near the end helps you see what eases your aches and what makes them worse."
+  },
+  "how_it_works": {
+    "heading": "A quick look at joints and muscles",
+    "paragraphs": [
+      "Your joints are where your bones meet, and your muscles move them. Both do best with regular use: gentle, regular activity helps joints keep the movement they need for everyday tasks, and muscles stay stronger when you use them. That is why the NHS advises both regular activity and some strengthening work on at least two days a week.",
+      "Aches and stiffness have many causes, from doing too much or too little, to arthritis, to the side effects of some medicines. Most are not serious, but pain, swelling or stiffness that does not settle should be checked. You cannot tell the cause from the inside, which is why this guide puts everyday habits first and your GP second."
+    ],
+    "facts_heading": "Common reasons for aches, stiffness and cramps",
+    "facts": [
+      "Osteoarthritis is the most common type of arthritis. It often affects the knees, hips and small joints of the hands, and usually starts in the late 40s or later.",
+      "Rheumatoid arthritis usually first shows in the small joints of the hands and feet, and is most often diagnosed between about 40 and 60.",
+      "Doing too much too soon, or exercising hard in hot weather, can cause aches and cramps.",
+      "Some medicines can cause muscle pain or cramps, including statins and some water tablets (diuretics).",
+      "Not drinking enough fluid, and getting older, can also bring on cramps.",
+      "Back pain is very common and usually improves with staying active, but sometimes needs medical attention."
+    ]
+  },
+  "chapters": [
+    {
+      "id": "move",
+      "title": "Move well",
+      "intro": "Regular activity, some strengthening and some stretching are the foundations. None needs a gym."
+    },
+    {
+      "id": "care",
+      "title": "Looking after aches and stiffness",
+      "intro": "What to do when joints and muscles complain, and the small comforts that help."
+    },
+    {
+      "id": "fuel",
+      "title": "Food, daylight and everyday habits",
+      "intro": "Eating a balanced diet and getting outdoors support your bones and muscles."
+    }
+  ],
+  "tips": [
+    {
+      "id": "keep_active",
+      "chapter": "move",
+      "title": "Keep moving, gently and regularly",
+      "weight": 1.2,
+      "default_rank": 1,
+      "triggers": [
+        {
+          "q": "PHY008",
+          "min": 1,
+          "reason": "You told us you do less than 30 minutes of moderate or vigorous activity a week."
+        },
+        {
+          "q": "PHY008",
+          "min": 0.8,
+          "reason": "You told us you do 30 to 59 minutes of moderate or vigorous activity a week."
+        },
+        {
+          "q": "PHY004",
+          "min": 1,
+          "reason": "You told us your stamina in everyday activities is weak."
+        }
+      ],
+      "paragraphs": [
+        "The NHS suggests adults aim for at least 150 minutes of moderate activity a week (you can talk but not sing), or 75 minutes of vigorous activity. Low-impact choices such as swimming, walking, pilates and yoga are kind to joints. These are targets to build towards, not to hit on day one."
+      ],
+      "do": [
+        "Start with what is comfortable, such as a short walk each day, and add a few minutes each week.",
+        "Spread it across four or five days if you can, and choose something you enjoy."
+      ],
+      "note": "If you have not been active for a while or have a health condition, speak to your GP before starting something new. Doing too much too quickly can strain joints."
+    },
+    {
+      "id": "strength",
+      "chapter": "move",
+      "title": "Add strength work on two days a week",
+      "weight": 1.3,
+      "default_rank": 2,
+      "triggers": [
+        {
+          "q": "PHY009",
+          "min": 1,
+          "reason": "You told us you never do activities that strengthen your muscles."
+        },
+        {
+          "q": "PHY009",
+          "min": 0.8,
+          "reason": "You told us you do muscle-strengthening activities less than once a week."
+        },
+        {
+          "q": "PHY009",
+          "min": 0.5,
+          "reason": "You told us you do muscle-strengthening activities only one day a week."
+        }
+      ],
+      "paragraphs": [
+        "The NHS advises strengthening activities on at least two days a week, working all the major muscle groups: legs, hips, back, tummy, chest, shoulders and arms. You can do them at home. Resistance bands, squats, sit-to-stands, wall press-ups, yoga, dancing, stair climbing and heavy gardening all count."
+      ],
+      "do": [
+        "Aim for 8 to 12 repetitions of an exercise, until another would be hard without a short rest, and build up to two or three sets.",
+        "Move slowly and with control, and build up over several weeks.",
+        "Start with a few simple moves, such as sit-to-stands, mini-squats and wall press-ups."
+      ],
+      "note": "Stop if an exercise causes sharp or worsening pain, and ask your GP or a physiotherapist for advice."
+    },
+    {
+      "id": "flexibility",
+      "chapter": "move",
+      "title": "Stretch and keep your joints mobile",
+      "weight": 1.0,
+      "default_rank": 3,
+      "triggers": [
+        {
+          "q": "PHY010",
+          "min": 1,
+          "reason": "You told us you never do stretching, mobility or flexibility exercises."
+        },
+        {
+          "q": "PHY010",
+          "min": 0.75,
+          "reason": "You told us you rarely do stretching, mobility or flexibility exercises."
+        },
+        {
+          "q": "PHY010",
+          "min": 0.5,
+          "reason": "You told us you only occasionally do stretching, mobility or flexibility exercises."
+        }
+      ],
+      "paragraphs": [
+        "Flexibility exercises help your joints keep the movement you need for daily tasks. The NHS lists better posture, fewer aches and pains and a lower risk of injury among the benefits. Stretching, yoga, tai chi and Pilates all count."
+      ],
+      "do": [
+        "Try a gentle stretching routine, a yoga or Pilates class, or an online video, two or three times a week.",
+        "Stretch slowly and stop at the point of mild tension, never pain."
+      ]
+    },
+    {
+      "id": "sitting",
+      "chapter": "move",
+      "title": "Break up long spells of sitting",
+      "weight": 1.0,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "EXP005",
+          "min": 1,
+          "reason": "You told us you are sitting or inactive for more than 8 hours on a typical day."
+        },
+        {
+          "q": "EXP005",
+          "min": 0.75,
+          "reason": "You told us you are sitting or inactive for 6 to 8 hours on a typical day."
+        }
+      ],
+      "paragraphs": [
+        "Long spells of sitting can leave joints stiff. The NHS advises cutting down on the time you spend sitting or lying down and breaking up long periods of inactivity with some movement. Any activity each day helps, even if it is brief."
+      ],
+      "do": [
+        "Stand, stretch or walk for a minute or two every half hour or so. A phone timer is a good reminder.",
+        "Take calls standing or walking, use the stairs, and put a short walk at the natural breaks in your day."
+      ]
+    },
+    {
+      "id": "sore_joints",
+      "chapter": "care",
+      "title": "Keep sore joints moving, within comfort",
+      "weight": 1.4,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "PHY007",
+          "min": 1,
+          "reason": "You told us joint pain, stiffness or weakness affects your normal activities on three or more days a week."
+        },
+        {
+          "q": "PHY007",
+          "min": 0.8,
+          "reason": "You told us joint pain, stiffness or weakness affects your normal activities on two days a week."
+        },
+        {
+          "q": "PHY007",
+          "min": 0.5,
+          "reason": "You told us joint pain, stiffness or weakness affects your normal activities on one day a week."
+        }
+      ],
+      "paragraphs": [
+        "For arthritis, the NHS describes exercise as one of the most important treatments, combining muscle strengthening with general fitness. Low-impact activities such as swimming, walking, pilates and yoga are kind to joints. A healthy weight eases the strain on joints, and not smoking and keeping alcohol down also help."
+      ],
+      "do": [
+        "Keep moving a little each day rather than resting a sore joint completely. Build up gradually and pace yourself on flare-up days.",
+        "Choose low-impact activities, and ask your GP or a physiotherapist for a plan that suits you.",
+        "If you are carrying extra weight, ask your GP or practice nurse about losing it slowly and safely."
+      ],
+      "note": "Pain, swelling or stiffness in a joint that does not go away within a few days should be checked by your GP. Please do not wait."
+    },
+    {
+      "id": "comforts",
+      "chapter": "care",
+      "title": "Small comforts that help",
+      "weight": 0.9,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "PHY007",
+          "min": 1,
+          "reason": "You told us joint pain, stiffness or weakness affects your normal activities on three or more days a week."
+        },
+        {
+          "q": "PHY007",
+          "min": 0.8,
+          "reason": "You told us joint pain, stiffness or weakness affects your normal activities on two days a week."
+        }
+      ],
+      "paragraphs": [
+        "The NHS lists several simple things that can ease osteoarthritis pain for some people. None is a cure, but they may make everyday life more comfortable."
+      ],
+      "do": [
+        "A hot-water bottle or a reusable hot or cold pack on the sore joint can relieve pain for some people.",
+        "Shock-absorbing footwear and insoles can help with sore knees and feet, and a walking stick held on the opposite side to the sore leg can take some load off it.",
+        "Ask a pharmacist or your GP about pain relief, such as paracetamol or anti-inflammatory creams for knees and hands. Check before taking anti-inflammatory tablets if you have asthma, a stomach ulcer, heart problems or take aspirin."
+      ],
+      "note": "Never take more than the dose on the pack."
+    },
+    {
+      "id": "muscles",
+      "chapter": "care",
+      "title": "Ease muscle aches and cramps",
+      "weight": 1.2,
+      "default_rank": 99,
+      "triggers": [
+        {
+          "q": "PHY006",
+          "min": 1,
+          "reason": "You told us muscle aches, stiffness or weakness affect your normal activities on three or more days a week."
+        },
+        {
+          "q": "PHY006",
+          "min": 0.8,
+          "reason": "You told us muscle aches, stiffness or weakness affect your normal activities on two days a week."
+        },
+        {
+          "q": "PHY006",
+          "min": 0.5,
+          "reason": "You told us muscle aches, stiffness or weakness affect your normal activities on one day a week."
+        }
+      ],
+      "paragraphs": [
+        "Muscle aches and cramps are common. The NHS lists doing too much exercise, especially in hot weather, getting older, low fluid intake and some medicines, including statins and water tablets, among the causes. Some have no known cause."
+      ],
+      "do": [
+        "During a cramp, stretch and massage the muscle, or stand and put weight on the leg.",
+        "For night cramps, the NHS suggests calf stretches against a wall, held for a few seconds and repeated for about five minutes, three times a day, with the last just before bed.",
+        "Aim to drink around 6 to 8 glasses of fluid a day, and build up exercise gradually."
+      ],
+      "note": "If you take a statin and think it is causing muscle pain, talk to your doctor. Please do not stop it without advice."
+    },
+    {
+      "id": "protein",
+      "chapter": "fuel",
+      "title": "Include a protein food through the day",
+      "weight": 1.1,
+      "default_rank": 5,
+      "triggers": [
+        {
+          "q": "NUT011",
+          "min": 1,
+          "reason": "You told us you rarely include a source of protein in your meals."
+        },
+        {
+          "q": "NUT011",
+          "min": 0.67,
+          "reason": "You told us you only occasionally include a source of protein in your meals."
+        }
+      ],
+      "paragraphs": [
+        "Protein foods are a main part of a balanced diet, and your muscles are built largely from protein. The NHS Eatwell Guide suggests beans, pulses, fish, eggs, meat and other proteins, plus some dairy or dairy alternatives. Many people find it easiest to include one at each meal."
+      ],
+      "do": [
+        "Add an egg, some yoghurt or milk, fish, chicken, tofu, beans or lentils to your meals.",
+        "Pulses are a good low-fat choice, and the NHS advises choosing lean meat and limiting red and processed meat.",
+        "Aim for at least two portions of fish a week, one of them oily, such as salmon, sardines or mackerel."
+      ]
+    },
+    {
+      "id": "plants",
+      "chapter": "fuel",
+      "title": "Eat plenty of fruit and vegetables",
+      "weight": 1.0,
+      "default_rank": 6,
+      "triggers": [
+        {
+          "q": "NUT010",
+          "min": 1,
+          "reason": "You told us you eat less than one portion of fruit and vegetables a day."
+        },
+        {
+          "q": "NUT010",
+          "min": 0.8,
+          "reason": "You told us you eat only one or two portions of fruit and vegetables a day."
+        }
+      ],
+      "paragraphs": [
+        "A healthy, balanced diet is part of the NHS advice for looking after joints, and it also helps you stay at a healthy weight. The NHS suggests at least five portions of a variety of fruit and vegetables a day. Fresh, frozen, tinned and dried all count."
+      ],
+      "do": [
+        "Add a portion to each meal, such as fruit on porridge, salad at lunch or vegetables in the evening meal.",
+        "Keep frozen vegetables and tinned fruit in water or juice to hand for easy extras."
+      ],
+      "note": "Fruit juice and smoothies count, but the NHS advises keeping them to 150ml a day in total."
+    },
+    {
+      "id": "daylight",
+      "chapter": "fuel",
+      "title": "Daylight, vitamin D and your bones",
+      "weight": 1.1,
+      "default_rank": 4,
+      "triggers": [
+        {
+          "q": "EXP007",
+          "min": 1,
+          "reason": "You told us you rarely go outdoors."
+        },
+        {
+          "q": "EXP007",
+          "min": 0.75,
+          "reason": "You told us you spend less than 15 minutes a day outdoors in daylight."
+        }
+      ],
+      "paragraphs": [
+        "Your body makes vitamin D when sunlight reaches your skin, and vitamin D helps keep bones healthy. From late March to the end of September most people make the vitamin D they need from sunlight. From October to early March the sun is too weak, and the NHS suggests adults consider a 10 microgram vitamin D supplement each day."
+      ],
+      "do": [
+        "Try to get outside every day, and combine it with a walk for some gentle movement.",
+        "Include vitamin D foods, such as oily fish, egg yolks and fortified cereals or spreads."
+      ],
+      "note": "The NHS advises a vitamin D supplement all year round if you are rarely outdoors, cover most of your skin outdoors or have dark skin. Stay at the label dose, and protect your skin in strong sun."
+    }
+  ],
+  "foods": {
+    "heading": "Eating for strong muscles and bones",
+    "list_heading": "Everyday foods for muscles and joints",
+    "intro": "No food repairs a joint or cures aches and stiffness. A balanced diet with protein foods, plenty of fruit and vegetables, some dairy or alternatives and fish supports your muscles and bones, and helps you keep a healthy weight, which eases the strain on joints.",
+    "list": [
+      {
+        "name": "Oily fish",
+        "why": "Protein and vitamin D. The NHS suggests one portion of oily fish a week."
+      },
+      {
+        "name": "Eggs",
+        "why": "A source of protein, and the yolk contains vitamin D."
+      },
+      {
+        "name": "Beans, lentils and chickpeas",
+        "why": "Low-fat protein with fibre. A good meat alternative."
+      },
+      {
+        "name": "Lean poultry and meat",
+        "why": "Protein sources. The NHS advises lean cuts and limiting red and processed meat."
+      },
+      {
+        "name": "Milk, yoghurt and fortified alternatives",
+        "why": "Protein and calcium for bone health. Choose lower-fat, lower-sugar versions."
+      },
+      {
+        "name": "Leafy greens and other vegetables",
+        "why": "Part of your five a day. Choose a variety of colours."
+      },
+      {
+        "name": "Berries, apples and other fruit",
+        "why": "Fibre and vitamins. Fresh, frozen, tinned or dried all count."
+      },
+      {
+        "name": "Nuts, seeds and wholegrains",
+        "why": "Protein, fibre and healthy fats, and higher-fibre starchy foods."
+      },
+      {
+        "name": "Water and other drinks",
+        "why": "The NHS suggests 6 to 8 glasses a day. Low fluid intake is one cause of cramps."
+      }
+    ],
+    "personal_heading": "Foods picked for you",
+    "personal_intro": "These foods score well for the body system behind movement in our food and nutrient data (the Structural System), and they respect any allergies and ways of eating you told us about.",
+    "note": "Food is one part of a wider picture. The full assessment asks about your wider health, diet and lifestyle, including the UK-recognised SCOFF questions about how you feel about eating, and gives a richer, more personal answer."
+  },
+  "extras": {
+    "heading": "Supplements, rubs and painkillers: worth knowing",
+    "intro": "Many products promise supple joints. Here is a balanced view.",
+    "items": [
+      {
+        "title": "Glucosamine and chondroitin",
+        "text": "These are popular joint supplements, but the NHS says they are no longer prescribed because there is no strong evidence they work, and NICE advises against routine use. If you choose to try one, tell your pharmacist or GP, and do not rely on it instead of exercise."
+      },
+      {
+        "title": "Collagen, turmeric, fish oil and other joint supplements",
+        "text": "The NHS advice for arthritis and osteoarthritis does not recommend any of these. Evidence for them is limited and varies by product. A balanced diet with some oily fish is the NHS suggestion. Check with a pharmacist before starting a supplement, especially if you take regular medicines."
+      },
+      {
+        "title": "Painkillers and anti-inflammatory creams or tablets",
+        "text": "For osteoarthritis the NHS lists paracetamol for short-term relief, anti-inflammatory creams for knees and hands, and anti-inflammatory tablets, usually with a stomach-protecting medicine. Ask a pharmacist or your GP what suits you, particularly if you have asthma, a stomach ulcer or heart problems, or take aspirin. Never exceed the dose on the pack."
+      },
+      {
+        "title": "Rubs, gels and complementary therapies",
+        "text": "The NHS says that rubefacient gels and creams have little effect on osteoarthritis, and that therapies such as acupuncture lack good evidence. They are unlikely to do harm if used as directed, but they are not a substitute for exercise or for checking pain that does not settle."
+      },
+      {
+        "title": "Vitamin D",
+        "text": "The NHS suggests adults consider a 10 microgram supplement each day in autumn and winter, and all year round if they are rarely outdoors, cover most of their skin outdoors or have dark skin. Higher doses are not better, and long-term excess can cause harm, so stay at the label dose unless your doctor advises otherwise."
+      }
+    ]
+  },
+  "gp": {
+    "heading": "When to talk to your GP",
+    "intro": "Most everyday aches ease with the habits in this guide, but some need checking. Please speak to your GP, pharmacist or NHS 111 if any of these sounds like you.",
+    "items": [
+      {
+        "title": "Joint pain, swelling or stiffness that does not go away",
+        "text": "Unexplained pain, swelling or stiffness in a joint that has not gone within a few days, or pain that is stopping you doing everyday activities. Please do not self-diagnose."
+      },
+      {
+        "title": "A suddenly painful, hot or red joint",
+        "text": "Severe pain and swelling in one joint that started suddenly, red or hot skin around a joint, a sore joint with a fever or feeling shivery, or pain that painkillers do not ease. Get an urgent GP appointment or call NHS 111."
+      },
+      {
+        "title": "Back pain that is not settling",
+        "text": "Back pain that is not improving after a few weeks, is severe or getting worse, or is worse at night or with fever or unexplained weight loss. If back pain comes with weakness, numbness or tingling in both legs or around the genitals or buttocks, difficulty passing urine, or loss of bladder or bowel control, call 999 or go to A&E."
+      },
+      {
+        "title": "Muscle pain or weakness that is new or unexplained",
+        "text": "Muscle pain or weakness with no clear cause, or that started after a new medicine. If you take a statin, tell your doctor, and please do not stop it without advice."
+      },
+      {
+        "title": "Cramps that disturb your sleep",
+        "text": "Leg cramps that wake you regularly, last more than 10 minutes, or come with numbness or swelling in your legs."
+      },
+      {
+        "title": "Severe pain after a fall or injury",
+        "text": "Severe pain after a fall or accident, a joint you cannot use or put weight on, or pain after a serious accident needs prompt medical attention. Call 999 or go to A&E if it is serious."
+      },
+      {
+        "title": "Before starting new exercise",
+        "text": "If you have not been active for a while, or have a health condition, speak to your GP before starting something new. They can also refer you to a physiotherapist if aches are getting in the way of daily life."
+      }
+    ],
+    "medicines_note": "If you are pregnant or breastfeeding, take regular medicines, or have a long-term health condition, check with your GP, midwife or pharmacist before changing your diet or trying supplements."
+  },
+  "diary": {
+    "heading": "Your 7-day movement and comfort diary",
+    "intro": "Fill this in for a week or two, then look for patterns before you decide what to change. Many people notice which activities ease their aches, and which days, tasks or long spells of sitting make them worse.",
+    "columns": [
+      "Day",
+      "Movement (what, how long)",
+      "Strength and stretching",
+      "Aches or stiffness (where, 0 to 10)",
+      "What helped or made it worse"
+    ],
+    "rows": 7,
+    "tip": "Tip: score any ache from 0 (none) to 10 (very sore), and fill the diary in each evening while you can still remember the day."
+  },
+  "next_step": {
+    "heading": "Ready for the full picture?",
+    "text": "The Joints & Muscles Check was a short taster. The full assessment looks at your whole health, from food and lifestyle to stress and sleep, and builds a personal report with a food plan matched to you. It takes about 15 minutes.",
+    "button": "Take the full assessment"
+  },
+  "sources": [
+    {
+      "label": "NHS: Physical activity guidelines for adults aged 19 to 64",
+      "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+    },
+    {
+      "label": "NHS: How to improve your strength and flexibility",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/"
+    },
+    {
+      "label": "NHS: Strength exercises",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+    },
+    {
+      "label": "NHS: Arthritis",
+      "url": "https://www.nhs.uk/conditions/arthritis/"
+    },
+    {
+      "label": "NHS: Osteoarthritis treatment",
+      "url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/"
+    },
+    {
+      "label": "NHS 111 Wales: Osteoarthritis",
+      "url": "https://111.wales.nhs.uk/encyclopaedia/o/article/osteoarthritis/"
+    },
+    {
+      "label": "NHS 111 Wales: Back pain",
+      "url": "https://111.wales.nhs.uk/backpain/"
+    },
+    {
+      "label": "NHS: Leg cramps",
+      "url": "https://www.nhs.uk/conditions/leg-cramps/"
+    },
+    {
+      "label": "NHS: Statins",
+      "url": "https://www.nhs.uk/medicines/statins/"
+    },
+    {
+      "label": "NHS: Vitamin D",
+      "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+    },
+    {
+      "label": "NHS: The Eatwell Guide",
+      "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"
+    }
+  ],
+  "disclaimer": "This guide is for general information and wellness education only. It is not medical advice and does not diagnose, treat or replace advice from your GP or another qualified healthcare professional. If you are worried about your health, please speak to a professional."
+}

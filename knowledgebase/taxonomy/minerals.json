@@ -1,0 +1,474 @@
+{
+  "version": "1.0",
+  "minerals": [
+    {
+      "id": "M001",
+      "name": "Calcium",
+      "category": "Mineral",
+      "subcategory": "Macromineral",
+      "plainEnglish": "The mineral most people associate with strong bones and teeth.",
+      "primaryAction": "Needed for the maintenance of normal bones and teeth, and contributes to normal muscle function and blood clotting.",
+      "description": "Calcium is the body's most abundant mineral, over 99% of it stored in bones and teeth, with the remainder playing essential roles in muscle contraction, nerve signalling and blood clotting. Vitamin D is needed alongside it for proper absorption.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Dairy products, fortified plant milks, leafy greens, and tinned fish with bones (like sardines).",
+      "deficiencySignal": "Long-term low intake is linked to lower bone density, which matters most in older age and after the menopause.",
+      "testedBy": "A blood calcium test does not show how much you eat. A GP may arrange a bone-density scan if you have risk factors.",
+      "whenToSeeGP": "If you have broken a bone easily, have a family history of osteoporosis, or have avoided dairy foods and fortified alternatives for a long time.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "bones",
+        "teeth",
+        "muscle",
+        "calcium"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M002",
+      "name": "Chromium",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "A trace mineral involved in how the body handles blood sugar.",
+      "primaryAction": "Contributes to normal macronutrient metabolism and to the maintenance of normal blood glucose concentrations.",
+      "description": "Chromium is a trace mineral thought to enhance the action of insulin, supporting normal carbohydrate, fat and protein metabolism and blood glucose regulation. Requirements are small and are usually met through a varied diet.",
+      "evidence": "Moderate",
+      "evidenceSource": "EFSA",
+      "foodSources": "Broccoli, wholegrains, meat, and nuts.",
+      "deficiencySignal": "True dietary deficiency is rare in practice.",
+      "testedBy": "There is no reliable routine test.",
+      "whenToSeeGP": "Not usually a concern. If you have persistent symptoms that worry you, ask your GP rather than changing your diet.",
+      "signalReliability": "none recognised",
+      "keywords": [
+        "blood sugar",
+        "metabolism",
+        "chromium"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M003",
+      "name": "Copper",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "A trace mineral that helps the body use iron properly and protects cells from damage.",
+      "primaryAction": "Contributes to normal iron transport in the body, normal connective tissue formation, and protection of cells from oxidative stress.",
+      "description": "Copper is a cofactor for several enzymes, including ones involved in iron metabolism, connective tissue formation (via collagen and elastin cross-linking) and antioxidant defence.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Shellfish, nuts, seeds, wholegrains, and organ meats.",
+      "deficiencySignal": "Low levels are uncommon and are usually linked to absorption problems, past gut surgery or very high zinc intake rather than diet alone.",
+      "testedBy": "A GP can arrange blood tests if there is a reason.",
+      "whenToSeeGP": "If you have had weight-loss surgery or have a long-term gut condition and you notice anaemia, numbness or tingling.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "iron metabolism",
+        "connective tissue",
+        "antioxidant",
+        "copper"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M004",
+      "name": "Iodine",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "Essential for making thyroid hormones, which regulate metabolism throughout the body.",
+      "primaryAction": "Contributes to normal production of thyroid hormones and normal thyroid function, and to normal cognitive function.",
+      "description": "Iodine is a structural component of thyroid hormones, which regulate metabolic rate throughout the body and support normal cognitive function and energy metabolism. UK intake can run low, particularly among those who avoid dairy and fish.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Fish, dairy products, and iodised salt (less common in the UK than elsewhere).",
+      "deficiencySignal": "Iodine matters for the thyroid, especially in pregnancy and for teenage girls. Intakes can be low where little dairy food or fish is eaten.",
+      "testedBy": "Iodine status is hard to test for one person: a urine test reflects only recent intake, and thyroid blood tests show how the thyroid is working, not how much iodine you eat.",
+      "whenToSeeGP": "If you have a swelling at the front of your neck, symptoms of an underactive or overactive thyroid, or you are pregnant or planning to be.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "thyroid",
+        "metabolism",
+        "cognitive function",
+        "iodine"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M005",
+      "name": "Iron",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "Essential for carrying oxygen around the body in red blood cells — one of the most common nutrient shortfalls, especially in women.",
+      "primaryAction": "Contributes to normal oxygen transport in the body, normal cognitive function, and the reduction of tiredness and fatigue.",
+      "description": "Iron is incorporated into haemoglobin, allowing red blood cells to carry oxygen from the lungs to tissues throughout the body. Plant-based (non-haem) iron is absorbed less efficiently than iron from meat, but pairing it with vitamin C improves absorption.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Red meat, poultry, fish, beans, lentils and fortified cereals — pair plant sources with vitamin C-rich foods to boost absorption.",
+      "deficiencySignal": "Low iron is one of the most common nutrient shortfalls, especially in women with heavy periods, in pregnancy and with some vegetarian and vegan diets.",
+      "testedBy": "A GP can check with blood tests, including ferritin and a full blood count.",
+      "whenToSeeGP": "If you feel unusually tired or breathless, look pale or have heavy periods, ask your GP for a check before taking iron, because too much can be harmful.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "oxygen transport",
+        "energy",
+        "fatigue",
+        "iron",
+        "anaemia"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M006",
+      "name": "Magnesium",
+      "category": "Mineral",
+      "subcategory": "Macromineral",
+      "plainEnglish": "Involved in several hundred processes in the body, from muscle function to energy production.",
+      "primaryAction": "Contributes to normal muscle and nerve function, normal energy-yielding metabolism, and normal psychological function (reduction of tiredness and fatigue).",
+      "description": "Magnesium is a cofactor for hundreds of enzymatic reactions, including those involved in energy production, protein synthesis, and muscle and nerve function. It also contributes to normal electrolyte balance and psychological function.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Leafy greens, nuts, seeds, wholegrains and legumes.",
+      "deficiencySignal": "Most people get enough from a varied diet. Low levels are usually linked to a medical condition or some medicines rather than diet alone.",
+      "testedBy": "A blood test does not reflect the body's total magnesium well, so a GP will look at the possible cause first.",
+      "whenToSeeGP": "If you have frequent muscle cramps, twitching or palpitations, as these have many possible causes.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "muscle function",
+        "energy",
+        "nerve function",
+        "magnesium"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M007",
+      "name": "Manganese",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "A trace mineral involved in bone formation and the body's antioxidant defences.",
+      "primaryAction": "Contributes to the maintenance of normal bones, normal connective tissue formation, and protection of cells from oxidative stress.",
+      "description": "Manganese is a cofactor for enzymes involved in bone formation, connective tissue metabolism, and the antioxidant enzyme manganese superoxide dismutase. It's needed in small amounts and is generally well supplied by a varied diet.",
+      "evidence": "Moderate",
+      "evidenceSource": "EFSA",
+      "foodSources": "Wholegrains, nuts, leafy vegetables, and tea.",
+      "deficiencySignal": "Deficiency is rare because manganese is widely available in plant foods.",
+      "testedBy": "There is no routine test.",
+      "whenToSeeGP": "Not usually a concern. If you have persistent symptoms that worry you, ask your GP rather than changing your diet.",
+      "signalReliability": "none recognised",
+      "keywords": [
+        "bone health",
+        "antioxidant",
+        "manganese"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M008",
+      "name": "Molybdenum",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "A trace mineral most people have never heard of, needed in tiny amounts to help process certain amino acids.",
+      "primaryAction": "Contributes to normal sulphur amino acid metabolism.",
+      "description": "Molybdenum is a cofactor for a small number of enzymes involved in processing sulphur-containing amino acids and breaking down certain compounds. Requirements are very small and are easily met through normal eating.",
+      "evidence": "Moderate",
+      "evidenceSource": "EFSA",
+      "foodSources": "Legumes, wholegrains, and nuts.",
+      "deficiencySignal": "Dietary deficiency is essentially unknown outside very specific medical circumstances.",
+      "testedBy": "There is no routine test.",
+      "whenToSeeGP": "Not usually a concern. If you have persistent symptoms that worry you, ask your GP rather than changing your diet.",
+      "signalReliability": "none recognised",
+      "keywords": [
+        "amino acid metabolism",
+        "molybdenum"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M009",
+      "name": "Phosphorus",
+      "category": "Mineral",
+      "subcategory": "Macromineral",
+      "plainEnglish": "Works alongside calcium as a core building block of bones and teeth.",
+      "primaryAction": "Needed for the maintenance of normal bones and teeth, and contributes to normal energy-yielding metabolism.",
+      "description": "Phosphorus, mostly combined with calcium as calcium phosphate, makes up much of the structure of bones and teeth. It's also a component of every cell membrane and of ATP, the body's main energy currency.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Found widely in protein-rich foods — meat, fish, dairy, nuts and legumes.",
+      "deficiencySignal": "Deficiency is very rare because phosphorus is in most protein foods. People with kidney disease are often advised to limit it, so check with your care team.",
+      "testedBy": "A blood test, arranged by your GP or kidney team.",
+      "whenToSeeGP": "If you have kidney disease, ask your care team before changing how much phosphorus-rich food you eat.",
+      "signalReliability": "none recognised",
+      "keywords": [
+        "bones",
+        "teeth",
+        "energy",
+        "phosphorus"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M010",
+      "name": "Potassium",
+      "category": "Mineral",
+      "subcategory": "Macromineral",
+      "plainEnglish": "An electrolyte that works closely with sodium to support healthy blood pressure and normal muscle function.",
+      "primaryAction": "Contributes to the maintenance of normal blood pressure and to normal muscle and nervous system function.",
+      "description": "Potassium is the main electrolyte inside cells, working opposite sodium to maintain fluid balance and enable nerve signalling and muscle contraction, including the heartbeat. Diets higher in potassium (from fruit and vegetables) and lower in sodium are consistently linked to healthier blood pressure.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Bananas, potatoes, leafy greens, beans and avocado.",
+      "deficiencySignal": "Potassium balance can be affected by some medicines, including some diuretics, ACE inhibitors and potassium-sparing medicines, and by kidney disease. For these people both very high and very low intakes matter.",
+      "testedBy": "A blood test, arranged by your GP.",
+      "whenToSeeGP": "If you take medicines that affect potassium or have kidney disease, check with your GP or pharmacist before you significantly change how much potassium-rich food you eat.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "blood pressure",
+        "electrolyte",
+        "muscle function",
+        "potassium"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M011",
+      "name": "Selenium",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "A trace mineral central to the body's own antioxidant defences and thyroid function.",
+      "primaryAction": "Contributes to normal thyroid function, normal function of the immune system, and protection of cells from oxidative stress.",
+      "description": "Selenium is incorporated into selenoproteins, including glutathione peroxidase (a key antioxidant enzyme) and enzymes that activate thyroid hormone. UK soil selenium levels are relatively low, which can make dietary intake more variable than in some other countries.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Brazil nuts (very concentrated — a few a day covers daily needs), fish, meat and eggs.",
+      "deficiencySignal": "The selenium in food depends on the soil it grew in, and intakes in the UK can be lower than in some other countries. Brazil nuts are very high in selenium, so a few a week is plenty and large amounts regularly are not advised.",
+      "testedBy": "Blood tests exist but are rarely used. A GP will look at the wider picture.",
+      "whenToSeeGP": "If you have thyroid symptoms or a condition that affects absorption.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "antioxidant",
+        "thyroid",
+        "immune",
+        "selenium"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M012",
+      "name": "Sodium",
+      "category": "Mineral",
+      "subcategory": "Macromineral",
+      "plainEnglish": "An essential electrolyte, though most people in the UK already get more than enough from processed food.",
+      "primaryAction": "Contributes to normal muscle function and normal nervous system function, and to the maintenance of normal fluid and electrolyte balance.",
+      "description": "Sodium is essential for fluid balance, nerve transmission and muscle contraction, but UK intake typically far exceeds requirements (mostly from processed and restaurant food), which is why public health advice focuses on reducing rather than increasing sodium intake.",
+      "evidence": "High",
+      "evidenceSource": "EFSA / NHS",
+      "foodSources": "Table salt and, more significantly, processed foods, bread, cheese and ready meals.",
+      "deficiencySignal": "Shortfall is rare in the UK diet. Eating too much salt, not too little, is the more common public health concern.",
+      "testedBy": "A GP can check sodium with a blood test, though the result reflects fluid balance more than diet.",
+      "whenToSeeGP": "If you have been advised to limit salt, or have a heart, kidney or blood-pressure condition, follow your clinician's advice.",
+      "signalReliability": "none recognised",
+      "keywords": [
+        "electrolyte",
+        "fluid balance",
+        "sodium",
+        "salt"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M013",
+      "name": "Zinc",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "Involved in immune function, wound healing, and the senses of taste and smell.",
+      "primaryAction": "Contributes to the normal function of the immune system, normal cognitive function, and the maintenance of normal skin, hair and nails.",
+      "description": "Zinc is a cofactor for hundreds of enzymes and plays roles spanning immune function, DNA and protein synthesis, wound healing, and normal taste and smell perception.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Meat, shellfish (especially oysters), dairy, beans and nuts.",
+      "deficiencySignal": "Low intake is uncommon in the UK but more likely with a very restricted diet or a condition that affects absorption.",
+      "testedBy": "Zinc blood tests are hard to interpret and are not routine.",
+      "whenToSeeGP": "If you have wounds that are slow to heal or frequent infections with no clear cause.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "immune",
+        "wound healing",
+        "taste",
+        "smell",
+        "zinc"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M014",
+      "name": "Chloride",
+      "category": "Mineral",
+      "subcategory": "Macromineral",
+      "plainEnglish": "An electrolyte that travels alongside sodium and also forms part of stomach acid.",
+      "primaryAction": "Contributes to normal digestion by production of hydrochloric acid in the stomach, and to normal fluid and electrolyte balance.",
+      "description": "Chloride is the main negatively charged electrolyte in body fluids, working with sodium and potassium to maintain fluid balance, and is also a component of hydrochloric acid in stomach digestive juices.",
+      "evidence": "Moderate",
+      "evidenceSource": "EFSA",
+      "foodSources": "Table salt and most foods that contain sodium.",
+      "deficiencySignal": "Deficiency is very rare, because chloride tracks closely with sodium intake in a typical diet.",
+      "testedBy": "There is no routine test.",
+      "whenToSeeGP": "Not usually a concern. If you have persistent symptoms that worry you, ask your GP rather than changing your diet.",
+      "signalReliability": "none recognised",
+      "keywords": [
+        "electrolyte",
+        "digestion",
+        "chloride"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M015",
+      "name": "Fluoride",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "Best known for protecting teeth against decay.",
+      "primaryAction": "Contributes to the maintenance of tooth mineralisation.",
+      "description": "Fluoride helps strengthen tooth enamel and supports remineralisation, which is why it's added to most toothpaste and to water supplies in some areas. Dietary intake is a smaller contributor than topical use (brushing) for most people.",
+      "evidence": "High",
+      "evidenceSource": "EFSA",
+      "foodSources": "Tea, fluoridated water (where applicable), and some fish eaten with bones.",
+      "deficiencySignal": "Fluoride's main role is protecting teeth, and whether it is added to local water varies. Ask your dentist about your own needs.",
+      "testedBy": "There is no blood test. A dentist assesses the health of your teeth.",
+      "whenToSeeGP": "Speak to your dentist if you are prone to tooth decay.",
+      "signalReliability": "non-specific",
+      "keywords": [
+        "teeth",
+        "dental health",
+        "fluoride"
+      ],
+      "citations": [
+        {
+          "title": "Commission Regulation (EU) No 432/2012 establishing a list of permitted health claims made on foods",
+          "publication": "Official Journal of the European Union / EFSA-authorised EU health claims register",
+          "year": 2012,
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
+        }
+      ]
+    },
+    {
+      "id": "M016",
+      "name": "Sulfur",
+      "category": "Mineral",
+      "subcategory": "Trace Mineral",
+      "plainEnglish": "A component of certain amino acids and vitamins rather than a mineral eaten on its own.",
+      "primaryAction": "A structural component of the sulphur-containing amino acids (methionine and cysteine) used to build proteins, connective tissue and other sulphur-containing compounds in the body.",
+      "description": "Sulfur isn't consumed as a distinct dietary target the way the other minerals here are — it's obtained mainly through protein-containing foods as part of the amino acids methionine and cysteine, and is used to build proteins, connective tissue components and certain of the body's own enzyme systems.",
+      "evidence": "Low",
+      "evidenceSource": "General nutrition science (no EFSA-authorised standalone claim)",
+      "foodSources": "Protein-rich foods generally — meat, fish, eggs, dairy, and alliums like garlic and onions.",
+      "deficiencySignal": "Sulfur comes mainly from protein foods, and isolated deficiency is not a recognised concern when protein intake is adequate.",
+      "testedBy": "There is no routine test.",
+      "whenToSeeGP": "Not usually a concern. If you have persistent symptoms that worry you, ask your GP rather than changing your diet.",
+      "signalReliability": "none recognised",
+      "keywords": [
+        "protein",
+        "connective tissue",
+        "sulfur",
+        "amino acids"
+      ],
+      "citations": []
+    }
+  ]
+}

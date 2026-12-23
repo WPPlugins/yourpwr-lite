@@ -1,0 +1,5 @@
+{
+  "_about": "Shown on each Evidence Library entry page. sourcesChecked (YYYY-MM-DD): the date the monthly check last found every source link working; leave blank to hide the line. reviews: add an entry id with the reviewer's name, role and date (YYYY-MM-DD) ONLY once a qualified professional has signed that entry off; entries not listed show nothing.",
+  "sourcesChecked": "2026-11-01",
+  "reviews": {}
+}

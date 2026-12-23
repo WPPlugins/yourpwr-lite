@@ -1,0 +1,143 @@
+{
+  "version": "2.0",
+  "status": "ACTIVE",
+  "pages": [
+{
+  "id": "WELCOME",
+  "type": "welcome",
+  "title": "Your Personal Wellness Report",
+  "subtitle": "A personalised wellness assessment that adapts to your answers and generates your evidence-based report.",
+  "estimated_minutes": 15,
+  "icon": "leaf",
+  "stats": [
+    {
+      "value": "68",
+      "label": "Questions"
+    },
+    {
+      "value": "8",
+      "label": "Sections"
+    },
+    {
+      "value": "15 min",
+      "label": "Assessment"
+    }
+  ]
+},
+    {
+      "id": "PROFILE",
+      "type": "profile",
+      "title": "About You",
+      "subtitle": "Tell us a little about yourself before we begin your Personal Wellness Report.",
+      "progress_label": "Profile",
+      "icon": "user-round",
+      "hero_image": "profile",
+      "estimated_minutes": 2,
+      "source": "profile-fields.json",
+      "section": 1,
+"total_sections": 8
+    },
+    {
+      "id": "ENERGY",
+      "type": "questions",
+      "title": "Energy & Foundations",
+      "subtitle": "Understanding your body's vitality, resilience and overall wellbeing.",
+      "progress_label": "Energy",
+      "icon": "zap",
+      "hero_image": "energy",
+      "estimated_minutes": 2,
+      "source": "questions.json",
+      "section": 2,
+"total_sections": 8
+    },
+    {
+      "id": "NUTRITION",
+      "type": "questions",
+      "title": "Nutrition & Digestion",
+      "subtitle": "Exploring how your diet and digestive health support your body.",
+      "progress_label": "Nutrition",
+      "icon": "leaf",
+      "hero_image": "nutrition",
+      "estimated_minutes": 2,
+      "source": "questions.json",
+      "section": 3,
+"total_sections": 8
+    },
+    {
+      "id": "MIND",
+      "type": "questions",
+      "title": "Mind & Resilience",
+      "subtitle": "Understanding how you think, feel and respond to everyday pressures.",
+      "progress_label": "Mind",
+      "icon": "trees",
+      "hero_image": "mind",
+      "estimated_minutes": 2,
+      "source": "questions.json",
+      "section": 4,
+"total_sections": 8
+    },
+    {
+      "id": "BODY",
+      "type": "questions",
+      "title": "Body & Physical Health",
+      "subtitle": "Looking at your skin, joints, muscles and overall physical function.",
+      "progress_label": "Body",
+      "icon": "mountain",
+      "hero_image": "body",
+      "estimated_minutes": 2,
+      "source": "questions.json",
+      "section": 5,
+"total_sections": 8
+    },
+    {
+      "id": "SLEEP",
+      "type": "questions",
+      "title": "Sleep & Recovery",
+      "subtitle": "How well your body rests, recovers and restores itself.",
+      "progress_label": "Sleep",
+      "icon": "moon",
+      "hero_image": "sleep",
+      "estimated_minutes": 2,
+      "source": "questions.json",
+      "section": 6,
+"total_sections": 8
+    },
+    {
+      "id": "LIFESTYLE",
+      "type": "questions",
+      "title": "Lifestyle & Environment",
+      "subtitle": "Your daily habits and the environment in which you live and work.",
+      "progress_label": "Lifestyle",
+      "icon": "tree",
+      "hero_image": "lifestyle",
+      "estimated_minutes": 2,
+      "source": "questions.json",
+      "section": 7,
+"total_sections": 8
+    },
+    {
+      "id": "MEDICAL",
+      "type": "questions",
+      "title": "Medical Context",
+      "subtitle": "Important personal health information that helps personalise your report.",
+      "progress_label": "Medical",
+      "icon": "heart-pulse",
+      "hero_image": "medical",
+      "estimated_minutes": 2,
+      "source": "questions.json",
+      "section": 8,
+"total_sections": 8
+    },
+{
+  "id": "FINISH",
+  "type": "finish",
+  "title": "Review Your Assessment",
+  "subtitle": "Check your answers before generating your Personal Wellness Report.",
+  "section": 8,
+  "total_sections": 8,
+  "components": [
+    { "type": "review" }
+  ]
+}
+  ]
+}

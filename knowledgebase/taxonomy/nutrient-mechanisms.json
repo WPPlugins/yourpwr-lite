@@ -1,0 +1,2018 @@
+{
+  "version": "1.3",
+  "status": "ACTIVE",
+  "description": "Canonical nutrient-to-mechanism relationships for vitamins and minerals. Nutrients remain a separate layer from bioactives.",
+  "count": 201,
+  "relationships": [
+    {
+      "nutrientId": "M004",
+      "nutrient": "Iodine",
+      "mechanismId": "MEC081",
+      "mechanism": "Supports Thyroid Function",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Iodine is required for synthesis of thyroid hormones T3 and T4.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M004",
+      "nutrient": "Iodine",
+      "mechanismId": "MEC080",
+      "mechanism": "Supports Hormone Synthesis",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Iodine is required for thyroid hormone synthesis; this is a narrower application of the general hormone-synthesis mechanism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC061",
+      "mechanism": "Supports Innate Immune Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Selenium supports innate immune function, including natural killer cell activity.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC062",
+      "mechanism": "Supports Adaptive Immune Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Selenium supports adaptive immune function and T-cell maturation/function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC069",
+      "mechanism": "Supports Immune Resilience",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Selenium status is associated with immune competence and infection response.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC064",
+      "mechanism": "Supports Resolution of Inflammation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Selenium is a component of antioxidant enzymes and may reduce systemic inflammatory responses. This is not equivalent to a direct clinical anti-inflammatory effect.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC061",
+      "mechanism": "Supports Innate Immune Function",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Zinc is essential for normal immune-system function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC062",
+      "mechanism": "Supports Adaptive Immune Function",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Zinc is required for normal immune development and function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC069",
+      "mechanism": "Supports Immune Resilience",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Zinc deficiency impairs immune function and adequate zinc supports normal immune response.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC061",
+      "mechanism": "Supports Innate Immune Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin D contributes to normal immune function, including innate immune responses.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC062",
+      "mechanism": "Supports Adaptive Immune Function",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin D modulates adaptive immune responses; evidence for clinical outcomes varies.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC069",
+      "mechanism": "Supports Immune Resilience",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin D is required for normal immune function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC096",
+      "mechanism": "Supports Bone Remodelling",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin D supports calcium absorption and normal bone health.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V013",
+      "nutrient": "Vitamin K",
+      "mechanismId": "MEC096",
+      "mechanism": "Supports Bone Remodelling",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin K-dependent proteins are involved in bone metabolism and mineralisation/turnover.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC024",
+      "mechanism": "Supports Mitochondrial Resilience",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Magnesium is required for energy production and oxidative phosphorylation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC082",
+      "mechanism": "Supports Insulin Signalling",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Magnesium is involved in blood-glucose regulation and cellular biochemical processes relevant to insulin action.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC096",
+      "mechanism": "Supports Bone Remodelling",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Magnesium contributes to structural bone development.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M001",
+      "nutrient": "Calcium",
+      "mechanismId": "MEC096",
+      "mechanism": "Supports Bone Remodelling",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Calcium is the major mineral component of bone and is essential for skeletal structure.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC093",
+      "mechanism": "Supports Connective Tissue Integrity",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin C is required for collagen biosynthesis, and collagen is a major component of connective tissue.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC097",
+      "mechanism": "Supports Tendon Health",
+      "strength": 4,
+      "confidence": "Moderate",
+      "basis": "Tendons are collagen-rich connective tissue; vitamin C is required for collagen biosynthesis. This is a mechanistic relationship, not a claim that supplementation improves tendon outcomes in all circumstances.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC027",
+      "mechanism": "Supports Cellular Repair",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C is required for collagen maturation and tissue repair, supporting normal cellular repair processes.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC111",
+      "mechanism": "Supports Glutathione Synthesis",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Selenium is required for glutathione peroxidase activity and supports endogenous glutathione-dependent antioxidant systems.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC091",
+      "mechanism": "Supports Bone Mineralisation",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin D regulates intestinal calcium absorption and supports normal calcium utilisation throughout the body.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V013",
+      "nutrient": "Vitamin K",
+      "mechanismId": "MEC091",
+      "mechanism": "Supports Bone Mineralisation",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin K activates calcium-binding proteins including osteocalcin, supporting normal calcium utilisation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC041",
+      "mechanism": "Supports Insulin Sensitivity",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Magnesium is an essential cofactor in glucose metabolism and contributes to maintenance of normal glucose homeostasis.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC038",
+      "mechanism": "Supports Mucosal Health",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin A is required for maintenance of normal mucosal tissues.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC032",
+      "mechanism": "Supports Gut Barrier Integrity",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin A supports epithelial integrity throughout the gastrointestinal tract.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC065",
+      "mechanism": "Supports Antimicrobial Defence",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin A contributes to normal immune defence through maintenance of epithelial barriers.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V002",
+      "nutrient": "Vitamin B1 (Thiamine)",
+      "mechanismId": "MEC024",
+      "mechanism": "Supports Mitochondrial Resilience",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Thiamine is an essential cofactor in mitochondrial energy metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V002",
+      "nutrient": "Vitamin B1 (Thiamine)",
+      "mechanismId": "MEC044",
+      "mechanism": "Supports Healthy Energy Regulation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Thiamine contributes to normal energy-yielding metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V002",
+      "nutrient": "Vitamin B1 (Thiamine)",
+      "mechanismId": "MEC057",
+      "mechanism": "Supports Nervous System Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Thiamine contributes to normal nervous system function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC026",
+      "mechanism": "Supports Redox Balance",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Riboflavin forms FAD and FMN, essential cofactors in cellular redox reactions.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC024",
+      "mechanism": "Supports Mitochondrial Resilience",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Riboflavin supports mitochondrial ATP production.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V004",
+      "nutrient": "Vitamin B3 (Niacin)",
+      "mechanismId": "MEC024",
+      "mechanism": "Supports Mitochondrial Resilience",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Niacin provides NAD and NADP for cellular energy metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V004",
+      "nutrient": "Vitamin B3 (Niacin)",
+      "mechanismId": "MEC026",
+      "mechanism": "Supports Redox Balance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Niacin is central to oxidative and reductive metabolic pathways.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V005",
+      "nutrient": "Vitamin B5 (Pantothenic Acid)",
+      "mechanismId": "MEC024",
+      "mechanism": "Supports Mitochondrial Resilience",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Pantothenic acid is required for coenzyme A synthesis.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "mechanismId": "MEC053",
+      "mechanism": "Supports Neurotransmitter Synthesis",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin B6 is required for synthesis of serotonin, dopamine and GABA.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "mechanismId": "MEC057",
+      "mechanism": "Supports Nervous System Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin B6 contributes to normal nervous system function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "mechanismId": "MEC111",
+      "mechanism": "Supports Glutathione Synthesis",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin B6 supports sulphur amino acid metabolism relevant to glutathione synthesis.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V007",
+      "nutrient": "Vitamin B7 (Biotin)",
+      "mechanismId": "MEC044",
+      "mechanism": "Supports Healthy Energy Regulation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Biotin contributes to normal macronutrient metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V007",
+      "nutrient": "Vitamin B7 (Biotin)",
+      "mechanismId": "MEC047",
+      "mechanism": "Supports Glucose Uptake",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Biotin participates in carbohydrate metabolism and glucose utilisation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V008",
+      "nutrient": "Vitamin B9 (Folate)",
+      "mechanismId": "MEC027",
+      "mechanism": "Supports Cellular Repair",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Folate is essential for DNA synthesis and normal cell division.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V008",
+      "nutrient": "Vitamin B9 (Folate)",
+      "mechanismId": "MEC063",
+      "mechanism": "Supports Immune Cell Signalling",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Folate supports rapidly dividing immune cells.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V009",
+      "nutrient": "Vitamin B12",
+      "mechanismId": "MEC057",
+      "mechanism": "Supports Nervous System Function",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin B12 contributes to normal neurological function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V009",
+      "nutrient": "Vitamin B12",
+      "mechanismId": "MEC053",
+      "mechanism": "Supports Neurotransmitter Synthesis",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin B12 supports methylation pathways involved in neurotransmitter metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V009",
+      "nutrient": "Vitamin B12",
+      "mechanismId": "MEC027",
+      "mechanism": "Supports Cellular Repair",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin B12 is required for DNA synthesis and healthy cell turnover.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC023",
+      "mechanism": "Protects Cellular Membranes",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin E is the principal lipid-soluble antioxidant protecting cell membranes.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC021",
+      "mechanism": "Neutralises Free Radicals",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin E contributes to protection of cells from oxidative stress.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC027",
+      "mechanism": "Supports Cellular Repair",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin E supports preservation of cellular integrity during oxidative challenge.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC032",
+      "mechanism": "Supports Gut Barrier Integrity",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C supports collagen formation and epithelial integrity.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC038",
+      "mechanism": "Supports Mucosal Health",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C contributes to maintenance of healthy mucosal tissues.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC032",
+      "mechanism": "Supports Gut Barrier Integrity",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin D helps maintain epithelial barrier function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC037",
+      "mechanism": "Supports Nutrient Absorption",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin D regulates intestinal absorption of calcium and phosphorus.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V013",
+      "nutrient": "Vitamin K",
+      "mechanismId": "MEC037",
+      "mechanism": "Supports Nutrient Absorption",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Fat-soluble vitamin K depends on healthy intestinal absorption.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V008",
+      "nutrient": "Vitamin B9 (Folate)",
+      "mechanismId": "MEC037",
+      "mechanism": "Supports Nutrient Absorption",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Healthy intestinal function supports folate absorption.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V009",
+      "nutrient": "Vitamin B12",
+      "mechanismId": "MEC037",
+      "mechanism": "Supports Nutrient Absorption",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin B12 absorption depends on intact gastrointestinal physiology.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC037",
+      "mechanism": "Supports Nutrient Absorption",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Magnesium status is strongly influenced by intestinal absorption efficiency.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M001",
+      "nutrient": "Calcium",
+      "mechanismId": "MEC037",
+      "mechanism": "Supports Nutrient Absorption",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Calcium absorption occurs primarily within the small intestine.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC032",
+      "mechanism": "Supports Gut Barrier Integrity",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Zinc supports epithelial repair and intestinal barrier integrity.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC038",
+      "mechanism": "Supports Mucosal Health",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Zinc contributes to maintenance of normal mucous membranes.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC038",
+      "mechanism": "Supports Mucosal Health",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Selenium supports antioxidant protection within gastrointestinal tissues.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M004",
+      "nutrient": "Iodine",
+      "mechanismId": "MEC037",
+      "mechanism": "Supports Nutrient Absorption",
+      "strength": 2,
+      "confidence": "Moderate",
+      "basis": "Adequate intestinal absorption is required for iodine bioavailability.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC036",
+      "mechanism": "Supports Healthy Gut pH",
+      "strength": 2,
+      "confidence": "Low",
+      "basis": "Magnesium may indirectly support a healthy intestinal environment.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC036",
+      "mechanism": "Supports Healthy Gut pH",
+      "strength": 2,
+      "confidence": "Low",
+      "basis": "Vitamin C contributes indirectly to a healthy gastrointestinal environment.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V005",
+      "nutrient": "Vitamin B5 (Pantothenic Acid)",
+      "mechanismId": "MEC109",
+      "mechanism": "Supports Phase I Liver Processing",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Pantothenic acid is required for coenzyme A production in hepatic metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V005",
+      "nutrient": "Vitamin B5 (Pantothenic Acid)",
+      "mechanismId": "MEC110",
+      "mechanism": "Supports Phase II Conjugation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Coenzyme A participates in numerous conjugation pathways.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC109",
+      "mechanism": "Supports Phase I Liver Processing",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Riboflavin provides FAD for cytochrome P450 activity.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC111",
+      "mechanism": "Supports Glutathione Synthesis",
+      "strength": 3,
+      "confidence": "High",
+      "basis": "Riboflavin is required for glutathione reductase function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "mechanismId": "MEC110",
+      "mechanism": "Supports Phase II Conjugation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin B6 supports sulphur amino acid metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "mechanismId": "MEC113",
+      "mechanism": "Supports Hepatic Cellular Protection",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin B6 contributes to normal homocysteine metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC113",
+      "mechanism": "Supports Hepatic Cellular Protection",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin E protects hepatocyte membranes from oxidative damage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC111",
+      "mechanism": "Supports Glutathione Synthesis",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C regenerates oxidised glutathione and vitamin E.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC113",
+      "mechanism": "Supports Hepatic Cellular Protection",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin C contributes to antioxidant protection of liver tissue.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC113",
+      "mechanism": "Supports Hepatic Cellular Protection",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Selenium protects hepatic tissue through selenoproteins.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC113",
+      "mechanism": "Supports Hepatic Cellular Protection",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Zinc supports antioxidant enzyme activity and cellular repair.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "mechanismId": "MEC112",
+      "mechanism": "Supports Xenobiotic Elimination",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Molybdenum is a cofactor for sulphite oxidase and aldehyde oxidase.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M008",
+      "nutrient": "Molybdenum",
+      "mechanismId": "MEC110",
+      "mechanism": "Supports Phase II Conjugation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Molybdenum supports sulphur compound metabolism.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC109",
+      "mechanism": "Supports Phase I Liver Processing",
+      "strength": 2,
+      "confidence": "Low",
+      "basis": "Magnesium acts as a cofactor in numerous hepatic enzymatic reactions.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC061",
+      "mechanism": "Supports Innate Immune Function",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin C contributes to the normal function of the immune system.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC062",
+      "mechanism": "Supports Adaptive Immune Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C supports lymphocyte function and adaptive immunity.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC064",
+      "mechanism": "Supports Resolution of Inflammation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin C contributes to protection from oxidative stress during inflammatory responses.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC061",
+      "mechanism": "Supports Innate Immune Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin A maintains epithelial immune barriers and innate defence.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC062",
+      "mechanism": "Supports Adaptive Immune Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin A regulates adaptive immune cell differentiation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC064",
+      "mechanism": "Supports Resolution of Inflammation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin D modulates inflammatory signalling pathways.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC061",
+      "mechanism": "Supports Innate Immune Function",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin E supports normal immune-cell membrane function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC064",
+      "mechanism": "Supports Resolution of Inflammation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin E protects immune cells from oxidative damage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC064",
+      "mechanism": "Supports Resolution of Inflammation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Zinc regulates inflammatory cytokine signalling and tissue repair.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "mechanismId": "MEC061",
+      "mechanism": "Supports Innate Immune Function",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Copper contributes to normal immune function through antioxidant enzymes.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "mechanismId": "MEC021",
+      "mechanism": "Neutralises Free Radicals",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Copper is a cofactor for superoxide dismutase.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC021",
+      "mechanism": "Neutralises Free Radicals",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Selenium-dependent enzymes protect cells from oxidative stress.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC064",
+      "mechanism": "Supports Resolution of Inflammation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Adequate magnesium supports normal inflammatory regulation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M001",
+      "nutrient": "Calcium",
+      "mechanismId": "MEC063",
+      "mechanism": "Supports Immune Cell Signalling",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Calcium is an essential intracellular signalling molecule in immune cells.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V008",
+      "nutrient": "Vitamin B9 (Folate)",
+      "mechanismId": "MEC062",
+      "mechanism": "Supports Adaptive Immune Function",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Folate supports proliferation of adaptive immune cells.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC010",
+      "mechanism": "Supports Endothelial Function",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin C supports endothelial nitric oxide availability through antioxidant protection.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC011",
+      "mechanism": "Supports Nitric Oxide Production",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin C helps preserve nitric oxide bioavailability by reducing oxidative degradation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V013",
+      "nutrient": "Vitamin K",
+      "mechanismId": "MEC012",
+      "mechanism": "Supports Vascular Elasticity",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin K activates matrix Gla protein, supporting vascular health.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V009",
+      "nutrient": "Vitamin B12",
+      "mechanismId": "MEC011",
+      "mechanism": "Supports Nitric Oxide Production",
+      "strength": 2,
+      "confidence": "Moderate",
+      "basis": "Vitamin B12 contributes indirectly through homocysteine regulation.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V008",
+      "nutrient": "Vitamin B9 (Folate)",
+      "mechanismId": "MEC011",
+      "mechanism": "Supports Nitric Oxide Production",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Folate supports endothelial nitric oxide synthase coupling.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC010",
+      "mechanism": "Supports Endothelial Function",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Magnesium contributes to normal vascular smooth muscle relaxation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC011",
+      "mechanism": "Supports Nitric Oxide Production",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Magnesium supports endothelial signalling involved in nitric oxide activity.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M010",
+      "nutrient": "Potassium",
+      "mechanismId": "MEC010",
+      "mechanism": "Supports Endothelial Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Potassium contributes to maintenance of normal blood pressure and vascular function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M010",
+      "nutrient": "Potassium",
+      "mechanismId": "MEC012",
+      "mechanism": "Supports Vascular Elasticity",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Potassium supports healthy vascular physiology.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "mechanismId": "MEC012",
+      "mechanism": "Supports Vascular Elasticity",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Copper is required for lysyl oxidase, essential for elastin and collagen cross-linking.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "mechanismId": "MEC093",
+      "mechanism": "Supports Connective Tissue Integrity",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Copper supports structural integrity of connective tissues including blood vessels.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC010",
+      "mechanism": "Supports Endothelial Function",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Zinc contributes to endothelial antioxidant defence.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M001",
+      "nutrient": "Calcium",
+      "mechanismId": "MEC010",
+      "mechanism": "Supports Endothelial Function",
+      "strength": 2,
+      "confidence": "Low",
+      "basis": "Calcium participates in vascular signalling and smooth muscle contraction.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC012",
+      "mechanism": "Supports Vascular Elasticity",
+      "strength": 2,
+      "confidence": "Low",
+      "basis": "Vitamin A contributes indirectly through epithelial and connective tissue maintenance.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC010",
+      "mechanism": "Supports Endothelial Function",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin E protects endothelial cell membranes from oxidative stress.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V002",
+      "nutrient": "Vitamin B1 (Thiamine)",
+      "mechanismId": "MEC053",
+      "mechanism": "Supports Neurotransmitter Synthesis",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Thiamine supports neuronal carbohydrate metabolism required for neurotransmission.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M005",
+      "nutrient": "Iron",
+      "mechanismId": "MEC044",
+      "mechanism": "Supports Healthy Energy Regulation",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Iron contributes to normal energy-yielding metabolism and reduction of fatigue.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M002",
+      "nutrient": "Chromium",
+      "mechanismId": "MEC047",
+      "mechanism": "Supports Glucose Uptake",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Chromium contributes to maintenance of normal blood glucose levels.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M002",
+      "nutrient": "Chromium",
+      "mechanismId": "MEC082",
+      "mechanism": "Supports Insulin Signalling",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Chromium supports normal macronutrient metabolism and glucose regulation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "mechanismId": "MEC021",
+      "mechanism": "Neutralises Free Radicals",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Manganese is a cofactor for mitochondrial superoxide dismutase.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "mechanismId": "MEC024",
+      "mechanism": "Supports Mitochondrial Resilience",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Manganese supports mitochondrial antioxidant defence.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC099",
+      "mechanism": "Supports Healthy Ageing of Musculoskeletal System",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin D contributes to normal muscle function.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC099",
+      "mechanism": "Supports Healthy Ageing of Musculoskeletal System",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Magnesium is essential for muscle contraction and relaxation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M001",
+      "nutrient": "Calcium",
+      "mechanismId": "MEC099",
+      "mechanism": "Supports Healthy Ageing of Musculoskeletal System",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Calcium is required for excitation-contraction coupling.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M005",
+      "nutrient": "Iron",
+      "mechanismId": "MEC099",
+      "mechanism": "Supports Healthy Ageing of Musculoskeletal System",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Iron supports oxygen delivery to skeletal muscle.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M009",
+      "nutrient": "Phosphorus",
+      "mechanismId": "MEC024",
+      "mechanism": "Supports Mitochondrial Resilience",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Phosphorus is essential for ATP production.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M009",
+      "nutrient": "Phosphorus",
+      "mechanismId": "MEC044",
+      "mechanism": "Supports Healthy Energy Regulation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Phosphorus is required for cellular energy transfer.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M010",
+      "nutrient": "Potassium",
+      "mechanismId": "MEC099",
+      "mechanism": "Supports Healthy Ageing of Musculoskeletal System",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Potassium supports neuromuscular excitability.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M012",
+      "nutrient": "Sodium",
+      "mechanismId": "MEC057",
+      "mechanism": "Supports Nervous System Function",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Sodium gradients enable neuronal impulse transmission.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC080",
+      "mechanism": "Supports Hormone Synthesis",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Zinc is a cofactor for several hundred enzymes, including a number involved in steroid and peptide hormone synthesis, and zinc deficiency is known to impair multiple endocrine pathways.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC080",
+      "mechanism": "Supports Hormone Synthesis",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin D itself functions as a secosteroid hormone precursor, and its receptor is expressed in steroidogenic tissues where it modulates expression of hormone-synthesis enzymes.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC080",
+      "mechanism": "Supports Hormone Synthesis",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Selenium is an essential cofactor for the iodothyronine deiodinase enzymes that activate thyroid hormone, one of the body's principal hormone synthesis pathways.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC086",
+      "mechanism": "Supports Testosterone Production",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Zinc deficiency is causally linked to reduced testosterone, and repletion in zinc-deficient men restores levels toward normal - one of the best-established nutrient-testosterone relationships in the literature.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC086",
+      "mechanism": "Supports Testosterone Production",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin D receptors are present in testicular tissue, and observational studies plus some randomised trials in vitamin D-deficient men associate improved vitamin D status with higher testosterone levels.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M005",
+      "nutrient": "Iron",
+      "mechanismId": "MEC116",
+      "mechanism": "Supports Hair & Nail Keratin Production",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Iron is required for the rapidly dividing cells of the hair follicle matrix, and iron deficiency - even without anaemia - is one of the most consistently identified nutritional causes of increased hair shedding (telogen effluvium).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC116",
+      "mechanism": "Supports Hair & Nail Keratin Production",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Zinc is a cofactor for keratin-synthesising enzymes and for DNA/RNA polymerases active in the hair follicle and nail matrix; deficiency is classically associated with hair loss, brittle nails and skin lesions.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V007",
+      "nutrient": "Vitamin B7 (Biotin)",
+      "mechanismId": "MEC116",
+      "mechanism": "Supports Hair & Nail Keratin Production",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Biotin is a cofactor for carboxylase enzymes involved in keratin synthesis, and biotin deficiency is a well-documented cause of hair thinning and brittle nails, though evidence for benefit from supplementation above sufficiency is limited.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC117",
+      "mechanism": "Supports Skin Barrier & Photoprotection",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C is a major water-soluble antioxidant in skin tissue, helping neutralise UV-generated free radicals, and is also a required cofactor for the collagen-stabilising enzymes that maintain skin structure.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC117",
+      "mechanism": "Supports Skin Barrier & Photoprotection",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin E is the primary lipid-soluble antioxidant in skin cell membranes, protecting the lipid barrier from UV-induced oxidative damage, and works synergistically with vitamin C in skin's antioxidant network.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC066",
+      "mechanism": "Supports Antiviral Defence",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C supports multiple functions of the immune system, including the epithelial barrier and phagocyte function relevant to antiviral defence, and is among the most consistently studied nutrients for immune support during viral illness.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC104",
+      "mechanism": "Supports Healthy Airway Reactivity",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Magnesium has a well-documented bronchodilatory role (intravenous magnesium sulfate is used clinically in acute severe asthma), and epidemiological studies associate higher dietary magnesium intake with better airway reactivity measures.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC105",
+      "mechanism": "Supports Airway Barrier Integrity",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin A (via retinoic acid) is required for normal differentiation of respiratory epithelial cells, and deficiency is classically associated with squamous metaplasia and loss of the respiratory epithelial barrier.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC092",
+      "mechanism": "Supports Muscle Protein Synthesis",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin D receptors are present in skeletal muscle tissue, and vitamin D status is associated with muscle protein synthesis rates and muscle strength, particularly in older adults where deficiency is linked to sarcopenia risk.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M016",
+      "nutrient": "Sulfur",
+      "mechanismId": "MEC119",
+      "mechanism": "Supports Bladder Urothelial Surface Layer Components",
+      "strength": 2,
+      "confidence": "Low",
+      "basis": "MSM (methylsulfonylmethane) supplies bioavailable sulfur used in the synthesis of sulfated glycosaminoglycans, a minor contributor alongside glucosamine/chondroitin in this pathway.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC121",
+      "mechanism": "Supports Urinary Tract Epithelial Differentiation",
+      "strength": 4,
+      "confidence": "Moderate",
+      "basis": "Vitamin A (via retinoic acid signalling) is required for normal differentiation and maintenance of transitional epithelium, mirroring its established role in epithelial tissue elsewhere in the body.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M005",
+      "nutrient": "Iron",
+      "mechanismId": "MEC127",
+      "mechanism": "Supports Iron-Dependent Oxygen Transport",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Iron contributes to normal oxygen transport in the body via incorporation into haemoglobin and myoglobin (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC128",
+      "mechanism": "Supports Zinc-Dependent Enzyme Cofactor Activity",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Zinc contributes to normal DNA synthesis and normal protein synthesis as a structural/catalytic cofactor for several hundred enzymes (EFSA-authorised claims).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "mechanismId": "MEC130",
+      "mechanism": "Supports Circadian Melatonin Precursor Pathway",
+      "strength": 2,
+      "confidence": "Moderate",
+      "basis": "Vitamin B6 is a required cofactor for the AANAT/ASMT enzymes that convert serotonin to melatonin; a supporting role in this pathway rather than the primary driver (tryptophan availability).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M012",
+      "nutrient": "Sodium",
+      "mechanismId": "MEC132",
+      "mechanism": "Supports Fluid & Electrolyte Balance",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Sodium is a principal extracellular electrolyte maintaining osmotic gradients across cell membranes via the sodium-potassium ATPase pump.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M010",
+      "nutrient": "Potassium",
+      "mechanismId": "MEC132",
+      "mechanism": "Supports Fluid & Electrolyte Balance",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Potassium is the principal intracellular electrolyte maintaining osmotic balance via the sodium-potassium ATPase pump.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M014",
+      "nutrient": "Chloride",
+      "mechanismId": "MEC132",
+      "mechanism": "Supports Fluid & Electrolyte Balance",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Chloride is a major extracellular anion maintaining osmotic gradients and fluid balance alongside sodium and potassium.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC132",
+      "mechanism": "Supports Fluid & Electrolyte Balance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Magnesium is required as a cofactor for the sodium-potassium ATPase pump that underpins cellular osmotic balance; EFSA also recognises magnesium's contribution to normal electrolyte balance.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V009",
+      "nutrient": "Vitamin B12",
+      "mechanismId": "MEC133",
+      "mechanism": "Supports Homocysteine Methylation Metabolism",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin B12 is a required cofactor in the remethylation pathway converting homocysteine to methionine (EFSA-recognised one-carbon metabolism role).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "mechanismId": "MEC133",
+      "mechanism": "Supports Homocysteine Methylation Metabolism",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin B6 is a required cofactor in the transsulfuration pathway converting homocysteine to cysteine.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V008",
+      "nutrient": "Vitamin B9 (Folate)",
+      "mechanismId": "MEC133",
+      "mechanism": "Supports Homocysteine Methylation Metabolism",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Folate is a required methyl donor in the remethylation pathway converting homocysteine to methionine.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC133",
+      "mechanism": "Supports Homocysteine Methylation Metabolism",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Riboflavin (as FAD) is a cofactor for the MTHFR enzyme in the same one-carbon/methylation pathway, a secondary contributor alongside B12/B6/folate.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M010",
+      "nutrient": "Potassium",
+      "mechanismId": "MEC013",
+      "mechanism": "Supports Healthy Blood Pressure Regulation",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Potassium contributes to the maintenance of normal blood pressure (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC020",
+      "mechanism": "Reduces Oxidative Stress",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C contributes to the protection of cells from oxidative stress (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC020",
+      "mechanism": "Reduces Oxidative Stress",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin E contributes to the protection of cells from oxidative stress (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC020",
+      "mechanism": "Reduces Oxidative Stress",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Selenium contributes to the protection of cells from oxidative stress (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC020",
+      "mechanism": "Reduces Oxidative Stress",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Riboflavin contributes to the protection of cells from oxidative stress (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "mechanismId": "MEC020",
+      "mechanism": "Reduces Oxidative Stress",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Manganese contributes to the protection of cells from oxidative stress (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC025",
+      "mechanism": "Reduces DNA Oxidative Damage",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "The EFSA-authorised 'protection of cells from oxidative stress' claim for vitamin C specifically covers protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC025",
+      "mechanism": "Reduces DNA Oxidative Damage",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "The EFSA-authorised 'protection of cells from oxidative stress' claim for vitamin E specifically covers protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC025",
+      "mechanism": "Reduces DNA Oxidative Damage",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "The EFSA-authorised 'protection of cells from oxidative stress' claim for selenium specifically covers protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC025",
+      "mechanism": "Reduces DNA Oxidative Damage",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Riboflavin's EFSA oxidative-stress claim extends to protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "mechanismId": "MEC025",
+      "mechanism": "Reduces DNA Oxidative Damage",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Manganese's EFSA oxidative-stress claim extends to protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC028",
+      "mechanism": "Protects Proteins from Oxidation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "The EFSA-authorised 'protection of cells from oxidative stress' claim for vitamin C specifically covers protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V012",
+      "nutrient": "Vitamin E",
+      "mechanismId": "MEC028",
+      "mechanism": "Protects Proteins from Oxidation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "The EFSA-authorised 'protection of cells from oxidative stress' claim for vitamin E specifically covers protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M011",
+      "nutrient": "Selenium",
+      "mechanismId": "MEC028",
+      "mechanism": "Protects Proteins from Oxidation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "The EFSA-authorised 'protection of cells from oxidative stress' claim for selenium specifically covers protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC028",
+      "mechanism": "Protects Proteins from Oxidation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Riboflavin's EFSA oxidative-stress claim extends to protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "mechanismId": "MEC028",
+      "mechanism": "Protects Proteins from Oxidation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Manganese's EFSA oxidative-stress claim extends to protection of DNA, protein and lipids from oxidative damage.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M002",
+      "nutrient": "Chromium",
+      "mechanismId": "MEC042",
+      "mechanism": "Reduces Post-Meal Glucose Response",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Chromium contributes to the maintenance of normal blood glucose concentrations (EFSA-authorised claim); applied here to the postprandial glucose context specifically.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M002",
+      "nutrient": "Chromium",
+      "mechanismId": "MEC045",
+      "mechanism": "Supports Glycaemic Stability",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Chromium contributes to the maintenance of normal blood glucose concentrations (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M002",
+      "nutrient": "Chromium",
+      "mechanismId": "MEC049",
+      "mechanism": "Reduces Glycaemic Variability",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Chromium contributes to the maintenance of normal blood glucose concentrations (EFSA-authorised claim); applied here to variability specifically.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M004",
+      "nutrient": "Iodine",
+      "mechanismId": "MEC054",
+      "mechanism": "Supports Cognitive Resilience",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Iodine contributes to normal cognitive function (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M005",
+      "nutrient": "Iron",
+      "mechanismId": "MEC054",
+      "mechanism": "Supports Cognitive Resilience",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Iron contributes to normal cognitive function (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC054",
+      "mechanism": "Supports Cognitive Resilience",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Zinc contributes to normal cognitive function (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M004",
+      "nutrient": "Iodine",
+      "mechanismId": "MEC056",
+      "mechanism": "Supports Mental Performance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Iodine contributes to normal cognitive function (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M005",
+      "nutrient": "Iron",
+      "mechanismId": "MEC056",
+      "mechanism": "Supports Mental Performance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Iron contributes to normal cognitive function (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC056",
+      "mechanism": "Supports Mental Performance",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Zinc contributes to normal cognitive function (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V002",
+      "nutrient": "Vitamin B1 (Thiamine)",
+      "mechanismId": "MEC058",
+      "mechanism": "Supports Healthy Mood",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Thiamine contributes to normal psychological function (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V004",
+      "nutrient": "Vitamin B3 (Niacin)",
+      "mechanismId": "MEC058",
+      "mechanism": "Supports Healthy Mood",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Niacin contributes to normal psychological function (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V005",
+      "nutrient": "Vitamin B5 (Pantothenic Acid)",
+      "mechanismId": "MEC058",
+      "mechanism": "Supports Healthy Mood",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Pantothenic acid contributes to normal psychological function (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V006",
+      "nutrient": "Vitamin B6",
+      "mechanismId": "MEC058",
+      "mechanism": "Supports Healthy Mood",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin B6 contributes to normal psychological function (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V008",
+      "nutrient": "Vitamin B9 (Folate)",
+      "mechanismId": "MEC058",
+      "mechanism": "Supports Healthy Mood",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Folate contributes to normal psychological function (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V009",
+      "nutrient": "Vitamin B12",
+      "mechanismId": "MEC058",
+      "mechanism": "Supports Healthy Mood",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin B12 contributes to normal psychological function (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M006",
+      "nutrient": "Magnesium",
+      "mechanismId": "MEC058",
+      "mechanism": "Supports Healthy Mood",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Magnesium contributes to normal psychological function (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC067",
+      "mechanism": "Supports Immune Surveillance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Zinc contributes to the normal function of the immune system (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC067",
+      "mechanism": "Supports Immune Surveillance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin D contributes to the normal function of the immune system (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC068",
+      "mechanism": "Supports Healthy Cytokine Balance",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Zinc supports normal immune-cell signalling as part of its established immune-function role; cytokine balance specifically is a less direct extension of the EFSA immune-function claim.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V011",
+      "nutrient": "Vitamin D",
+      "mechanismId": "MEC068",
+      "mechanism": "Supports Healthy Cytokine Balance",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin D has a documented immunomodulatory role in cytokine regulation, alongside its EFSA-authorised general immune-function claim.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V005",
+      "nutrient": "Vitamin B5 (Pantothenic Acid)",
+      "mechanismId": "MEC084",
+      "mechanism": "Supports Adrenal Function",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Pantothenic acid contributes to normal synthesis and metabolism of steroid hormones (EFSA-authorised claim), including adrenal cortisol.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V005",
+      "nutrient": "Vitamin B5 (Pantothenic Acid)",
+      "mechanismId": "MEC087",
+      "mechanism": "Supports Hormonal Homeostasis",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Pantothenic acid contributes to normal synthesis and metabolism of steroid hormones (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC090",
+      "mechanism": "Supports Collagen Formation",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin C is required for collagen biosynthesis (EFSA-authorised claim: contributes to normal collagen formation for the normal function of bones, cartilage, skin and blood vessels).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V002",
+      "nutrient": "Vitamin B1 (Thiamine)",
+      "mechanismId": "MEC056",
+      "mechanism": "Supports Mental Performance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Thiamine contributes to normal psychological function and normal functioning of the nervous system (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V003",
+      "nutrient": "Vitamin B2 (Riboflavin)",
+      "mechanismId": "MEC056",
+      "mechanism": "Supports Mental Performance",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Riboflavin contributes to normal functioning of the nervous system (EFSA-authorised claim).",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V004",
+      "nutrient": "Vitamin B3 (Niacin)",
+      "mechanismId": "MEC056",
+      "mechanism": "Supports Mental Performance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Niacin contributes to normal psychological function and normal functioning of the nervous system (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V009",
+      "nutrient": "Vitamin B12",
+      "mechanismId": "MEC056",
+      "mechanism": "Supports Mental Performance",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin B12 contributes to normal psychological function and normal functioning of the nervous system (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "mechanismId": "MEC090",
+      "mechanism": "Supports Collagen Formation",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Copper is a required cofactor for lysyl oxidase, the enzyme that cross-links collagen (and elastin) fibres during collagen maturation.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V010",
+      "nutrient": "Vitamin C",
+      "mechanismId": "MEC094",
+      "mechanism": "Supports Joint Health",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Vitamin C is required for collagen biosynthesis; cartilage is a collagen-rich connective tissue, and MEC094 explicitly encompasses cartilage.",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "V013",
+      "nutrient": "Vitamin K",
+      "mechanismId": "MEC094",
+      "mechanism": "Supports Joint Health",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Vitamin K activates matrix Gla protein, which regulates cartilage matrix mineralisation.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M007",
+      "nutrient": "Manganese",
+      "mechanismId": "MEC094",
+      "mechanism": "Supports Joint Health",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Manganese is a cofactor for glycosyltransferases involved in cartilage proteoglycan synthesis.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M001",
+      "nutrient": "Calcium",
+      "mechanismId": "MEC132",
+      "mechanism": "Supports Fluid & Electrolyte Balance",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Calcium ions contribute to normal cell membrane excitability alongside sodium, potassium and chloride in cellular electrolyte balance.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "V001",
+      "nutrient": "Vitamin A",
+      "mechanismId": "MEC135",
+      "mechanism": "Supports Skin Cell Renewal",
+      "strength": 5,
+      "confidence": "High",
+      "basis": "Vitamin A (via retinoic acid signalling) contributes to the maintenance of normal skin and drives normal keratinocyte differentiation and turnover (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M013",
+      "nutrient": "Zinc",
+      "mechanismId": "MEC135",
+      "mechanism": "Supports Skin Cell Renewal",
+      "strength": 4,
+      "confidence": "High",
+      "basis": "Zinc contributes to the maintenance of normal skin, supporting normal cell division and protein synthesis in skin tissue (EFSA-authorised claim).",
+      "tier1Target": true
+    },
+    {
+      "nutrientId": "M003",
+      "nutrient": "Copper",
+      "mechanismId": "MEC136",
+      "mechanism": "Supports Hair Pigmentation",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Copper is a required cofactor for tyrosinase, the rate-limiting enzyme in melanin synthesis; low serum copper has been associated with premature hair greying in observational studies.",
+      "tier1Target": false
+    },
+    {
+      "nutrientId": "M010",
+      "nutrient": "Potassium",
+      "mechanismId": "MEC115",
+      "mechanism": "Supports Healthy Urinary Citrate Levels",
+      "strength": 3,
+      "confidence": "Moderate",
+      "basis": "Potassium-rich fruit and vegetables raise the body's alkali load, which increases urinary citrate excretion; the effect is seen with potassium citrate and with diets high in fruit and vegetables. (Added 4 Oct 2026; recommend nutrition-professional review.)",
+      "tier1Target": false
+    }
+  ]
+}
